@@ -286,8 +286,7 @@ def blocking(cast):
               Mir=dict(kind='stand', p0=Q(3.2, .3), yaw=-50, pose=dict(ArmR=(-95, -5, 0))),
               Michael=dict(kind='stand', p0=Q(3.0, 4.2), yaw=-100))
     S.append((at('L05b'), nxt('L05b'), 'quad', q5))
-    S.append((at('L05c'), nxt('L05c'), 'quad', dict(q5, Gary=dict(kind='walk', p0=Q(-1.8, 3.7), p1=Q(-7.5, 6.5), rise=10))))
-    # brief 5 (foot slide f995): Gary gets up from his sit spot (was a 0.3 m root jump) over 10 frames before walking off
+    S.append((at('L05c'), nxt('L05c'), 'quad', dict(q5, Gary=dict(kind='walk', p0=Q(-1.8, 4.0), p1=Q(-7.5, 6.5)))))
     q6 = dict(KC=dict(kind='stand', p0=Q(.4, 1.4), yaw=-20), Michael=dict(kind='stand', p0=Q(3.0, 4.2), yaw=-60),
               Mir=dict(kind='stagger', p0=Q(3.2, .3), p1=Q(3.6, -.6), yaw=-30))
     S.append((at('L06'), nxt('L06'), 'quad', q6))

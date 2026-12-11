@@ -378,3 +378,6 @@ Known kit bug NOT fixed (it is a check): production/qa/check_audio.py momentary-
 - Froze EP35 motion: kc/v21_show_v5.py = approved copy; ep35.py imports it (backup diag/final35/ep35.pre-freeze.py). Tried KC kind='lookup' point for idle: still FAIL; reverted.
 - 08:12:22 started EP35 final (4 procs, v5 blend); 08:12:51 STOPPED on Kendal's new direction (0 frames written; no s/frame measured).
 - 08:12 NEW: "100x the environment", stills-only approval. brief6 → claude6 launched 08:14:49 (diag/ksc6/brief6.md; EP35 first; EP34/36 gated on diag/ksc6/GO_34_36 after brief5 ends). Backups diag/ksc6/bak/.
+- 08:23 EP34 placement test s1 finished (EXIT 0): PLACETEST gaps L05a 2 (0 placed), L04b 1 (1), L05b 1 (1); WARN no clean camera L05a 2, L08 1.
+- ~08:24/08:30 claude6 and claude5b both stopped: Claude Code "hit your 5-hour limit · resets 10:30am ET". claude6 only rendered BEFORE stills (stills/env/ep35-before-f{0170,1031,1049,1110,1630,1945}.jpg; 25–32 s/frame, f1049 72–78 s, under load ~15–21). No env code written.
+- 08:36 Reverted claude5's unfinished, unchecked edits: kc/v21_show.py → approved 028da0; ep34.py → pre-claude5 (partials saved in diag/final35/*.claude5-partial.py). ep36.py untouched by claude5.

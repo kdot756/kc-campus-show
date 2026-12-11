@@ -267,9 +267,7 @@ def _leg_floor(P, LS, pitch, roll, sc, heavy):
 
 # brief 3 foot pin: kinds whose planted feet must not slide (stunts like duck/dive/sit/jump drive the root themselves)
 DBG_PIN = set()  # {(Root name, frame)}: print pin state (diag harness)
-PIN = ('walk', 'run', 'sprint', 'stomp', 'stand', 'lookup', 'swing', 'flinch', 'stagger', 'crouch', 'duck',
-       'jump', 'land', 'sit')  # brief 4: + duck (its fold/unfold frames hop); brief 5: + jump crouch/take-off, land squash, sit-down/get-up
-PIN_BOTH = ('duck', 'jump', 'land', 'sit')  # brief 5: both legs fold together (no one-leg-at-a-time hold)
+PIN = ('walk', 'run', 'sprint', 'stomp', 'stand', 'lookup', 'swing', 'flinch', 'stagger', 'crouch', 'duck')  # brief 4: + duck (its fold/unfold frames hop)
 
 
 def _legverts(actor):  # lower-leg vertices of the evaluated (bevelled) leg meshes in leg-pivot space + the pivots (cached per actor)
@@ -329,8 +327,7 @@ class Perf:
             for s in ('LegR', 'LegL'):     # of the turn waits for that foot to lift (step-turn; no sole sweeping the floor)
                 if st['c'][s]: dyaw = max(st['tw'][s] - 60., min(st['tw'][s] + 60., dyaw))
             rot = (rot[0], rot[1], st['yaw'] + dyaw)
-        twc = 75. if kind == 'sit' else 60.  # brief 5: a seated leg may splay further (a sit-down that also turns the body)
-        tw = {s: (max(-twc, min(twc, st['tw'][s] - dyaw)) if st['c'][s] and kind in PIN else .5 * st['tw'][s]) if st else 0. for s in bz}
+        tw = {s: (max(-60., min(60., st['tw'][s] - dyaw)) if st['c'][s] and kind in PIN else .5 * st['tw'][s]) if st else 0. for s in bz}
         bx = {s: (P[s][0], P[s][1]) for s in bz}
         def twist():  # brief 4: a gait leg's swing (X,Y) is counter-rotated by its twist, so a twisted stance leg still rolls along the travel
             for s in bz:
@@ -346,8 +343,7 @@ class Perf:
                 o = next((s for s in pl if s != pin), None)
                 if o and sl[o].length < .5 * sl[pin].length: pin, o = o, pin
                 dv = pay(dv - sl[pin], .007)
-                cap = max(.8 if kind == 'sit' else .6, st['dv'].length)  # brief 5: a sit-down/get-up moves the hips about a leg length (plus the turn); an inherited debt is paid down, never clamped in one jump
-                if dv.length > cap: dv = dv.normalized() * cap  # safety cap
+                if dv.length > .6: dv = dv.normalized() * .6  # safety cap
                 for _ in range(4):  # lift the other planted foot while it would slide (reads as a step / pivot turn); it unwinds in the air
                     if not o or (xy(Fe, o, st['i'][o], dv) - st['p'][o]).length <= .008 or Fe[o][2] >= thr + .003: break
                     tw[o] = .5 * st['tw'][o]; twist()
@@ -480,19 +476,10 @@ class Perf:
             if self.focus is not None and name != self.focus_name and not speaking and kind in ('stand', 'lookup', 'crouch', 'flinch'):
                 dv = self.focus - p0; dy = (math.degrees(math.atan2(dv.x, -dv.y)) - yaw + 180) % 360 - 180
                 dy = max(-55, min(55, dy)); P['Head'][2] += .62 * dy; P['Torso'][2] += .2 * dy  # head (and a little chest) to the speaker
-            pk = kind; ga = a + mv.get('rise', 0) if gk else a  # brief 5: 'rise' = frames to get up in place (e.g. out of a sit) before the gait starts
-            if gk and f < ga:
-                loc = p0.copy(); pv_ = self.prev.get(key_)
-                if pv_ and 'yaw' not in mv: yaw = pv_['yaw']  # no turning while getting up (the gait step-turns afterwards)
-                R0 = self.__dict__.setdefault('rise0', {})
-                if f == a: R0[key_] = {s: list((pv_ or {}).get('P', {}).get(s, P[s])) for s in ('LegR', 'LegL')}
-                u = smooth((f - a + 1) / max(1, ga - a))  # both legs unfold together, eased; the floor clamp lifts the hips, the pin keeps the soles
-                for s in ('LegR', 'LegL'): P[s] = [x + (y - x) * u for x, y in zip(R0[key_][s], P[s])]
-                P['Torso'][0] += 25 * math.sin(math.pi * u); legfree = True; pk = 'sit'  # lean forward over the feet to stand (pinned like a sit)
-            elif gk:
+            if gk:
                 if 'yaw' not in mv: d = p1 - p0; yaw = math.degrees(math.atan2(d.x, -d.y))
-                g = self._gait(key_, f, ga, b, p0, p1, gk, sc, hb, lw, yaw0 if 'yaw' in mv else yaw, mv.get('linear'))
-                loc = g['loc']; roll, lift, tz = self._loco(P, g, gk, hv, sc, f, ga, b, tt, speaking, mv.get('ay')); legfree = True; LS = g['ls']
+                g = self._gait(key_, f, a, b, p0, p1, gk, sc, hb, lw, yaw0 if 'yaw' in mv else yaw, mv.get('linear'))
+                loc = g['loc']; roll, lift, tz = self._loco(P, g, gk, hv, sc, f, a, b, tt, speaking, mv.get('ay')); legfree = True; LS = g['ls']
                 if hv and g['new']: self.footfalls.setdefault(name, []).append(f)
                 if g['new']: self.steps.setdefault(name, []).append((f, gk))
             elif kind == 'flinch':  # recoil from a near miss (optional step back p0->p1 at 'at'), then scared guard + tremble
@@ -618,7 +605,7 @@ class Perf:
                 if pv and 0 <= f - pv['f'] <= 6:
                     k = min(1., (f - pv['f']) / 2.)  # lag factors are per 2 frames
                     vel = pv.setdefault('V', {}); sm, dm, ll, yk = grp; hold = None
-                    if not (legfree or crisp) and kind in PIN and kind not in PIN_BOTH:  # brief 3: a big leg-pose change moves one leg at a time (it steps)
+                    if not (legfree or crisp) and kind in PIN and kind != 'duck':  # brief 3: a big leg-pose change moves one leg at a time (it steps)
                         dl = {s: max(abs(P[s][i] - pv['P'].get(s, P[s])[i]) for i in range(3)) for s in ('LegR', 'LegL')}
                         if min(dl.values()) > 3: hold = min(dl, key=dl.get)
                     for part, v in P.items():
@@ -644,7 +631,7 @@ class Perf:
             zx = z; zfn = lambda LS_: (g0 + BASE - _leg_floor(P, LS_, pitch, roll, sc, spec.get('heavy'))) + (lift if zx is None else 0)
             z = zfn(LS) if zx is None else max(zx, zfn(LS))
             if self.fluid:
-                loc, z, yaw = self._pin(key_, f, pk, loc, z, g0, P, LS, (pitch, roll, yaw), sc, VL,
+                loc, z, yaw = self._pin(key_, f, kind, loc, z, g0, P, LS, (pitch, roll, yaw), sc, VL,
                                         lambda LS_: zfn(LS_) if zx is None else max(zx, zfn(LS_)), gait=legfree)
                 self.prev[key_]['yaw'] = yaw  # the spring continues from the yaw actually keyed
             kf(R, 'location', f, (loc.x, loc.y, z))
