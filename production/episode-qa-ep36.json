@@ -1,0 +1,13 @@
+{
+  "episode": "EP36",
+  "script": "Scripts/ep36_never_roast_strongest_resident_KC.md",
+  "timeline": "Audio/EP36/timeline.json",
+  "build_script": "ep36.py",
+  "blend": "production/blender/ep36.blend",
+  "render_script": "review_ep36.py",
+  "render_args": "frames 1 PROGRAM_END_EXCLUSIVE",
+  "finish_script": "finish-ep36.py",
+  "master": "Videos/EP36/KC-Campus-Show-EP36-Never-Roast-Him.mp4",
+  "render_report": "Videos/EP36/render-report.json",
+  "story_gate": "Audio/EP36/story-gate.json"
+}

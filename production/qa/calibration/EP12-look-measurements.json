@@ -1,0 +1,224 @@
+{
+  "episode": "EP12",
+  "source": "Archived stills only; approved MP4 unavailable",
+  "scope": "Diagnostic only. Cannot validate audio, hook duration, motion or encoded stakes size.",
+  "samples": [
+    {
+      "image": "Videos\\EP12\\check\\shot-01.png",
+      "mean_luma": 0.5759947712236746,
+      "contrast": 0.14973920980502206,
+      "saturation": 0.29050400869533227,
+      "near_white": 0.02210648148148148,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-02.png",
+      "mean_luma": 0.5852231355664487,
+      "contrast": 0.1761776452657927,
+      "saturation": 0.2542244818074825,
+      "near_white": 0.015262345679012346,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-03.png",
+      "mean_luma": 0.591840944456548,
+      "contrast": 0.21011929406413946,
+      "saturation": 0.17960644955794094,
+      "near_white": 0.006512345679012346,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-04.png",
+      "mean_luma": 0.6185002530016943,
+      "contrast": 0.20789870839374103,
+      "saturation": 0.15947776804065641,
+      "near_white": 0.019375,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-05.png",
+      "mean_luma": 0.53190031003389,
+      "contrast": 0.227441330811986,
+      "saturation": 0.27731427843455414,
+      "near_white": 0.03746141975308642,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-06.png",
+      "mean_luma": 0.4801445110869039,
+      "contrast": 0.2431651115774681,
+      "saturation": 0.31651848588572434,
+      "near_white": 0.03298611111111111,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-07.png",
+      "mean_luma": 0.556829975030259,
+      "contrast": 0.14364297622414926,
+      "saturation": 0.3404084206885979,
+      "near_white": 0.004645061728395062,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-08.png",
+      "mean_luma": 0.6302440507322681,
+      "contrast": 0.1911890909370668,
+      "saturation": 0.22162201402979168,
+      "near_white": 0.10050925925925926,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-09.png",
+      "mean_luma": 0.5753727805010893,
+      "contrast": 0.1876944114252772,
+      "saturation": 0.20771240516651257,
+      "near_white": 0.05718364197530864,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-10.png",
+      "mean_luma": 0.6709537259924959,
+      "contrast": 0.184251053838014,
+      "saturation": 0.24372815181884813,
+      "near_white": 0.05753086419753087,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-11.png",
+      "mean_luma": 0.6337274062091502,
+      "contrast": 0.16169287621537748,
+      "saturation": 0.11917565471768744,
+      "near_white": 0.0967361111111111,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-12.png",
+      "mean_luma": 0.5629919073650447,
+      "contrast": 0.14770387321504905,
+      "saturation": 0.17256613862957557,
+      "near_white": 0.016921296296296295,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-13.png",
+      "mean_luma": 0.43648014888646813,
+      "contrast": 0.17305126549829794,
+      "saturation": 0.24817507653703863,
+      "near_white": 0.00023919753086419754,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-14.png",
+      "mean_luma": 0.6627065315480514,
+      "contrast": 0.2427003352172613,
+      "saturation": 0.20745522658752674,
+      "near_white": 0.32440586419753087,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-15.png",
+      "mean_luma": 0.47744538985717744,
+      "contrast": 0.18466431356184956,
+      "saturation": 0.3138350578578984,
+      "near_white": 0.002183641975308642,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-16.png",
+      "mean_luma": 0.5058237777959332,
+      "contrast": 0.23492107470206636,
+      "saturation": 0.33087062015125435,
+      "near_white": 0.026234567901234566,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-17.png",
+      "mean_luma": 0.6559590682764465,
+      "contrast": 0.16642859747284794,
+      "saturation": 0.1957019992363863,
+      "near_white": 0.0682253086419753,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-18.png",
+      "mean_luma": 0.45171807649479545,
+      "contrast": 0.22322927639300352,
+      "saturation": 0.2694290023160935,
+      "near_white": 0.022199074074074072,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-19.png",
+      "mean_luma": 0.5088724253207456,
+      "contrast": 0.1995003749890312,
+      "saturation": 0.21293004808450183,
+      "near_white": 0.01462962962962963,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-20.png",
+      "mean_luma": 0.6311301423384169,
+      "contrast": 0.22700489243593697,
+      "saturation": 0.22940516963034482,
+      "near_white": 0.1538503086419753,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-21.png",
+      "mean_luma": 0.464184488144517,
+      "contrast": 0.1530854782888869,
+      "saturation": 0.5345055888738047,
+      "near_white": 0.03125771604938272,
+      "default_pass": true
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-22.png",
+      "mean_luma": 0.5920744107843137,
+      "contrast": 0.19011401643641238,
+      "saturation": 0.19305423005991781,
+      "near_white": 0.016296296296296295,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-23.png",
+      "mean_luma": 0.5768228958968773,
+      "contrast": 0.2080133604523964,
+      "saturation": 0.20566419778589984,
+      "near_white": 0.006111111111111111,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-24.png",
+      "mean_luma": 0.579460813023481,
+      "contrast": 0.22522879241021285,
+      "saturation": 0.19402646902432974,
+      "near_white": 0.020185185185185184,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-25.png",
+      "mean_luma": 0.0,
+      "contrast": 0.0,
+      "saturation": 0.0,
+      "near_white": 0.0,
+      "default_pass": false
+    },
+    {
+      "image": "Videos\\EP12\\check\\shot-26.png",
+      "mean_luma": 0.6081354738077948,
+      "contrast": 0.19894938812751475,
+      "saturation": 0.23460413507211025,
+      "near_white": 0.09010802469135802,
+      "default_pass": true
+    }
+  ],
+  "calibration_complete": false,
+  "reason": "EP12 approved master must be supplied before thresholds can be calibrated.",
+  "medians": {
+    "mean_luma": 0.576408833560276,
+    "contrast": 0.19065155368673958,
+    "saturation": 0.22551359183006825,
+    "near_white": 0.022152777777777778
+  },
+  "samples_failing_defaults": 14
+}

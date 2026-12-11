@@ -1,0 +1,156 @@
+# EP36 Never Roast Him - tag research
+
+Queries: roblox story, Never Roast Him, college dorm roblox story, roblox story funny
+Ranking Shorts read: 9
+
+## Autocomplete
+- never roast siri
+- roblox story animation
+- roblox story sus
+- we got roasted
+- roblox story funny
+- roblox story funny moments
+- roblox story funny berry avenue
+- roblox story funny shorts
+- roblox story super funny
+- roblox story
+- roblox storytime
+- roblox story enemies to lovers
+- roblox story games
+- roblox story berry avenue
+- roblox story bl
+- roblox story gay
+- roblox story but the main character has a brain
+- roblox story asmr
+- roblox story animation full movie
+- roblox story abusive dad
+- roblox story army
+- roblox story all parts
+- roblox story ai
+- roblox story animation love
+- roblox story aura
+- roblox story animation shorts
+- roblox story slime
+- roblox story scary
+- roblox story shorts
+- roblox story sad
+- roblox story sus bed gulp gulp gulp
+- roblox story step brother
+- roblox story song
+- roblox story singing
+- roblox story sleepover
+- roblox story movie
+- roblox story mica
+- roblox story mafia
+- roblox story music
+- roblox story mlm
+- roblox story mafia boss
+- roblox story makeup
+- roblox story music video
+- roblox story mode
+- roblox story monster
+- never ever ever rap
+- never rapper
+- roblox story college dorm
+- college dorm storytime
+- roblox story funny roasts
+- roblox story funny brookhaven
+- roblox story funny roasts flamingo
+- roblox story funny gc
+- roblox story funny drama
+- roblox story funny group chat
+- roblox story funny and drama
+- roblox story animation funny
+- roblox story funny felicia and patricia
+- roblox stories that are funny
+- roblox ai story funny
+
+## Tags used by ranking Shorts (count)
+- tiktok (2)
+- roast (2)
+- funny (2)
+- roblox (2)
+- viral (2)
+- trending (2)
+- roblox animation (2)
+- ray william johnson (1)
+- ironsanctuary (1)
+- iron sanctuary (1)
+- ironsanctuary tiktok (1)
+- tik tok (1)
+- roasted (1)
+- roastbattle (1)
+- insult comedy (1)
+- insult comic (1)
+- tik tok roast (1)
+- tiktok cringe (1)
+- tiktok roast (1)
+- tik toks (1)
+- funny videos (1)
+- funny tik tok (1)
+- entertain (1)
+- everybody (1)
+- entertaining (1)
+- roasts (1)
+- comebacks (1)
+- celebrity roasts (1)
+- best comebacks and roasts (1)
+- comeback (1)
+- roasts comebacks celebrities celebrity best (1)
+- entertain everyone (1)
+- entertain everybody (1)
+- netflix india (1)
+- netflix (1)
+- netflix shows (1)
+- nick jonas roast (1)
+- nick jonas roast priyanka chopra (1)
+- nick jonas roast by priyanka chopra full video (1)
+- nick jonas roast full episode (1)
+- nick jonas roast by priyanka chopra full episode (1)
+- nick jonas roasted by wife (1)
+- nick jonas roast priyanka (1)
+- nick jonas roast netflix (1)
+- nick jonas family roast full episode priyanka chopra (1)
+- priyanka chopra (1)
+- priyanka chopra interview (1)
+- priyanka chopra movies (1)
+- impaulsive clips (1)
+- impaulsive (1)
+
+## Hashtags (used by, measured reach)
+- #shorts (8, 2B)
+- #tiktok (2, 68M)
+- #roblox (2, 88M)
+- #roast (1, 2.6M)
+- #raywilliamjohnson (1, 7.4K)
+- #comebacks (1, 15K)
+- #roasts (1, 8.2K)
+- #netflixindia (1, 165K)
+- #priyankajonas (1, 246)
+- #nickjonas (1, 61K)
+- #aicomedy (1, 622K)
+- #funnyanimation (1, 1.4M)
+- #3danimation (1, 7.2M)
+- #nandaandminiroast (1, None)
+- #aimillionaire (1, 366)
+- #comedyshorts (1, 29M)
+- #funnycartoon (1, 2.6M)
+- #loganpaul (1, 302K)
+- #michaelblackson (1, 3.9K)
+- #comedy (1, 345M)
+- #lavenderblossom (1, 2.4K)
+- #robloxedit (1, 11M)
+- #trends (1, 3M)
+- #edits (1, 8.5M)
+- #robloxtrends (1, 74K)
+
+## Top videos
+- 10696577 views: When 5 YEAR OLDS Get Hurt…😷😂 - (meme) Roblox #Shorts (Olympus Stuff)
+- 4938150 views: Best Comebacks and Roasts (veloritee)
+- 4407414 views: Priyanka Chopra SAVAGELY ROASTS Nick Jonas | Jonas Brothers Family Roast | Netflix India (Netflix India)
+- 3967186 views: Fugitive - Roblox Animation (GibbsonTV)
+- 3609687 views: ROBLOX STORY BE LIKEE-🙄😭😳 (•Lavenderblossom•)
+- 1417427 views: LOGAN, MIKE & GEORGE CAN'T STOP LAUGHING AFTER MICHAEL BLACKSON'S ROAST! (IMPAULSIVE Clips)
+- 1312639 views: Can You Roast This TikToker? (@ironsanctuary) #shorts (Ray William Johnson)
+- 942909 views: Far From Home - ROBLOX WW1 ANIMATION (Drowsy)
+- 12 views: The AI Millionaire 😂🤖 | Nanda & Mini Roast – Episode 2 #Shorts (ToonGalaxy)

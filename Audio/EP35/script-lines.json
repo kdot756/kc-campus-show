@@ -1,0 +1,146 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "Our hall director took the blame so we wouldn't lose our jobs—so we raided an underground vault to save his!",
+    "action": "FRAME 0 POSTER: Mr. M braces bare-handed against a towering brass Vault Golem while the squad grabs a gleaming trophy. HUD: VAULT GOLEM 100%.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L02",
+    "speaker": "Dean Vance",
+    "vo": false,
+    "text": "Taking responsibility for those boys' fountain disaster is noble, Cam—and stupid! Pack your desk by five! You're FIRED!",
+    "action": "Dean slams a pink slip on Mr. M's desk and storms out. HUD: TERMINATION 5 PM.",
+    "zone": "Office"
+  },
+  {
+    "id": "L03",
+    "speaker": "Mr. M",
+    "vo": false,
+    "text": "It's alright, guys… I'll just be homeless and have no job, and y'all will get another C.D. Don't worry about old Cam.",
+    "action": "Mr. M slumps over his mug; the squad looks heartbroken.",
+    "zone": "Office"
+  },
+  {
+    "id": "L04a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Nah, Mr. M, you always have our backs!",
+    "action": "KC steps up.",
+    "zone": "Office"
+  },
+  {
+    "id": "L04b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I've seen this before, gang! Return Dean Vance's nineteen eighty-four trophy from the Sub-Level Vault and he has to tear up that pink slip, gang!",
+    "action": "Wayne snaps his fingers with trail mix.",
+    "zone": "Office"
+  },
+  {
+    "id": "L05",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Stand back, Urkel! Cracking this vault with an electric whisk, two batteries, copper wire, and Reynolds Wrap!",
+    "action": "Mir sparks the vault door open. HUD: VAULT LOCKED. Re-hook.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L06",
+    "speaker": "Vault Golem",
+    "vo": false,
+    "text": "INTRUDERS DETECTED. INITIATING LOCKDOWN.",
+    "action": "The 10-ft Golem stomps out and slams both fists down; red laser bars light up.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro, it's swinging at us! Duck, duck, duck!",
+    "action": "A giant fist sweeps over the squad as they dive flat.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L06c",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Split up! Make it chase you around the pillars!",
+    "action": "The squad sprints in different directions between the stone pillars.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L06d",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "It's got my trail mix! Somebody help me!",
+    "action": "The Golem corners Wayne against a pillar.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L07",
+    "speaker": "Mr. M",
+    "vo": false,
+    "text": "Step aside, boys. Back when I did my bid upstate, locks were way heavier than this.",
+    "action": "Hush, then Mr. M sets his mug down and shoulder-checks the Golem into the wall: hit-stop, impact.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L08",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Remind me never to miss curfew again!",
+    "action": "Mr. M picks his mug back up without a scratch.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L08b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "The trophy's behind a laser grid! It resets every three seconds!",
+    "action": "The trophy glows behind blinking laser bars.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L08c",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Then I go on two. Timing is everything.",
+    "action": "KC counts, slides under the lasers and snatches the trophy.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L09a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Special delivery, Dean Vance—Business one-oh-one!",
+    "action": "KC sets the trophy on the boardroom table. HUD: TROPHY RECOVERED.",
+    "zone": "Boardroom"
+  },
+  {
+    "id": "L09b",
+    "speaker": "Dean Vance",
+    "vo": false,
+    "text": "My nineteen eighty-four trophy! ...Fine! Tear up the pink slip, Cam—you're rehired! Now get out!",
+    "action": "Dean clutches the trophy.",
+    "zone": "Boardroom"
+  },
+  {
+    "id": "L10a",
+    "speaker": "Mr. M",
+    "vo": false,
+    "text": "Appreciate y'all, fellas. Now see, what really happened down in that vault—never mind, I don't even want to know!",
+    "action": "Back in the office, everybody laughs.",
+    "zone": "Office"
+  },
+  {
+    "id": "L10b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro… the golem followed us home.",
+    "action": "Twist: the Golem waves from the office door.",
+    "zone": "Office"
+  }
+]

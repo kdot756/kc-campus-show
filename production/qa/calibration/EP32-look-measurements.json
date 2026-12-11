@@ -1,0 +1,133 @@
+{
+  "episode": "EP32",
+  "source": "Videos\\EP32\\KC-Campus-Show-EP32-Mrs-Claus-Kidnapped-My-Roommate.mp4",
+  "scope": "Encoded MP4, dialogue midpoints. Shot-level calibration still requires shot metadata.",
+  "samples": [
+    {
+      "line": "L01",
+      "time": 2.8333333333333335,
+      "mean_luma": 0.7430289999152748,
+      "contrast": 0.20620819637829912,
+      "saturation": 0.17942400935576336,
+      "near_white": 0.3841435185185185,
+      "default_pass": false
+    },
+    {
+      "line": "L02",
+      "time": 8.183333333333334,
+      "mean_luma": 0.7290809657346888,
+      "contrast": 0.25223583553918055,
+      "saturation": 0.1667047342904696,
+      "near_white": 0.5175694444444444,
+      "default_pass": false
+    },
+    {
+      "line": "L03",
+      "time": 13.0,
+      "mean_luma": 0.7111365661341079,
+      "contrast": 0.2550616029802335,
+      "saturation": 0.21440876124674382,
+      "near_white": 0.4520293209876543,
+      "default_pass": false
+    },
+    {
+      "line": "L04",
+      "time": 17.416666666666664,
+      "mean_luma": 0.7223407150024208,
+      "contrast": 0.24890061842106737,
+      "saturation": 0.1815899245250743,
+      "near_white": 0.5302854938271605,
+      "default_pass": false
+    },
+    {
+      "line": "L05",
+      "time": 21.5,
+      "mean_luma": 0.5059066168966352,
+      "contrast": 0.22943713586663547,
+      "saturation": 0.3898625676278335,
+      "near_white": 0.1220216049382716,
+      "default_pass": true
+    },
+    {
+      "line": "L06a",
+      "time": 25.200000000000003,
+      "mean_luma": 0.7788431981723553,
+      "contrast": 0.22870461151876054,
+      "saturation": 0.18558309653472785,
+      "near_white": 0.6057021604938272,
+      "default_pass": false
+    },
+    {
+      "line": "L06b",
+      "time": 27.983333333333334,
+      "mean_luma": 0.5202910534011135,
+      "contrast": 0.26170584936610775,
+      "saturation": 0.26158422256338226,
+      "near_white": 0.18932098765432098,
+      "default_pass": true
+    },
+    {
+      "line": "L07",
+      "time": 30.083333333333336,
+      "mean_luma": 0.7151689651718712,
+      "contrast": 0.25523418400812486,
+      "saturation": 0.2109087645655274,
+      "near_white": 0.46800925925925924,
+      "default_pass": false
+    },
+    {
+      "line": "L08",
+      "time": 33.21666666666667,
+      "mean_luma": 0.7455886951404018,
+      "contrast": 0.208131737936539,
+      "saturation": 0.17296648448192725,
+      "near_white": 0.38969135802469135,
+      "default_pass": false
+    },
+    {
+      "line": "L09",
+      "time": 36.45,
+      "mean_luma": 0.766191788090051,
+      "contrast": 0.20119632727261588,
+      "saturation": 0.14272894812332904,
+      "near_white": 0.42954475308641976,
+      "default_pass": false
+    },
+    {
+      "line": "L10",
+      "time": 41.016666666666666,
+      "mean_luma": 0.685884154036553,
+      "contrast": 0.278076284874326,
+      "saturation": 0.20818301705679115,
+      "near_white": 0.5028780864197531,
+      "default_pass": false
+    },
+    {
+      "line": "L11",
+      "time": 45.95,
+      "mean_luma": 0.5398118412611957,
+      "contrast": 0.2656466081859677,
+      "saturation": 0.2794293201055577,
+      "near_white": 0.21041666666666667,
+      "default_pass": true
+    },
+    {
+      "line": "L12",
+      "time": 50.3,
+      "mean_luma": 0.6130734843016219,
+      "contrast": 0.2501692681959728,
+      "saturation": 0.2274527438276645,
+      "near_white": 0.3510030864197531,
+      "default_pass": true
+    }
+  ],
+  "calibration_complete": false,
+  "reason": "EP12 approved master must be supplied before thresholds can be calibrated.",
+  "medians": {
+    "mean_luma": 0.7151689651718712,
+    "contrast": 0.2501692681959728,
+    "saturation": 0.20818301705679115,
+    "near_white": 0.42954475308641976
+  },
+  "samples_failing_defaults": 9
+}

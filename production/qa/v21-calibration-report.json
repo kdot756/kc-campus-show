@@ -1,0 +1,890 @@
+{
+  "status": "partial calibration; future gates installed",
+  "thresholds": {
+    "contrast_min": 0.15,
+    "saturation_min": 0.22,
+    "near_white_max": 0.45,
+    "mean_luma_min": 0.3,
+    "dialogue_hold_max": 75,
+    "hook_hold_max": 60,
+    "hook_rotation_min": 10.0,
+    "hook_poses_min": 3,
+    "stakes_cap_height_min": 86.0,
+    "lra_min": 1.05,
+    "duck_min": 6.0,
+    "impact_min": 3.0
+  },
+  "episodes": {
+    "EP12": {
+      "samples": 39,
+      "black_samples": 1,
+      "look_nonblack": {
+        "contrast": {
+          "min": 0.13765706706865768,
+          "median": 0.19737916593697385,
+          "max": 0.24580336884081305
+        },
+        "saturation": {
+          "min": 0.12458093091408252,
+          "median": 0.238055155258694,
+          "max": 0.5633534593776194
+        },
+        "near_white": {
+          "min": 0.0,
+          "median": 0.02068576388888889,
+          "max": 0.3440755208333333
+        },
+        "mean_luma": {
+          "min": 0.2639413615217079,
+          "median": 0.5747802206742503,
+          "max": 0.6873270478590303
+        }
+      },
+      "strict_look_issues": [
+        "CAM_WIDE_01 \u00b7 L01 \u00b7 Buried stairs reveal the dome: contrast below threshold",
+        "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome: saturation below threshold",
+        "CAM_OTS_05 \u00b7 L03 \u00b7 Throw the spare shovel: saturation below threshold",
+        "CAM_ECU_08 \u00b7 L05 \u00b7 Michael clocks the violation: mean_luma below threshold",
+        "CAM_WIDE_12 \u00b7 Impact \u00b7 Dome hits Miller Hall: contrast below threshold",
+        "CAM_ECU_13 \u00b7 L07 \u00b7 Chloe interrupts Mir: saturation below threshold",
+        "CAM_TRACK_15 \u00b7 L07c \u00b7 A frozen latte in her hand: saturation below threshold",
+        "CAM_TRACK_17 \u00b7 L08b \u00b7 Chloe clears the frame: contrast below threshold",
+        "CAM_TRACK_17 \u00b7 L08b \u00b7 Chloe clears the frame: saturation below threshold",
+        "CAM_OTS_18 \u00b7 L09 \u00b7 KC calls Mir out: saturation below threshold",
+        "CAM_ECU_21 \u00b7 L10b \u00b7 Smoldering controller and Mir's reaction: saturation below threshold",
+        "CAM_TRACK_27 \u00b7 L13b \u00b7 Icicle breaks above KC: contrast below threshold",
+        "CAM_TRACK_27 \u00b7 L13b \u00b7 Icicle breaks above KC: saturation below threshold",
+        "CAM_WIDE_30 \u00b7 L15 \u00b7 Dean Vance from the corridor: saturation below threshold",
+        "CAM_OTS_32 \u00b7 L16 \u00b7 Business Law through the doors: saturation below threshold",
+        "CAM_TRACK_33 \u00b7 Climax \u00b7 Textbook hits the receiver: contrast below threshold",
+        "CAM_WIDE_34 \u00b7 L17 \u00b7 Sunny steps and a clean catch: saturation below threshold",
+        "CAM_TRACK_35 \u00b7 L17b \u00b7 KC catches Mir's reaction: saturation below threshold",
+        "CAM_WIDE_37 \u00b7 L18b \u00b7 Dean heads into the lobby: saturation below threshold",
+        "CAM_ECU_38 \u00b7 L19 \u00b7 The shovel comes back: saturation below threshold",
+        "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black: contrast below threshold",
+        "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black: saturation below threshold",
+        "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black: mean_luma below threshold",
+        "Loop camera mismatch",
+        "Fewer than three distinct hook spectacle poses",
+        "Stakes not visible during B1",
+        "Stakes needs two numeric changes"
+      ],
+      "hook": {
+        "frames": 66,
+        "effective_hold_frames": 66,
+        "camera_move_m": 6.555605418299396,
+        "camera_rotation_deg": 8.257922395240733,
+        "spectacle_objects": [
+          "SnowGlobeDome",
+          "Exterior blizzard band",
+          "Exterior blizzard band.001",
+          "Exterior blizzard band.002",
+          "Lobby snow drift",
+          "Lobby snow drift.001"
+        ],
+        "inferred": true,
+        "rotation_degrees": 61.73603498646022,
+        "distinct_poses": 1
+      },
+      "stakes_cap_height_px": null,
+      "numeric_stakes_states": [],
+      "ecu_count": 9,
+      "loop": {
+        "distance": 95.70748042390503,
+        "rotation_degrees": 13.15150704874475,
+        "lens_delta": 11.0
+      },
+      "idle_runs_by_kind": {
+        "idle": 16
+      },
+      "idle_runs": [
+        {
+          "actor": "KC",
+          "kind": "idle",
+          "f0": 133,
+          "f1": 193,
+          "length": 61,
+          "line_id": "L02",
+          "camera": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome"
+        },
+        {
+          "actor": "KC",
+          "kind": "idle",
+          "f0": 199,
+          "f1": 277,
+          "length": 79,
+          "line_id": "L02",
+          "camera": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome"
+        },
+        {
+          "actor": "KC",
+          "kind": "idle",
+          "f0": 805,
+          "f1": 861,
+          "length": 57,
+          "line_id": "L07",
+          "camera": "CAM_OTS_14 \u00b7 L07b \u00b7 Mir freezes"
+        },
+        {
+          "actor": "KC",
+          "kind": "idle",
+          "f0": 1038,
+          "f1": 1069,
+          "length": 32,
+          "line_id": "L09",
+          "camera": "CAM_OTS_18 \u00b7 L09 \u00b7 KC calls Mir out"
+        },
+        {
+          "actor": "KC",
+          "kind": "idle",
+          "f0": 1181,
+          "f1": 1212,
+          "length": 32,
+          "line_id": "L10",
+          "camera": "CAM_TRACK_20 \u00b7 L10 \u00b7 Mir backs up with the smoking remote"
+        },
+        {
+          "actor": "KC",
+          "kind": "idle",
+          "f0": 2064,
+          "f1": 2122,
+          "length": 59,
+          "line_id": "L18",
+          "camera": "CAM_OTS_36 \u00b7 L18 \u00b7 Dean checks his watch"
+        },
+        {
+          "actor": "Mir",
+          "kind": "idle",
+          "f0": 162,
+          "f1": 200,
+          "length": 39,
+          "line_id": "L02",
+          "camera": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome"
+        },
+        {
+          "actor": "Mir",
+          "kind": "idle",
+          "f0": 270,
+          "f1": 330,
+          "length": 61,
+          "line_id": "L03",
+          "camera": "CAM_OTS_05 \u00b7 L03 \u00b7 Throw the spare shovel"
+        },
+        {
+          "actor": "Mir",
+          "kind": "idle",
+          "f0": 364,
+          "f1": 449,
+          "length": 86,
+          "line_id": "L04",
+          "camera": "CAM_WIDE_06 \u00b7 L04 \u00b7 Mir shows off the heat drone"
+        },
+        {
+          "actor": "Mir",
+          "kind": "idle",
+          "f0": 805,
+          "f1": 861,
+          "length": 57,
+          "line_id": "L07",
+          "camera": "CAM_OTS_14 \u00b7 L07b \u00b7 Mir freezes"
+        },
+        {
+          "actor": "Mir",
+          "kind": "idle",
+          "f0": 1497,
+          "f1": 1546,
+          "length": 50,
+          "line_id": "L12",
+          "camera": "CAM_WIDE_25 \u00b7 L12b \u00b7 Wayne gestures at the snow-packed doors"
+        },
+        {
+          "actor": "Mir",
+          "kind": "idle",
+          "f0": 1956,
+          "f1": 2004,
+          "length": 49,
+          "line_id": "L17",
+          "camera": "CAM_WIDE_34 \u00b7 L17 \u00b7 Sunny steps and a clean catch"
+        },
+        {
+          "actor": "Mir",
+          "kind": "idle",
+          "f0": 2108,
+          "f1": 2163,
+          "length": 56,
+          "line_id": "L18",
+          "camera": "CAM_WIDE_37 \u00b7 L18b \u00b7 Dean heads into the lobby"
+        },
+        {
+          "actor": "Michael",
+          "kind": "idle",
+          "f0": 495,
+          "f1": 536,
+          "length": 42,
+          "line_id": "L05",
+          "camera": "CAM_ECU_08 \u00b7 L05 \u00b7 Michael clocks the violation"
+        },
+        {
+          "actor": "Michael",
+          "kind": "idle",
+          "f0": 574,
+          "f1": 642,
+          "length": 69,
+          "line_id": "L05",
+          "camera": "CAM_OTS_09 \u00b7 L05b \u00b7 The blue RA Code book"
+        },
+        {
+          "actor": "Wayne",
+          "kind": "idle",
+          "f0": 1454,
+          "f1": 1495,
+          "length": 42,
+          "line_id": "L12",
+          "camera": "CAM_OTS_24 \u00b7 L12 \u00b7 The 1974 Blizzard Dome"
+        }
+      ],
+      "lint": {
+        "spoken_words": 258,
+        "header_words": null,
+        "header_seconds": null,
+        "measured_seconds": 74.63333333333334,
+        "gang_count": 4,
+        "urkel_count": 1,
+        "gang_pun_approval": {},
+        "planned_wpm": null,
+        "issues": [
+          "Cast name in L01",
+          "Time/place readout L02",
+          "Banned filler L06",
+          "gang exceeds 2 without documented user approval",
+          "Missing Word count: header",
+          "Missing positive Runtime seconds: header"
+        ],
+        "passed": false
+      },
+      "audio": {
+        "media": "production/blender/renders/calibration/EP12/EP12-packed-mix.wav",
+        "measured": {
+          "integrated_lufs": -17.38,
+          "true_peak_dbtp": -5.2,
+          "lra_lu": 1.3
+        },
+        "thresholds": {
+          "contrast_min": 0.15,
+          "saturation_min": 0.22,
+          "near_white_max": 0.45,
+          "mean_luma_min": 0.3,
+          "dialogue_hold_max": 75,
+          "hook_hold_max": 60,
+          "hook_rotation_min": 10.0,
+          "hook_poses_min": 3,
+          "stakes_cap_height_min": 86.0,
+          "lra_min": 1.05,
+          "duck_min": 6.0,
+          "impact_min": 3.0
+        },
+        "music_ducking": [],
+        "impacts": [
+          {
+            "beat": "desk_slam",
+            "time": 38.43333333333333,
+            "preceding_second_lufs": -15.643441158421146,
+            "peak_delta_lu": 0.4434411584211464
+          },
+          {
+            "beat": "dome_slam",
+            "time": 24.4,
+            "preceding_second_lufs": -17.72464525007802,
+            "peak_delta_lu": 0.5246452500780201
+          },
+          {
+            "beat": "receiver_hit",
+            "time": 64.73333333333333,
+            "preceding_second_lufs": -17.612463790276,
+            "peak_delta_lu": -1.9875362097240021
+          }
+        ],
+        "evidence_note": "Stem attenuation verifies the isolated music. It is not inferred from speech in the final mix.",
+        "issues": [
+          "Integrated loudness outside -14 +/-0.5 LUFS",
+          "Missing audio_qa.music_reference",
+          "Missing audio_qa.music_ducked",
+          "Missing audio_qa.biggest_reveal_beat",
+          "Missing audio_qa.hush",
+          "Impact below threshold desk_slam",
+          "Impact below threshold dome_slam",
+          "Impact below threshold receiver_hit"
+        ],
+        "passed": false
+      },
+      "dressing": {
+        "tagged_objects": 0,
+        "tagged_prop_count": null,
+        "reason": "Historic scenes lack qa_set/qa_role metadata; no qualified dressing or extra count can be certified."
+      },
+      "story": {
+        "story_gate": null,
+        "issues": [
+          "Missing story_gate object"
+        ],
+        "passed": false
+      },
+      "source": {
+        "opened": true,
+        "source": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP12/The Snow Day.blend",
+        "source_sha256": "2a1bea4ec5a5863d87cef999cd59a879d5a2255b29c9b4b710a6160b47fca056",
+        "source_unchanged": true,
+        "sounds": [
+          {
+            "name": "EP12-bed.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\EP12-bed.wav"
+          },
+          {
+            "name": "L01_KC_VO.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L01_KC_VO.wav"
+          },
+          {
+            "name": "L02_KC_VO.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L02_KC_VO.wav"
+          },
+          {
+            "name": "L03_KC.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L03_KC.wav"
+          },
+          {
+            "name": "L04_Mir.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L04_Mir.wav"
+          },
+          {
+            "name": "L05_Michael.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L05_Michael.wav"
+          },
+          {
+            "name": "L06_Mir.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L06_Mir.wav"
+          },
+          {
+            "name": "L07_Chloe.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L07_Chloe.wav"
+          },
+          {
+            "name": "L08_Mir.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L08_Mir.wav"
+          },
+          {
+            "name": "L09_KC.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L09_KC.wav"
+          },
+          {
+            "name": "L10_Mir.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L10_Mir.wav"
+          },
+          {
+            "name": "L11_KC_VO.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L11_KC_VO.wav"
+          },
+          {
+            "name": "L12_Wayne.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L12_Wayne.wav"
+          },
+          {
+            "name": "L13_KC.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L13_KC.wav"
+          },
+          {
+            "name": "L14_Wayne.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L14_Wayne.wav"
+          },
+          {
+            "name": "L15_DeanVance.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L15_DeanVance.wav"
+          },
+          {
+            "name": "L16_KC.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L16_KC.wav"
+          },
+          {
+            "name": "L17_KC_VO.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L17_KC_VO.wav"
+          },
+          {
+            "name": "L18_DeanVance.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L18_DeanVance.wav"
+          },
+          {
+            "name": "L19_Mir.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP12\\locked\\L19_Mir.wav"
+          }
+        ],
+        "audio_sample_rate": 48000,
+        "frames": [
+          "mid-000-f0033.png",
+          "mid-001-f0099.png",
+          "mid-002-f0166.png",
+          "mid-003-f0235.png",
+          "mid-004-f0307.png",
+          "mid-005-f0382.png",
+          "mid-006-f0457.png",
+          "mid-007-f0531.png",
+          "mid-008-f0605.png",
+          "mid-009-f0665.png",
+          "mid-010-f0710.png",
+          "mid-011-f0740.png",
+          "mid-012-f0776.png",
+          "mid-013-f0833.png",
+          "mid-014-f0890.png",
+          "mid-015-f0948.png",
+          "mid-016-f1008.png",
+          "mid-017-f1073.png",
+          "mid-018-f1145.png",
+          "mid-019-f1207.png",
+          "mid-020-f1261.png",
+          "mid-021-f1314.png",
+          "mid-022-f1379.png",
+          "mid-023-f1449.png",
+          "mid-024-f1514.png",
+          "mid-025-f1569.png",
+          "mid-026-f1614.png",
+          "mid-027-f1663.png",
+          "mid-028-f1717.png",
+          "mid-029-f1773.png",
+          "mid-030-f1830.png",
+          "mid-031-f1894.png",
+          "mid-032-f1942.png",
+          "mid-033-f1979.png",
+          "mid-034-f2029.png",
+          "mid-035-f2081.png",
+          "mid-036-f2134.png",
+          "mid-037-f2198.png",
+          "mid-038-f2237.png"
+        ]
+      }
+    },
+    "EP32": {
+      "samples": 26,
+      "black_samples": 0,
+      "look_nonblack": {
+        "contrast": {
+          "min": 0.20449209301747626,
+          "median": 0.2521164949146213,
+          "max": 0.30054142223378527
+        },
+        "saturation": {
+          "min": 0.13390326785237183,
+          "median": 0.21372508441623245,
+          "max": 0.38530058083122976
+        },
+        "near_white": {
+          "min": 0.1310252700617284,
+          "median": 0.388548900462963,
+          "max": 0.601901523919753
+        },
+        "mean_luma": {
+          "min": 0.5138959582437167,
+          "median": 0.6774390461527339,
+          "max": 0.7739927654288966
+        }
+      },
+      "strict_look_issues": [
+        "CAM_WIDE_01 \u00b7 L01 1: saturation below threshold",
+        "CAM_TRACK_02 \u00b7 L01 2: saturation below threshold",
+        "CAM_WIDE_03 \u00b7 L01 3: saturation below threshold",
+        "CAM_ECU_04 \u00b7 L02 1: saturation below threshold",
+        "CAM_TRACK_05 \u00b7 L02 2: saturation below threshold",
+        "CAM_TRACK_05 \u00b7 L02 2: near-white share above threshold",
+        "CAM_TRACK_07 \u00b7 L03 2: saturation below threshold",
+        "CAM_TRACK_07 \u00b7 L03 2: near-white share above threshold",
+        "CAM_TRACK_09 \u00b7 L04 2: saturation below threshold",
+        "CAM_TRACK_09 \u00b7 L04 2: near-white share above threshold",
+        "CAM_TRACK_13 \u00b7 L06a 2: saturation below threshold",
+        "CAM_TRACK_13 \u00b7 L06a 2: near-white share above threshold",
+        "CAM_OTS_15 \u00b7 L07 1: saturation below threshold",
+        "CAM_OTS_15 \u00b7 L07 1: near-white share above threshold",
+        "CAM_WIDE_16 \u00b7 L08 1: saturation below threshold",
+        "CAM_TRACK_17 \u00b7 L08 2: saturation below threshold",
+        "CAM_WIDE_18 \u00b7 L09 1: saturation below threshold",
+        "CAM_TRACK_19 \u00b7 L09 2: saturation below threshold",
+        "CAM_TRACK_19 \u00b7 L09 2: near-white share above threshold",
+        "CAM_TRACK_21 \u00b7 L10 2: saturation below threshold",
+        "CAM_TRACK_21 \u00b7 L10 2: near-white share above threshold",
+        "Effective hook hold exceeds limit across repeated framings",
+        "Repeated camera/framing CAM_TRACK_02 \u00b7 L01 2",
+        "Repeated camera/framing CAM_WIDE_03 \u00b7 L01 3",
+        "Repeated camera/framing CAM_ECU_06 \u00b7 L03 1",
+        "Repeated camera/framing CAM_TRACK_07 \u00b7 L03 2",
+        "Repeated camera/framing CAM_ECU_08 \u00b7 L04 1",
+        "Repeated camera/framing CAM_TRACK_09 \u00b7 L04 2",
+        "Repeated camera/framing CAM_ECU_10 \u00b7 L05 1",
+        "Repeated camera/framing CAM_ECU_12 \u00b7 L06a 1",
+        "Repeated camera/framing CAM_TRACK_13 \u00b7 L06a 2",
+        "Repeated camera/framing CAM_ECU_14 \u00b7 L06b 1",
+        "Repeated camera/framing CAM_OTS_15 \u00b7 L07 1",
+        "Repeated camera/framing CAM_WIDE_16 \u00b7 L08 1",
+        "Repeated camera/framing CAM_TRACK_17 \u00b7 L08 2",
+        "Repeated camera/framing CAM_WIDE_18 \u00b7 L09 1",
+        "Repeated camera/framing CAM_TRACK_19 \u00b7 L09 2",
+        "Repeated camera/framing CAM_ECU_20 \u00b7 L10 1",
+        "Repeated camera/framing CAM_TRACK_21 \u00b7 L10 2",
+        "Repeated camera/framing CAM_ECU_22 \u00b7 L10 3",
+        "Repeated camera/framing CAM_TRACK_24 \u00b7 L11 2",
+        "Stakes cap height below threshold at 1",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1",
+        "Stakes has no number at 1",
+        "Stakes missing qa_event_beat at 1",
+        "Stakes cap height below threshold at 60",
+        "Stakes needs white/yellow text and verified dark plate/outline at 60",
+        "Stakes has no number at 60",
+        "Stakes missing qa_event_beat at 60",
+        "Stakes cap height below threshold at 118",
+        "Stakes needs white/yellow text and verified dark plate/outline at 118",
+        "Stakes has no number at 118",
+        "Stakes missing qa_event_beat at 118",
+        "Stakes cap height below threshold at 177",
+        "Stakes needs white/yellow text and verified dark plate/outline at 177",
+        "Stakes has no number at 177",
+        "Stakes missing qa_event_beat at 177",
+        "Stakes cap height below threshold at 247",
+        "Stakes needs white/yellow text and verified dark plate/outline at 247",
+        "Stakes has no number at 247",
+        "Stakes missing qa_event_beat at 247",
+        "Stakes cap height below threshold at 316",
+        "Stakes needs white/yellow text and verified dark plate/outline at 316",
+        "Stakes has no number at 316",
+        "Stakes missing qa_event_beat at 316",
+        "Stakes cap height below threshold at 391",
+        "Stakes needs white/yellow text and verified dark plate/outline at 391",
+        "Stakes has no number at 391",
+        "Stakes missing qa_event_beat at 391",
+        "Stakes cap height below threshold at 466",
+        "Stakes needs white/yellow text and verified dark plate/outline at 466",
+        "Stakes has no number at 466",
+        "Stakes missing qa_event_beat at 466",
+        "Stakes cap height below threshold at 524",
+        "Stakes needs white/yellow text and verified dark plate/outline at 524",
+        "Stakes has no number at 524",
+        "Stakes missing qa_event_beat at 524",
+        "Stakes cap height below threshold at 581",
+        "Stakes needs white/yellow text and verified dark plate/outline at 581",
+        "Stakes missing qa_event_beat at 581",
+        "Stakes cap height below threshold at 646",
+        "Stakes needs white/yellow text and verified dark plate/outline at 646",
+        "Stakes missing qa_event_beat at 646",
+        "Stakes cap height below threshold at 711",
+        "Stakes needs white/yellow text and verified dark plate/outline at 711",
+        "Stakes missing qa_event_beat at 711",
+        "Stakes cap height below threshold at 757",
+        "Stakes needs white/yellow text and verified dark plate/outline at 757",
+        "Stakes missing qa_event_beat at 757",
+        "Stakes cap height below threshold at 803",
+        "Stakes needs white/yellow text and verified dark plate/outline at 803",
+        "Stakes missing qa_event_beat at 803",
+        "Stakes cap height below threshold at 878",
+        "Stakes needs white/yellow text and verified dark plate/outline at 878",
+        "Stakes missing qa_event_beat at 878",
+        "Stakes cap height below threshold at 941",
+        "Stakes needs white/yellow text and verified dark plate/outline at 941",
+        "Stakes has no number at 941",
+        "Stakes missing qa_event_beat at 941",
+        "Stakes cap height below threshold at 997",
+        "Stakes needs white/yellow text and verified dark plate/outline at 997",
+        "Stakes has no number at 997",
+        "Stakes missing qa_event_beat at 997",
+        "Stakes cap height below threshold at 1054",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1054",
+        "Stakes has no number at 1054",
+        "Stakes missing qa_event_beat at 1054",
+        "Stakes cap height below threshold at 1100",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1100",
+        "Stakes has no number at 1100",
+        "Stakes missing qa_event_beat at 1100",
+        "Stakes cap height below threshold at 1147",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1147",
+        "Stakes has no number at 1147",
+        "Stakes missing qa_event_beat at 1147",
+        "Stakes cap height below threshold at 1203",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1203",
+        "Stakes has no number at 1203",
+        "Stakes missing qa_event_beat at 1203",
+        "Stakes cap height below threshold at 1260",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1260",
+        "Stakes has no number at 1260",
+        "Stakes missing qa_event_beat at 1260",
+        "Stakes cap height below threshold at 1316",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1316",
+        "Stakes has no number at 1316",
+        "Stakes missing qa_event_beat at 1316",
+        "Stakes cap height below threshold at 1380",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1380",
+        "Stakes has no number at 1380",
+        "Stakes missing qa_event_beat at 1380",
+        "Stakes cap height below threshold at 1443",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1443",
+        "Stakes missing qa_event_beat at 1443",
+        "Stakes cap height below threshold at 1510",
+        "Stakes needs white/yellow text and verified dark plate/outline at 1510",
+        "Stakes missing qa_event_beat at 1510"
+      ],
+      "hook": {
+        "frames": 59,
+        "effective_hold_frames": 176,
+        "camera_move_m": 0.09999993834642655,
+        "camera_rotation_deg": 0.5650972484457388,
+        "spectacle_objects": [
+          "MrsClaus_Root"
+        ],
+        "inferred": true,
+        "rotation_degrees": 185.39449106012952,
+        "distinct_poses": 15
+      },
+      "stakes_cap_height_px": {
+        "min": 32.153663635253906,
+        "max": 32.15423583984375
+      },
+      "numeric_stakes_states": [
+        [
+          "BLIZZARD PORTAL OPEN"
+        ],
+        [
+          "WISH BELL  /  RING 1"
+        ],
+        [
+          "BLIZZARD PORTAL OPEN"
+        ],
+        [
+          "NORTH POLE EXPRESS"
+        ],
+        [
+          "COOKIE DEBT  $200"
+        ]
+      ],
+      "ecu_count": 8,
+      "loop": {
+        "distance": 3.7997961044311523e-07,
+        "rotation_degrees": 0.0,
+        "lens_delta": 0.0
+      },
+      "idle_runs_by_kind": {
+        "arms_out": 1
+      },
+      "idle_runs": [
+        {
+          "actor": "Terry",
+          "kind": "arms_out",
+          "f0": 565,
+          "f1": 578,
+          "length": 14,
+          "line_id": "L04",
+          "camera": "CAM_TRACK_09 \u00b7 L04 2"
+        }
+      ],
+      "lint": {
+        "spoken_words": 186,
+        "header_words": 296,
+        "header_seconds": 72,
+        "measured_seconds": 52.53333333333333,
+        "gang_count": 6,
+        "urkel_count": 2,
+        "gang_pun_approval": {},
+        "planned_wpm": 155.0,
+        "issues": [
+          "Banned filler L02",
+          "gang exceeds 2 without documented user approval",
+          "Urkel exceeds 1",
+          "Header word count error >10%",
+          "Header runtime error >10%"
+        ],
+        "passed": false
+      },
+      "audio": {
+        "media": "Videos/EP32/KC-Campus-Show-EP32-Mrs-Claus-Kidnapped-My-Roommate.mp4",
+        "measured": {
+          "integrated_lufs": -14.06,
+          "true_peak_dbtp": -1.49,
+          "lra_lu": 0.8
+        },
+        "thresholds": {
+          "contrast_min": 0.15,
+          "saturation_min": 0.22,
+          "near_white_max": 0.45,
+          "mean_luma_min": 0.3,
+          "dialogue_hold_max": 75,
+          "hook_hold_max": 60,
+          "hook_rotation_min": 10.0,
+          "hook_poses_min": 3,
+          "stakes_cap_height_min": 86.0,
+          "lra_min": 1.05,
+          "duck_min": 6.0,
+          "impact_min": 3.0
+        },
+        "music_ducking": [],
+        "impacts": [],
+        "evidence_note": "Stem attenuation verifies the isolated music. It is not inferred from speech in the final mix.",
+        "issues": [
+          "LRA below threshold",
+          "Missing audio_qa.music_reference",
+          "Missing audio_qa.music_ducked",
+          "Missing audio_qa.biggest_reveal_beat",
+          "Missing audio_qa.hush",
+          "No named impact beats"
+        ],
+        "passed": false
+      },
+      "dressing": {
+        "tagged_objects": 0,
+        "tagged_prop_count": null,
+        "reason": "Historic scenes lack qa_set/qa_role metadata; no qualified dressing or extra count can be certified."
+      },
+      "story": {
+        "story_gate": null,
+        "issues": [
+          "Missing story_gate object"
+        ],
+        "passed": false
+      },
+      "source": {
+        "opened": true,
+        "source": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP32/Mrs Claus Kidnapped My Roommate.blend",
+        "source_sha256": "999dffb408c5c726d3ea1307d35d2a902cf93ad78de977a0a544cbf548068f9a",
+        "source_unchanged": true,
+        "sounds": [
+          {
+            "name": "EP32-bed.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\EP32-bed.wav"
+          },
+          {
+            "name": "L01_KC_VO.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L01_KC_VO.wav"
+          },
+          {
+            "name": "L02_Caldie.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L02_Caldie.wav"
+          },
+          {
+            "name": "L03_Wayne.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L03_Wayne.wav"
+          },
+          {
+            "name": "L04_Terry.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L04_Terry.wav"
+          },
+          {
+            "name": "L05_Wayne.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L05_Wayne.wav"
+          },
+          {
+            "name": "L06a_Mir.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L06a_Mir.wav"
+          },
+          {
+            "name": "L06b_Michael.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L06b_Michael.wav"
+          },
+          {
+            "name": "L07_Wayne.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L07_Wayne.wav"
+          },
+          {
+            "name": "L08_MrsClaus.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L08_MrsClaus.wav"
+          },
+          {
+            "name": "L09_Wayne.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L09_Wayne.wav"
+          },
+          {
+            "name": "L10_MrM.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L10_MrM.wav"
+          },
+          {
+            "name": "L11_KC.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L11_KC.wav"
+          },
+          {
+            "name": "L12_KC_VO.wav",
+            "packed": true,
+            "path": "//..\\..\\Audio\\EP32\\locked\\L12_KC_VO.wav"
+          }
+        ],
+        "audio_sample_rate": 48000,
+        "frames": [
+          "mid-000-f0030.png",
+          "mid-001-f0088.png",
+          "mid-002-f0147.png",
+          "mid-003-f0211.png",
+          "mid-004-f0281.png",
+          "mid-005-f0353.png",
+          "mid-006-f0428.png",
+          "mid-007-f0494.png",
+          "mid-008-f0552.png",
+          "mid-009-f0613.png",
+          "mid-010-f0678.png",
+          "mid-011-f0733.png",
+          "mid-012-f0779.png",
+          "mid-013-f0840.png",
+          "mid-014-f0909.png",
+          "mid-015-f0968.png",
+          "mid-016-f1025.png",
+          "mid-017-f1076.png",
+          "mid-018-f1123.png",
+          "mid-019-f1174.png",
+          "mid-020-f1231.png",
+          "mid-021-f1287.png",
+          "mid-022-f1347.png",
+          "mid-023-f1411.png",
+          "mid-024-f1476.png",
+          "mid-025-f1543.png"
+        ]
+      }
+    }
+  },
+  "findings": [
+    "Installation and regression checks complete. Full reference calibration is PARTIAL, not PASS.",
+    "EP12 packed scene opened with packed media. Rendered exactly 39 camera-midpoint PNGs at 1080x1920, and mixed packed audio to 48000-Hz WAV. EP32 uses 26 decoded existing MP4 samples and read-only saved animation metadata. No EP32/EP33 rendering, episode deliverable edits or new episode creation.",
+    "Camera names cannot reset the hold clock. EP12 first camera spans 66 frames but moves 6.556 m. EP32 repeats the same framing over 176 frames, with only 0.100 m drift. 60-frame static-hook gate separates them.",
+    "Contrast contradiction: EP12 nonblack RMS minimum 0.137657 and median 0.197379; EP32 minimum 0.204492 and median 0.252116. A minimum-RMS threshold that passes EP12 cannot fail EP32. The mandated full-frame RMS measure does not agree with the subjective flat-lighting criticism. Keep .15 and report the failure; do not invert the metric.",
+    "Color: keep mean saturation >=.22 and near-white share <=.45. EP12 maximum near-white .344076 vs EP32 .601902 already separates overexposure. EP12 saturation minimum .124581 also fails the proposed saturation default. Its black button sample is zero luma/contrast/saturation, so an all-camera PASS cannot be obtained with positive minima.",
+    "Stakes: EP32 cap height 32.15 px fails 86 px. EP12 has no STAKES_LABEL object or numeric stakes states. There is no EP12 positive label-size reference; lowering a threshold cannot create the missing label.",
+    "Hook animation: EP12 effect motion totals 61.736 degrees but only one distinct keyed pose is present inside frames 1-90. EP32 MrsClaus rig motion totals 185.394 degrees and 15 distinct keyed poses. Retain >=10 degrees and >=3 poses. These transform measurements alone cannot certify convincing action choreography.",
+    "LRA calibration: EP12 raw packed mix 1.30 LU vs EP32 encoded master .80 LU. Choose 1.05 LU (midpoint), replacing default 3 LU. EP12 raw mix is -17.38 LUFS / -5.20 dBTP, while EP32 is -14.06 LUFS / -1.49 dBTP. The raw packed mix has not undergone the release mastering stage, so do not relax the fixed -14 LUFS delivery target to make it pass.",
+    "Music ducking/hush cannot be measured independently from a mixed music+effects bed and speech. Neither historic timeline supplies isolated unducked/ducked music stems or a reveal-hush interval. Source code shows EP12 duck factor .57 (4.88 dB), below 6 dB; that is source-code evidence, not per-line measurement from the packed mix. Keep 6 dB and 0.3-0.6 s hush; missing evidence FAILs.",
+    "Impact peaks use final-mix EBU momentary peaks and K-weighted loudness of the exact preceding one-second segment. EP12 desk_slam +0.443 LU, dome_slam +0.525 LU, receiver_hit -1.988 LU all fail +3 LU. EP32 has no explicitly classified impact beats in its timeline. No defensible two-reference impact threshold can be fitted. Keep +3 LU.",
+    "Arms-out remains >45 degrees both arms, difference <15 degrees, facing <=20 degrees, for >12 frames while visibly speaking. Idle remains >30 frames below 0.5 degrees / 2 mm. Historical failures are listed, not erased through episode-specific exceptions.",
+    "Lint is editorial: gang <=2, Urkel <=1, no banned filler/readout, header error <=10%. EP12 has 258 words / 74.633 s / gang 4 / Urkel 1; EP32 has 186 words / 52.533 s / gang 6 / Urkel 2, while its header claims 296 words / 72 s. Both predate the new lint rules and fail strict diagnostics.",
+    "Set dressing and story_gate are newly required evidence. Historical scenes have no qualified set tags and historical reports have no story_gate. They cannot serve as automatic PASS references for these fields. Future gates validate metadata/geometry and author-attested story evidence; Kendal still reviews narrative truth and outfit/art quality.",
+    "Regression validation: eight Python unit tests pass. Blender fixtures verify 12/13-frame arms boundaries, explicit exception windows, small/large cap projection, missing/complete interior dressing, and missing common-room extras. PowerShell syntax and locked-episode/cross-episode path refusal are checked. A complete future production run is deliberately not performed because no new episode was requested.",
+    "Known automation limits: outfit palette/ID counts do not replace visual wardrobe review; shadow/key/fill artistic quality is assessed through measured look plus human review; the story schema cannot prove the authored resolution is satisfying. Existing shot/clipping behavior is preserved."
+  ]
+}

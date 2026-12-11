@@ -1,0 +1,15 @@
+{
+  "calibration_status": "partial; full EP12 PASS is not achievable under the requested measurements",
+  "thresholds": {"lra_min": 1.05},
+  "chosen_values": {
+    "lra_min": "1.05 LU, midpoint of EP12 raw packed mix 1.30 LU and EP32 master 0.80 LU",
+    "camera_meaningful_movement": "0.25 m / 5 degrees / 3 mm lens; EP12 moves 6.556 m, EP32 repeats a 0.100 m drift",
+    "contrast_min": "Keep 0.15. EP12 nonblack minimum 0.137657 vs EP32 minimum 0.204492. No minimum threshold can pass all EP12 frames and fail EP32 contrast.",
+    "saturation_min": "Keep 0.22. EP12 nonblack minimum 0.124581 vs EP32 minimum 0.133903; same separation problem.",
+    "near_white_max": "Keep 0.45. EP12 maximum 0.344076, EP32 maximum 0.601902; already separates.",
+    "stakes_cap_height_min": "Keep 86 px at 1920. EP32 measures 32.15 px. EP12 has no STAKES_LABEL, so no positive-reference size exists.",
+    "hook_hold_max": "Keep 60 frames, with meaningful movement/cut. EP12 moves during its 66-frame first camera; EP32 repeated framing lasts 176 frames.",
+    "hook_poses_min": "Keep 3; EP12 effect transforms provide only one distinct keyed pose within frames 1-90. Historic animation is not edited.",
+    "other_rules": "Keep the explicit section 3.6 defaults. Missing historic evidence is reported, never waived."
+  }
+}

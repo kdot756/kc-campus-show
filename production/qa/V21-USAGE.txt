@@ -1,0 +1,53 @@
+FUTURE EPISODES ONLY — EP34 onward
+
+Copy/configure production/episode-qa.example.json, then run:
+  powershell -File production/complete-epNN.ps1 -Config path/to/episode-qa.json -Stage Validate
+  powershell -File production/complete-epNN.ps1 -Config path/to/episode-qa.json -Stage Render
+For an audio-only repair, run -Stage Encode. This does not invoke the 3D renderer.
+The template refuses EP01-EP33 before creating any episode output.
+
+Prepare the real timeline and captions first. The template runs script lint,
+pacing, story evidence, build, geometric shots, every-frame clipping, idle/arms,
+look and set dressing; any FAIL stops. Then render/encode, audio gate, stop on
+FAIL. It records story_gate and all gate results in render-report.json even
+when the post-encode audio gate fails. Episode-specific build/render/finish
+scripts must report missing frames/encode errors themselves.
+
+Metadata contract: qa/v21-contract.example.json. scene['qa_v21'] is JSON.
+Use real mesh/curve/font tags for dressing, wall details, colored wall surfaces,
+and vehicle/building detail. Each shot needs set_id and subject. The unchanged
+legacy checker is run separately for each camera. Background extras need
+qa_background_extra=True and a distinct qa_outfit_id; the gate projects heads
+and ray-checks occlusion at shot start/middle/end. Visual outfit review remains
+necessary; an outfit ID is author evidence, not proof of visually distinct art.
+
+Stakes labels must be FONT objects named STAKES_LABEL*. qa_plate names their
+actual dark backing object. qa_outline can instead name an actual dark outline
+object extending >=3 px around the text. Numeric states need qa_event_beat,
+referencing the exact triggering beat. Font H geometry measures cap height.
+Animated variants must retain their names and visibility windows.
+
+Tag spectacle_objects explicitly. Armatures include evaluated pose bones;
+R6 empties include descendants. Blizzard geometry uses connected components
+to count flakes (>=200); wind_streak_objects must name real effect objects.
+Exception windows require both a named scene marker ARMS_UP_* or MIR_FREEZE*
+and explicit f0/f1, to prevent an unbounded exemption.
+
+Audio evidence: save the isolated music BEFORE and AFTER ducking at 48 kHz,
+aligned to program frame 1. Reference and ducked stems must have identical
+musical content and gain apart from ducking/hush. Do not include effects or
+speech in these stems. Add audio_qa paths, impact beats, reveal beat and hush
+start/end seconds to timeline.json. The final MP4 supplies LUFS, dBTP, LRA and
+momentary impact peaks. The isolated stems supply per-line duck attenuation.
+The hush is 0.3-0.6 seconds ending within 0.1 s before the reveal and at least
+12 dB below its unducked reference. Missing evidence FAILs.
+
+Story gate fields are author-attested. The check validates IDs/order, explicit
+booleans and resolution evidence. Kendal reviews whether the story actually
+delivers that resolution. It cannot be inferred reliably from words alone.
+
+Legacy <=EP33 look/idle/lint behavior is preserved in *_v2.py. --v21 explicitly
+selects strict diagnostics; never invoke legacy episode pipelines to calibrate.
+Calibration outputs stay under production/blender/renders/calibration/.
+Do not treat missing historic metadata as a PASS. See v21-calibration-report.txt
+for the partial calibration and the mathematically incompatible requirements.

@@ -1,0 +1,13 @@
+{
+  "episode": "EP34",
+  "script": "Scripts/ep34_catch_santa_on_camera_KC.md",
+  "timeline": "Audio/EP34/timeline.json",
+  "build_script": "ep34.py",
+  "blend": "production/blender/ep34.blend",
+  "render_script": "review_ep34.py",
+  "render_args": "frames 1 PROGRAM_END_EXCLUSIVE",
+  "finish_script": "finish-ep34.py",
+  "master": "Videos/EP34/KC-Campus-Show-EP34-Title.mp4",
+  "render_report": "Videos/EP34/render-report.json",
+  "story_gate": "Audio/EP34/story-gate.json"
+}

@@ -1,0 +1,51 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "Our hall director told us to get a picture of Santa on Christmas Eve—and what showed up on our dorm roof left zero footprints in the snow! Freeze, Santa! Smile for the newsletter! Up on the roof! Business one-oh-one—boost! On three! I got you! Grab the book! Give me that. Say cheese! Yo… look at my textbook.",
+    "prompt": "Our hall director told us to get a picture of Santa on Christmas Eve—and what showed up on our dorm roof left zero footprints in the snow!\nFreeze, Santa! Smile for the newsletter!\nUp on the roof! Business one-oh-one—boost! On three!\nI got you! Grab the book!\nGive me that. Say cheese!\nYo… look at my textbook."
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "model": "eleven_multilingual_v2",
+    "text": "Evening, boys! Campus alert says somebody spotted the big man in red near Miller Hall. Snap a photo for the newsletter—and no, I don't even want to know how y'all get it.",
+    "prompt": "Evening, boys! Campus alert says somebody spotted the big man in red near Miller Hall. Snap a photo for the newsletter—and no, I don't even want to know how y'all get it."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Say less, Erkle! I built a quantum night-vision camera out of a disposable camera, two batteries, copper wire, and Reynolds Wrap! Go, go! He's cutting past the lampposts! My retinas! Who put the flash on maximum?! I can't! I'm still seeing purple dots, bro! Somebody aim me! Wait… zero pixels! How did the flash erase the image?!",
+    "prompt": "Say less, Erkle! I built a quantum night-vision camera out of a disposable camera, two batteries, copper wire, and Reynolds Wrap!\nGo, go! He's cutting past the lampposts!\nMy retinas! Who put the flash on maximum?!\nI can't! I'm still seeing purple dots, bro! Somebody aim me!\nWait… zero pixels! How did the flash erase the image?!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 210,
+    "minimum_pitch": 0.85,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Stop calling me that, bro! My name is Michael! And look—red coat by the quad trees! Bro, you did! Wait—you hear those sleigh bells? On the roof! Bro, this roof is straight ice—I'm sliding! I'm going off the edge! There he is! Take the picture, Meer! \"Keep keeping the dorm safe, boys. Merry Christmas.\" Bro… zero footprints.",
+    "prompt": "Stop calling me that, bro! My name is Michael! And look—red coat by the quad trees!\nBro, you did! Wait—you hear those sleigh bells? On the roof!\nBro, this roof is straight ice—I'm sliding! I'm going off the edge!\nThere he is! Take the picture, Meer!\n\"Keep keeping the dorm safe, boys. Merry Christmas.\"\nBro… zero footprints."
+  },
+  {
+    "who": "Mall Santa",
+    "file": "adam/MallSanta.mp3",
+    "pitch": 0.82,
+    "tempo": 1.12,
+    "model": "eleven_v3",
+    "text": "Easy, kids! I'm Gary from the Oakridge Mall—my shift ended an hour ago! Merry Christmas, I guess. Now get off my beard.",
+    "prompt": "Easy, kids! I'm Gary from the Oakridge Mall—my shift ended an hour ago!\nMerry Christmas, I guess. Now get off my beard."
+  }
+]

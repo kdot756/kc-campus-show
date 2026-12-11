@@ -1,0 +1,13 @@
+{
+  "episode": "EP35",
+  "script": "Scripts/ep35_hall_director_fired_KC.md",
+  "timeline": "Audio/EP35/timeline.json",
+  "build_script": "ep35.py",
+  "blend": "production/blender/ep35.blend",
+  "render_script": "review_ep35.py",
+  "render_args": "frames 1 PROGRAM_END_EXCLUSIVE",
+  "finish_script": "finish-ep35.py",
+  "master": "Videos/EP35/KC-Campus-Show-EP35-Title.mp4",
+  "render_report": "Videos/EP35/render-report.json",
+  "story_gate": "Audio/EP35/story-gate.json"
+}

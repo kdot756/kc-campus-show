@@ -1,0 +1,36 @@
+{
+  "script_header_example": "Word count: 240\nRuntime seconds: 72",
+  "scene_custom_property_qa_v21_JSON": {
+    "spectacle_objects": ["Boss_Root"],
+    "spectacle_effect": {"kind": "blizzard", "objects": ["Snow mesh"], "wind_streak_objects": ["Wind streaks"]},
+    "exception_windows": [{"name": "ARMS_UP_SURRENDER", "f0": 100, "f1": 120}],
+    "sets": [{"id": "lobby", "kind": "interior"}, {"id": "plaza", "kind": "exterior"}],
+    "vehicles": [{"id": "car"}],
+    "buildings": [{"id": "dorm"}]
+  },
+  "object_custom_properties_examples": {
+    "dressing_mesh": {"qa_set": "lobby", "qa_role": "dressing", "qa_prop_id": "lamp01"},
+    "wall_detail_mesh": {"qa_set": "lobby", "qa_role": "wall_detail", "qa_prop_id": "poster01"},
+    "colored_wall_mesh": {"qa_set": "lobby", "qa_role": "wall_surface"},
+    "extra_root": {"qa_background_extra": true, "qa_outfit_id": "blue-hoodie"},
+    "asset_detail_mesh": {"qa_asset": "car", "qa_detail": "mirrors"},
+    "STAKES_LABEL_example": {"qa_plate": "Stakes dark backing", "qa_event_beat": "B1_STAKES"}
+  },
+  "shot_metadata_extra_fields": {"set_id": "plaza", "subject": "KC"},
+  "timeline_audio_qa": {
+    "music_reference": "music-reference.wav",
+    "music_ducked": "music-ducked.wav",
+    "biggest_reveal_beat": "REHOOK",
+    "hush": {"start": 29.6, "end": 30.0},
+    "impact_beats": ["IMPACT_WISH"]
+  },
+  "render_report_story_gate": {
+    "climax_line_id": "L16",
+    "kc_solves": true,
+    "plant_line_id": "L03",
+    "payoff_line_id": "L16",
+    "two_parter_requested_by_kendal": false,
+    "continues_to_next_episode": false,
+    "resolution_evidence": "Replace with what KC does with the planted item or rule, and how that resolves this episode."
+  }
+}

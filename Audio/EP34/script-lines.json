@@ -1,0 +1,162 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "Our hall director told us to get a picture of Santa on Christmas Eve—and what showed up on our dorm roof left zero footprints in the snow!",
+    "action": "FRAME 0 POSTER: a blinding flash lights a towering red silhouette leaping off the snowy roof in a spiral of gold sparks; KC, Mir and Michael stare up. HUD: SANTA RADAR.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L02",
+    "speaker": "Mr. M",
+    "vo": false,
+    "text": "Evening, boys! Campus alert says somebody spotted the big man in red near Miller Hall. Snap a photo for the newsletter—and no, I don't even want to know how y'all get it.",
+    "action": "Cozy Christmas Eve lounge, Mr. M with his mug, gesturing out the window.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L03",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Say less, Urkel! I built a quantum night-vision camera out of a disposable camera, two batteries, copper wire, and Reynolds Wrap!",
+    "action": "Giant face-fill: Mir holds up the sparking foil camera. HUD: FLASH CHARGE 999%.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Stop calling me that, bro! My name is Michael! And look—red coat by the quad trees!",
+    "action": "Michael points out the window; all three bolt.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Go, go! He's cutting past the lampposts!",
+    "action": "Full-speed chase across the snowy quad, the red figure weaving between lampposts and pines.",
+    "zone": "Quad"
+  },
+  {
+    "id": "L05a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Freeze, Santa! Smile for the newsletter!",
+    "action": "Chase across the snowy quad; KC dive-tackles a red figure into a snowbank (snow burst).",
+    "zone": "Quad"
+  },
+  {
+    "id": "L05b",
+    "speaker": "Mall Santa",
+    "vo": false,
+    "text": "Easy, kids! I'm Gary from the Oakridge Mall—my shift ended an hour ago!",
+    "action": "Gary sits up in the snow, coffee still in hand; Mir's camera misfires, FLASH.",
+    "zone": "Quad"
+  },
+  {
+    "id": "L05c",
+    "speaker": "Mall Santa",
+    "vo": false,
+    "text": "Merry Christmas, I guess. Now get off my beard.",
+    "action": "Gary brushes snow off and stomps away.",
+    "zone": "Quad"
+  },
+  {
+    "id": "L06",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "My retinas! Who put the flash on maximum?!",
+    "action": "Re-hook: Mir staggers back from the flash; sleigh bells jingle on the roof above. HUD: TARGET ROOF.",
+    "zone": "Quad"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro, you did! Wait—you hear those sleigh bells? On the roof!",
+    "action": "Everyone looks up at the roofline.",
+    "zone": "Quad"
+  },
+  {
+    "id": "L07",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Up on the roof! Business one-oh-one—boost! On three!",
+    "action": "KC boosts Michael and Mir up the wall, then leaps after them.",
+    "zone": "Quad"
+  },
+  {
+    "id": "L07b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro, this roof is straight ice—I'm sliding! I'm going off the edge!",
+    "action": "Michael slides across the icy roof toward the edge.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L07c",
+    "speaker": "KC",
+    "vo": false,
+    "text": "I got you! Grab the book!",
+    "action": "KC dives flat and holds out the Business Law textbook; Michael grabs it at the edge.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L08",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "There he is! Take the picture, Mir!",
+    "action": "A tall red silhouette by the chimney.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L08b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "I can't! I'm still seeing purple dots, bro! Somebody aim me!",
+    "action": "Mir squints, waving the camera blindly.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L08c",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Give me that. Say cheese!",
+    "action": "Hush, then KC snaps it: FLASH-BOOM, hit-stop, the figure vanishes in gold sparks.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L09a",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Wait… zero pixels! How did the flash erase the image?!",
+    "action": "Mir shakes the blank camera.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L09b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Yo… look at my textbook.",
+    "action": "A glowing golden sleigh bell and a gold-ink note sit on KC's textbook.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L10a",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "\"Keep keeping the dorm safe, boys. Merry Christmas.\"",
+    "action": "Michael reads the note; gold sparkles drift into the stars.",
+    "zone": "Roof"
+  },
+  {
+    "id": "L10b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro… zero footprints.",
+    "action": "Callback: the camera tilts to the untouched snow, matching the opening frame.",
+    "zone": "Roof"
+  }
+]

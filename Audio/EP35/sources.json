@@ -1,0 +1,70 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "Our hall director took the blame so we wouldn't lose our jobs—so we raided an underground vault to save his! Nah, Mr. M, you always have our backs! Split up! Make it chase you around the pillars! Then I go on two. Timing is everything. Special delivery, Dean Vance—Business one-oh-one!",
+    "prompt": "Our hall director took the blame so we wouldn't lose our jobs—so we raided an underground vault to save his!\nNah, Mr. M, you always have our backs!\nSplit up! Make it chase you around the pillars!\nThen I go on two. Timing is everything.\nSpecial delivery, Dean Vance—Business one-oh-one!"
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "model": "eleven_multilingual_v2",
+    "text": "It's alright, guys… I'll just be homeless and have no job, and y'all will get another C.D. Don't worry about old Cam. Step aside, boys. Back when I did my bid upstate, locks were way heavier than this. Appreciate y'all, fellas. Now see, what really happened down in that vault—never mind, I don't even want to know!",
+    "prompt": "It's alright, guys… I'll just be homeless and have no job, and y'all will get another C.D. Don't worry about old Cam.\nStep aside, boys. Back when I did my bid upstate, locks were way heavier than this.\nAppreciate y'all, fellas. Now see, what really happened down in that vault—never mind, I don't even want to know!"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Stand back, Erkle! Cracking this vault with an electric whisk, two batteries, copper wire, and Reynolds Wrap! The trophy's behind a laser grid! It resets every three seconds!",
+    "prompt": "Stand back, Erkle! Cracking this vault with an electric whisk, two batteries, copper wire, and Reynolds Wrap!\nThe trophy's behind a laser grid! It resets every three seconds!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 210,
+    "minimum_pitch": 0.85,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Bro, it's swinging at us! Duck, duck, duck! Remind me never to miss curfew again! Bro… the golem followed us home.",
+    "prompt": "Bro, it's swinging at us! Duck, duck, duck!\nRemind me never to miss curfew again!\nBro… the golem followed us home."
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "I've seen this before, gang! Return Dean Vance's nineteen eighty-four trophy from the Sub-Level Vault and he has to tear up that pink slip, gang! It's got my trail mix! Somebody help me!",
+    "prompt": "I've seen this before, gang! Return Dean Vance's nineteen eighty-four trophy from the Sub-Level Vault and he has to tear up that pink slip, gang!\nIt's got my trail mix! Somebody help me!"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/DeanVance.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Taking responsibility for those boys' fountain disaster is noble, Cam—and stupid! Pack your desk by five! You're FIRED! My nineteen eighty-four trophy! ...Fine! Tear up the pink slip, Cam—you're rehired! Now get out!",
+    "prompt": "Taking responsibility for those boys' fountain disaster is noble, Cam—and stupid! Pack your desk by five! You're FIRED!\nMy nineteen eighty-four trophy! ...Fine! Tear up the pink slip, Cam—you're rehired! Now get out!"
+  },
+  {
+    "who": "Vault Golem",
+    "file": "adam/VaultGolem.mp3",
+    "pitch": 0.72,
+    "tempo": 1.04,
+    "model": "eleven_v3",
+    "text": "INTRUDERS DETECTED. INITIATING LOCKDOWN.",
+    "prompt": "INTRUDERS DETECTED. INITIATING LOCKDOWN."
+  }
+]

@@ -1,0 +1,234 @@
+{
+  "remove_videos": [
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP17/KC-Campus-Show-EP17-The-Shadow-League-Controller.mp4",
+      "bytes": 57287940
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP18/Hair Voice Effects Revision/previous-ep16style-export/KC-Campus-Show-EP18-No-Yelling-on-Game-Night-Hair-Voice-Effects-Revision.mp4",
+      "bytes": 47666782
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP18/Pacing Revision/KC-Campus-Show-EP18-No-Yelling-on-Game-Night-Pacing-Revision.mp4",
+      "bytes": 62340103
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP18/KC-Campus-Show-EP18-No-Yelling-on-Game-Night.mp4",
+      "bytes": 158070671
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP19/previous-first-cut/KC-Campus-Show-EP19-Shes-Going-Gang-Part-1.mp4",
+      "bytes": 55873027
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP20/previous-clipping-cut/KC-Campus-Show-EP20-Shes-Going-Gang-Part-2.mp4",
+      "bytes": 112898683
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/Extended Cut - Final Blocking/Pacing and Clipping Fix/KC-Campus-Show-EP22-Carols-Ninja-Ambush-Pacing-and-Clipping-Fix.mp4",
+      "bytes": 45263539
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/Extended Cut - Final Blocking/KC-Campus-Show-EP22-Carols-Ninja-Ambush-Extended-Cut.mp4",
+      "bytes": 43728113
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/Extended Cut/KC-Campus-Show-EP22-Carols-Ninja-Ambush-Extended-Cut.mp4",
+      "bytes": 44226959
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/Continuity Revision/KC-Campus-Show-EP22-Carols-Ninja-Ambush-Continuity-Revision.mp4",
+      "bytes": 41544679
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/Action Revision/KC-Campus-Show-EP22-Carols-Ninja-Ambush-Action-Revision.mp4",
+      "bytes": 31842408
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/KC-Campus-Show-EP22-Carols-Ninja-Ambush.mp4",
+      "bytes": 29661196
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/Action Revision/EP22 Action Motion Preview.mp4",
+      "bytes": 1517106
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP23/KC-Campus-Show-EP23-All-Day-Every-Day.mp4",
+      "bytes": 45198173
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/Audit Revision - Combined Camera and Dialogue Verified/KC-Campus-Show-EP24-Combined-Audit-Revision.mp4",
+      "bytes": 51781661
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/Audit Revision - Pacing and Dialogue/KC-Campus-Show-EP24-Pacing-and-Dialogue-Revision.mp4",
+      "bytes": 46974828
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/Audit Revision - Director Final/KC-Campus-Show-EP24-The-Gender-Flipped-Dimension-Audit-Revision.mp4",
+      "bytes": 47806514
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/Audit Revision/KC-Campus-Show-EP24-The-Gender-Flipped-Dimension.mp4",
+      "bytes": 48899243
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/Dialogue Revision/KC-Campus-Show-EP24-The-Gender-Flipped-Dimension.mp4",
+      "bytes": 71615177
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/Impact and Performance Revision/KC-Campus-Show-EP24-The-Gender-Flipped-Dimension.mp4",
+      "bytes": 72555866
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/First Master - QC/KC-Campus-Show-EP24-The-Gender-Flipped-Dimension.mp4",
+      "bytes": 69398647
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/renders/EP22/smooth-review/EP22-Motion-Comparison.mp4",
+      "bytes": 2031110
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/renders/EP26/fight-preview.mp4",
+      "bytes": 777843
+    },
+    {
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/renders/EP26/before-pacing-fix/original-master.mp4",
+      "bytes": 38318976
+    }
+  ],
+  "keep_masters": [
+    {
+      "bytes": 64532236,
+      "sha256": "037752016501A43ACEE16B26D18536320616BB00C6B464AE930459EF562D3DC4",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP17/Revised/KC-Campus-Show-EP17-The-Shadow-League-Controller-Revised.mp4"
+    },
+    {
+      "bytes": 53214362,
+      "sha256": "64A5463F266F133D845A9B87601DB6884C7045DF6F67B7F8C49B637A46893B46",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP18/Hair Voice Effects Revision/KC-Campus-Show-EP18-No-Yelling-on-Game-Night-Hair-Voice-Effects-Revision.mp4"
+    },
+    {
+      "bytes": 57793349,
+      "sha256": "D8DDE3BB74430003F3FF1BE7B5EBE1A6BA3C6FEF7BF957055248425D0A333A54",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP19/KC-Campus-Show-EP19-Shes-Going-Gang-Part-1.mp4"
+    },
+    {
+      "bytes": 111312701,
+      "sha256": "0D4814E4645DA0F9562BCEF964C25BE1062A46A53E1F5344CC233D8D59634A40",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP20/KC-Campus-Show-EP20-Shes-Going-Gang-Part-2.mp4"
+    },
+    {
+      "bytes": 76196201,
+      "sha256": "C9DE2B2AE9986AAAAC186C883BE20E8DAE274F27C74FBE7C5AE6E5C5F36495D7",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP21/Crunk Mir/KC-Campus-Show-EP21-Crunk-Mir.mp4"
+    },
+    {
+      "bytes": 44463549,
+      "sha256": "C5D9EF39E912A6F8DA96520602219D492DE6BEB0E6A0EED19A1917591E39036B",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP22/Extended Cut - Final Blocking/Smooth Motion/KC-Campus-Show-EP22-Carols-Ninja-Ambush-Smooth-Motion.mp4"
+    },
+    {
+      "bytes": 43606489,
+      "sha256": "6C7A58BA455540713B5CA22D8D6D7CD5D454B39BEECB4B38670367E8381DC130",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP23/Extended Cut/KC-Campus-Show-EP23-All-Day-Every-Day-Extended-Cut.mp4"
+    },
+    {
+      "bytes": 28920397,
+      "sha256": "821CEB9056FEF1E99CD86AE70744F316F9CE4288F37D569F1DFE67F32AE4A86E",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP24/Lip-Sync Camera Lock Master/KC-Campus-Show-EP24-Lip-Sync-Camera-Lock.mp4"
+    },
+    {
+      "bytes": 40838690,
+      "sha256": "9E07B3591BC3FC046156CA1649D1444EFA5E57E201737D2BF77EE0F08B39B78D",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP25/KC-Campus-Show-EP25-Our-First-Shift-In-Haunted-Blackwood-Hall.mp4"
+    },
+    {
+      "bytes": 33631429,
+      "sha256": "19C6CA254D691A2BDFD3208A095DA37096FBEEA20AFFDC8023ED51663AA3CC6D",
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/Videos/EP26/KC-Campus-Show-EP26-The-Neural-Cramming-Router.mp4"
+    }
+  ],
+  "created": "2026-12-08T21:48:42.9965202-05:00",
+  "total_bytes": 5011303263.0,
+  "workspace": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show",
+  "remove_frame_directories": [
+    {
+      "bytes": null,
+      "files": 0,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep17"
+    },
+    {
+      "bytes": null,
+      "files": 0,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_carol"
+    },
+    {
+      "bytes": null,
+      "files": 0,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_carol_bcf3552a3e53"
+    },
+    {
+      "bytes": 83017442.0,
+      "files": 240,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_fix_197bf1f6c2a1"
+    },
+    {
+      "bytes": 729276312.0,
+      "files": 2122,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_fix_4c93c6154fee"
+    },
+    {
+      "bytes": 96424150.0,
+      "files": 280,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_fix_7b7951d92573"
+    },
+    {
+      "bytes": 726702670.0,
+      "files": 2122,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_fix_e3935616d0e2"
+    },
+    {
+      "bytes": 91216860.0,
+      "files": 260,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_fix_fb078436fa43"
+    },
+    {
+      "bytes": 731421799.0,
+      "files": 2122,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_smooth_2e92c4b2b510"
+    },
+    {
+      "bytes": 707394915.0,
+      "files": 2038,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep22_smooth_e5f237a6e9e3"
+    },
+    {
+      "bytes": 10675189.0,
+      "files": 64,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep26_2fee6d02a2e7"
+    },
+    {
+      "bytes": 534879412.0,
+      "files": 2542,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep26_2ffa37af2639"
+    },
+    {
+      "bytes": 53392971.0,
+      "files": 267,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep26_338b97c92ab2"
+    },
+    {
+      "bytes": 1908437.0,
+      "files": 12,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep26_706bb072709c"
+    },
+    {
+      "bytes": 17713862.0,
+      "files": 98,
+      "path": "/opt/kc/Youtube/Shorts Rebrand/KC Campus Show/production/blender/frames_ep26_8d98c0b5f3a3"
+    }
+  ],
+  "completed": "2026-12-08T21:49:25.5356091-05:00",
+  "retained_master_hashes_verified": true
+}

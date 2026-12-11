@@ -1,0 +1,13 @@
+{
+  "episode": "EP<future number, at least 34>",
+  "script": "Scripts/epNN_slug_KC.md",
+  "timeline": "Audio/EPNN/timeline.json",
+  "build_script": "epNN.py",
+  "blend": "production/blender/epNN.blend",
+  "render_script": "review_epNN.py",
+  "render_args": "frames 1 PROGRAM_END_EXCLUSIVE",
+  "finish_script": "finish-epNN.py",
+  "master": "Videos/EPNN/KC-Campus-Show-EPNN-Title.mp4",
+  "render_report": "Videos/EPNN/render-report.json",
+  "story_gate": "Audio/EPNN/story-gate.json"
+}

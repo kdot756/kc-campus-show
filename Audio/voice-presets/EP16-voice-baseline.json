@@ -1,0 +1,32 @@
+{
+  "name": "KC Campus Show voice baseline (Episode 16, The Ultrasonic Bat)",
+  "saved": "2026-11-25",
+  "why": "Kendal asked to keep the Episode 16 voices as the usual sound for the show.",
+  "provider": "ElevenLabs",
+  "voice": {"name": "Adam - Dominant, Firm", "voice_id": "pNInz6obpgDQGcFmaJgB"},
+  "one_take_per_character": true,
+  "method": {
+    "script": "production/cut-lines-ep05.py",
+    "summary": "Each character's single Adam take is pitch-shifted with asetrate, which moves pitch AND resonance (formants) together - this is what gives EP16 its brighter, younger sound. atempo then sets the final speed.",
+    "ffmpeg_chain": "asetrate=<48000*pitch>,aresample=48000,atempo=<tempo/pitch>,highpass=f=70,acompressor=threshold=-20dB:ratio=3:attack=5:release=80,loudnorm=I=-16:TP=-1.5:LRA=7",
+    "pitch_rule": "pitch = target_hz / take median pitch, clamped to [minimum_pitch (default 1.0), maximum_pitch (default 1.65)]; a fixed 'pitch' is used when no target_hz is given.",
+    "formant_preserving_alternative": "When a Praat 'Change gender' pipeline is used instead (EP18), set the formant shift ratio to the same pitch ratio (capped at 1.5) or the voices read deeper than EP16."
+  },
+  "characters": {
+    "KC":      {"model": "eleven_multilingual_v2", "pitch": 1.45, "tempo": 1.3255, "measured_output_hz": "180-187 (narration lines ~136)"},
+    "Michael": {"model": "eleven_v3", "target_hz": 205, "maximum_pitch": 1.82, "tempo": 1.28, "measured_output_hz": "167-262, median ~195"},
+    "Wayne":   {"model": "eleven_multilingual_v2", "target_hz": 158, "minimum_pitch": 0.85, "tempo": 1.36, "measured_output_hz": "~150"},
+    "Mir":     {"model": "eleven_v3", "target_hz": 236, "maximum_pitch": 1.87, "tempo": 1.25, "measured_output_hz": "180-308, median ~224"},
+    "Coach":   {"model": "eleven_v3", "pitch": 0.91, "tempo": 1.12, "measured_output_hz": "152-183"},
+    "Terry":   {"model": "eleven_multilingual_v2", "target_hz": 216, "maximum_pitch": 1.85, "tempo": 1.25, "measured_output_hz": "~213"}
+  },
+  "not_in_ep16": {
+    "Caldie": {"model": "eleven_v3", "note": "First voiced in EP18: target ~287-303 Hz with resonance raised up to 1.5x (see production/polish-ep18.py)."}
+  },
+  "delivery_tips": [
+    "eleven_v3 takes use bracketed emotion tags ([annoyed], [cocky], [excited]...); multilingual_v2 takes use plain punctuation.",
+    "Write 'I.D.K.' for Wayne's IDK so it is spoken letter by letter.",
+    "Ask for a clear, upbeat delivery so the raw take sits near the character's range; big shifts (over ~1.5x) start to sound robotic."
+  ],
+  "sources": ["Audio/EP16/voices.json", "Audio/EP16/sources.json", "Audio/EP16/L*.wav (measured)"]
+}

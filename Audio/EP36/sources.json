@@ -1,0 +1,70 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "My best friend roasted the strongest guy in our dorm on move-out day—and turned him into the Hulk! Meer, build something! Alley-oop, Michael! Business one-oh-one! We finished move-out day in four seconds flat— and Wayne didn't land until Tuesday.",
+    "prompt": "My best friend roasted the strongest guy in our dorm on move-out day—and turned him into the Hulk!\nMeer, build something!\nAlley-oop, Michael! Business one-oh-one!\nWe finished move-out day in four seconds flat—\nand Wayne didn't land until Tuesday."
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "model": "eleven_multilingual_v2",
+    "text": "Hold up, son! Nobody's tearing up my hall! Somebody owes me a wall. Coffee's still hot, though.",
+    "prompt": "Hold up, son! Nobody's tearing up my hall!\nSomebody owes me a wall. Coffee's still hot, though."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Maybe if your afro wasn't blocking your eyes, you'd watch where you're rolling, bro! Working under pressure, Erkle! Assembling a neuro-calm collar out of a toaster coil, batteries, copper wire, and Reynolds Wrap! Collar's ready! KC, catch! Tell anger management to fix that busted afro too!",
+    "prompt": "Maybe if your afro wasn't blocking your eyes, you'd watch where you're rolling, bro!\nWorking under pressure, Erkle! Assembling a neuro-calm collar out of a toaster coil, batteries, copper wire, and Reynolds Wrap!\nCollar's ready! KC, catch!\nTell anger management to fix that busted afro too!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 210,
+    "minimum_pitch": 0.85,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Bro, his eyes are glowing green! He's getting bigger! Bro, Mr. M just went through the wall! He's still holding his mug! Wayne's gone! He's actually in the sky, bro! He's throwing the fridge! Get behind the carts! He shrank back to normal! My bat is bent in half, though. Meer, run!!",
+    "prompt": "Bro, his eyes are glowing green! He's getting bigger!\nBro, Mr. M just went through the wall! He's still holding his mug!\nWayne's gone! He's actually in the sky, bro!\nHe's throwing the fridge! Get behind the carts!\nHe shrank back to normal! My bat is bent in half, though.\nMeer, run!!"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "I've seen this before, gang! Nineteen eighty-five Gamma Rage! Come on gang, you know I got hands!",
+    "prompt": "I've seen this before, gang! Nineteen eighty-five Gamma Rage! Come on gang, you know I got hands!"
+  },
+  {
+    "who": "Crazy Chris",
+    "file": "adam/CrazyChris.mp3",
+    "pitch": 0.74,
+    "tempo": 1.18,
+    "model": "eleven_v3",
+    "text": "Move your junk cart, bro! You scratched my mini-fridge! CHRIS SMASH MOVE-OUT! WHO'S NEXT?! Wait… why do I feel so… calm? WHAT DID YOU SAY?!",
+    "prompt": "Move your junk cart, bro! You scratched my mini-fridge!\nCHRIS SMASH MOVE-OUT!\nWHO'S NEXT?!\nWait… why do I feel so… calm?\nWHAT DID YOU SAY?!"
+  },
+  {
+    "who": "Campus Officer",
+    "file": "adam/CampusOfficer.mp3",
+    "pitch": 0.91,
+    "tempo": 1.12,
+    "model": "eleven_v3",
+    "text": "Alright, Chris, you're coming with us to mandatory anger management!",
+    "prompt": "Alright, Chris, you're coming with us to mandatory anger management!"
+  }
+]

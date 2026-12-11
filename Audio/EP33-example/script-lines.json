@@ -1,0 +1,138 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "My best friend told Santa our roommate had superior rizz—and triggered a full-scale North Pole laser shootout!",
+    "action": "FRAME 0 POSTER (`LOW_ANGLE_WIDE` -> `3-FRAME SNAP-ZOOM`): Santa Claus fills `40%` of frame riding a flying reindeer firing dual candy-cane laser blasters while KC, Mir, Michael, and Caldie (`BossTerror` giant face-fill #1) dive behind snowbanks. HUD: `🔫 LASER CROSSFIRE: MAX` -> rewind whoosh at `0:04`. *(5 chars)*",
+    "zone": "Zone A: Workshop Courtyard"
+  },
+  {
+    "id": "L02",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Open the window, gang! She's making me knit ugly sweaters! Save me, gang!",
+    "action": "`ECU_FACE_REACTION` (Giant Face-Fill #2): Bright snowy exterior: Mr. M's sedan skids to a stop; Wayne bangs frantically on the frosted workshop window (`PanicSweat`) while Santa Claus sits sobbing on a snowbank outside. *(3 chars)*",
+    "zone": "Zone B: Frosted Window"
+  },
+  {
+    "id": "L03",
+    "speaker": "Santa Claus",
+    "vo": false,
+    "text": "Ho-ho-nooo… she locked me out of my own workshop for a guy in an orange tee!",
+    "action": "`MEDIUM_TWO_SHOT`: KC, Mir, Michael, and Caldie hop out of the sedan; Santa blows his nose into a giant red handkerchief. *(5 chars -> Caldie stands by car)*",
+    "zone": "Zone B: Snowbank"
+  },
+  {
+    "id": "L04a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "My bad, Santa—total accident! Let Mir explain!",
+    "action": "`OTS_DIALOGUE` -> `3-FRAME SNAP-ZOOM` (`FOV 48° -> 26°`): KC nudges Mir forward; Mir flashes a `SmugTroll` grin—Santa freezes dead in his tracks as his 2D eyes glow bright red! HUD: `🎅 SANTA RAGE: 100%`. *(5 chars)*",
+    "zone": "Zone B: Snowbank"
+  },
+  {
+    "id": "L04b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Basically, Santa, she ditched you because Wayne has superior rizz, Urkel!",
+    "action": "`OTS_DIALOGUE` -> `3-FRAME SNAP-ZOOM` (`FOV 48° -> 26°`): KC nudges Mir forward; Mir flashes a `SmugTroll` grin—Santa freezes dead in his tracks as his 2D eyes glow bright red! HUD: `🎅 SANTA RAGE: 100%`. *(5 chars)*",
+    "zone": "Zone B: Snowbank"
+  },
+  {
+    "id": "L05",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro, why would you phrase it like that?! You just put us on the permanent naughty list! Down! He's coming back armed!",
+    "action": "`ECU_FACE_REACTION` (Giant Face-Fill #3): Santa whistles sharply—a reindeer lands beside him and Santa leaps onto its back straight into his toy factory! *(5 chars -> Santa exits into factory)*",
+    "zone": "Zone A: Factory Doors"
+  },
+  {
+    "id": "L06",
+    "speaker": "Santa Claus",
+    "vo": false,
+    "text": "Nobody steals Mrs. Claus! Open fire, boys!",
+    "action": "`LOW_ANGLE_WIDE` (`0.25s` Impact Shake): *WHIRRR-CLANK!* Santa bursts back out riding the reindeer, tossing crates of glowing North Pole Laser Blasters to his elves and raining red-and-green laser bolts across the snow! *(5 chars)*",
+    "zone": "Zone A: Workshop Courtyard (`0:30` RE-HOOK)"
+  },
+  {
+    "id": "L06a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Down! Behind the car! Bro, he just vaporized the hood ornament! Mir, slide under that conveyor! Michael, quit counting violations and jump! Caldie, we need cover!",
+    "zone": "Courtyard",
+    "action": "KC dive-rolls behind the sedan as three laser bolts strike the snow. Mir slides under a toy conveyor. Michael vaults a snowbank."
+  },
+  {
+    "id": "L07",
+    "speaker": "Caldie",
+    "vo": false,
+    "text": "Hey! You singed my purple hoodie! Burna Mode—ACTIVATED! Catch this! And this!",
+    "action": "`ECU_FACE_REACTION` (`12°` Dutch Tilt) -> `[RADIAL SPEED LINES]`: Caldie's braids float up, her skin turns crimson, and roaring flames erupt (Burna Mode)—hurling giant snowballs that knock two laser blasters mid-air! HUD: `🔥 BURNA MODE: ACTIVE`. *(5 chars)*",
+    "zone": "Zone A: Workshop Courtyard"
+  },
+  {
+    "id": "L07a",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Duck, Urkel! Caldie, take the blasters! KC, I got your boost! Use the snowbank as a ramp! Go, go! I'll keep Santa looking this way!",
+    "zone": "Courtyard",
+    "action": "Mir yanks Michael clear of a laser sweep. Caldie pitches two snowballs, each knocking a blaster from an elf. KC charges the conveyor ramp."
+  },
+  {
+    "id": "L11",
+    "speaker": "Dean Vance",
+    "vo": true,
+    "text": "Why are there reindeer tracks and laser burns in my parking lot?! You're fired! You're all FIRED!",
+    "action": "`ECU_FACE_REACTION` (Giant Face-Fill #4 -> Flat `0°` Horizon): KC hangs up completely deadpan (`\"Say less\"`) while the entire squad bursts out laughing as Mr. M's sedan speeds back toward campus! *(5 chars)*",
+    "zone": "Zone B: Sedan Curb (PUNCH ENDING)"
+  },
+  {
+    "id": "L08a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Cover me! Business one-oh-one—a wish under duress is void! Mir, boost me! Michael, take the window! I'll block the lasers with my textbook. Ring that bell before he reloads!",
+    "action": "`[0.4s DEAD SILENCE]` -> `DYNAMIC_TRACKING`: KC deflects laser fire with his 800-page *Business Law* textbook while Michael leaps through the window, snatches the golden Wish Bell, and rings it -> `3-FRAME HIT-STOP` & golden shockwave! HUD: `🔔 WISH: REVERSED`. *(4 chars)*",
+    "zone": "Zone C: Workshop Interior"
+  },
+  {
+    "id": "L08b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Got the bell! I officially reverse Wayne's wish!",
+    "action": "`[0.4s DEAD SILENCE]` -> `DYNAMIC_TRACKING`: KC deflects laser fire with his 800-page *Business Law* textbook while Michael leaps through the window, snatches the golden Wish Bell, and rings it -> `3-FRAME HIT-STOP` & golden shockwave! HUD: `🔔 WISH: REVERSED`. *(4 chars)*",
+    "zone": "Zone C: Workshop Interior"
+  },
+  {
+    "id": "L09",
+    "speaker": "Mrs. Claus",
+    "vo": false,
+    "text": "Oh, my! Santa, darling, what was I doing?! And who ate all my gingerbread cookies?!",
+    "action": "`FRONT_THREE_QUARTER` (Flat `0°` Horizon): Spell breaks instantly; Mrs. Claus rushes out and hugs Santa (`HappyArc`) while Wayne tumbles out covered in cookie crumbs. *(5 chars)*",
+    "zone": "Zone A: Workshop Doors"
+  },
+  {
+    "id": "L10a",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I.D.K. gang. Thanks for the save!",
+    "action": "`MEDIUM_GROUP`: Wayne wipes crumbs off his mouth; Terry laughs beside Mr. M's sedan as Santa waves goodbye with a chuckle—until KC's phone buzzes on speaker! *(5 chars)*",
+    "zone": "Zone B: Sedan Curb"
+  },
+  {
+    "id": "L10b",
+    "speaker": "Terry",
+    "vo": false,
+    "text": "Good hustle, Wilt. Let's bounce before he checks his cookie jar, ion really care.",
+    "action": "`MEDIUM_GROUP`: Wayne wipes crumbs off his mouth; Terry laughs beside Mr. M's sedan as Santa waves goodbye with a chuckle—until KC's phone buzzes on speaker! *(5 chars)*",
+    "zone": "Zone B: Sedan Curb"
+  },
+  {
+    "id": "L12",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Gang, the cookies were worth it.",
+    "zone": "Sedan",
+    "action": "Three-second cookie button. Wayne reveals one last gingerbread cookie. Match the opening camera as Santa resumes a harmless snowball chase."
+  }
+]
