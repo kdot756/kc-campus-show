@@ -25,3 +25,5 @@ __pycache__/
 *.key
 hosts.yml
 credentials*
+.cloud-tools/
+.cloud-venv/
