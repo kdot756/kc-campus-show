@@ -1,0 +1,190 @@
+{
+ "script": "ep45_never_say_on_foe_nem_three_times_KC.md",
+ "lines": {
+  "L01": {
+   "who": "KC",
+   "file": "L01_KC_VO.wav",
+   "raw_hz": 107,
+   "pitch": 1.45,
+   "out_hz": 152,
+   "secs": 3.31
+  },
+  "L02": {
+   "who": "Mir",
+   "file": "L02_Mir.wav",
+   "raw_hz": 251,
+   "pitch": 1.0,
+   "out_hz": 253,
+   "secs": 4.16
+  },
+  "L02b": {
+   "who": "KC",
+   "file": "L02b_KC.wav",
+   "raw_hz": 224,
+   "pitch": 1.45,
+   "out_hz": 329,
+   "secs": 1.76
+  },
+  "L03": {
+   "who": "Michael",
+   "file": "L03_Michael.wav",
+   "raw_hz": 155,
+   "pitch": 1.356,
+   "out_hz": 205,
+   "secs": 3.47
+  },
+  "L03b": {
+   "who": "Michael",
+   "file": "L03b_Michael.wav",
+   "raw_hz": 163,
+   "pitch": 1.286,
+   "out_hz": 207,
+   "secs": 3.41
+  },
+  "L04": {
+   "who": "Mir",
+   "file": "L04_Mir.wav",
+   "raw_hz": 195,
+   "pitch": 1.21,
+   "out_hz": 229,
+   "secs": 6.94
+  },
+  "L05": {
+   "who": "Mir",
+   "file": "L05_Mir.wav",
+   "raw_hz": 296,
+   "pitch": 1.0,
+   "out_hz": 287,
+   "secs": 2.19
+  },
+  "L05b": {
+   "who": "KC",
+   "file": "L05b_KC.wav",
+   "raw_hz": 155,
+   "pitch": 1.45,
+   "out_hz": 222,
+   "secs": 2.09
+  },
+  "L06": {
+   "who": "Foe Nem",
+   "file": "L06_FoeNem.wav",
+   "raw_hz": 130,
+   "pitch": 0.86,
+   "out_hz": 115,
+   "secs": 2.84
+  },
+  "L06b": {
+   "who": "Mir",
+   "file": "L06b_Mir.wav",
+   "raw_hz": 247,
+   "pitch": 1.0,
+   "out_hz": 245,
+   "secs": 1.14
+  },
+  "L07": {
+   "who": "Foe Nem",
+   "file": "L07_FoeNem.wav",
+   "raw_hz": 161,
+   "pitch": 0.86,
+   "out_hz": 144,
+   "secs": 1.5
+  },
+  "L07b": {
+   "who": "Foe Nem",
+   "file": "L07b_FoeNem.wav",
+   "raw_hz": 144,
+   "pitch": 0.86,
+   "out_hz": 134,
+   "secs": 2.89
+  },
+  "L08": {
+   "who": "Foe Nem",
+   "file": "L08_FoeNem.wav",
+   "raw_hz": 145,
+   "pitch": 0.86,
+   "out_hz": 136,
+   "secs": 2.77
+  },
+  "L09": {
+   "who": "Foe Nem",
+   "file": "L09_FoeNem.wav",
+   "raw_hz": 148,
+   "pitch": 0.86,
+   "out_hz": 131,
+   "secs": 4.41
+  },
+  "L09b": {
+   "who": "Foe Nem",
+   "file": "L09b_FoeNem.wav",
+   "raw_hz": 149,
+   "pitch": 0.86,
+   "out_hz": 132,
+   "secs": 4.06
+  },
+  "L10": {
+   "who": "Mom",
+   "file": "L10_Mom_VO.wav",
+   "raw_hz": 162,
+   "pitch": 1.634,
+   "out_hz": 264,
+   "secs": 1.83
+  },
+  "L10b": {
+   "who": "KC",
+   "file": "L10b_KC.wav",
+   "raw_hz": 189,
+   "pitch": 1.45,
+   "out_hz": 268,
+   "secs": 1.75
+  },
+  "L10c": {
+   "who": "Mom",
+   "file": "L10c_Mom_VO.wav",
+   "raw_hz": 198,
+   "pitch": 1.342,
+   "out_hz": 264,
+   "secs": 2.02
+  },
+  "L11": {
+   "who": "KC",
+   "file": "L11_KC.wav",
+   "raw_hz": 155,
+   "pitch": 1.45,
+   "out_hz": 220,
+   "secs": 2.16
+  },
+  "L11b": {
+   "who": "Mom",
+   "file": "L11b_Mom_VO.wav",
+   "raw_hz": 132,
+   "pitch": 2.0,
+   "out_hz": 231,
+   "secs": 1.21
+  },
+  "L12": {
+   "who": "Michael",
+   "file": "L12_Michael.wav",
+   "raw_hz": 208,
+   "pitch": 1.011,
+   "out_hz": 207,
+   "secs": 1.22
+  },
+  "L12b": {
+   "who": "Mir",
+   "file": "L12b_Mir.wav",
+   "raw_hz": 190,
+   "pitch": 1.239,
+   "out_hz": 234,
+   "secs": 1.94
+  },
+  "L13": {
+   "who": "Michael",
+   "file": "L13_Michael.wav",
+   "raw_hz": 202,
+   "pitch": 1.041,
+   "out_hz": 213,
+   "secs": 2.0
+  }
+ },
+ "total_secs": 61.07
+}

@@ -1,0 +1,252 @@
+[
+ {
+  "who": "KC",
+  "file": "adam/L01.mp3",
+  "text": "Disclaimer! We love Jesus. We love church. We are just SCARED of this girl.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L01b.mp3",
+  "text": "My best friend invited his dream girl to lunch—and she brought a laser cannon to the cafe!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L02.mp3",
+  "text": "Lunch is on me. I still don't know where this money came from.",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L02b.mp3",
+  "text": "My homegirl Thayah's pulling up. We go way back. That cool?",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "KC",
+  "file": "adam/L03.mp3",
+  "text": "A girl? A REAL girl?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L03b.mp3",
+  "text": "Like… breathing, bro?",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L04.mp3",
+  "text": "WHERE is the pizza?! I've been here ELEVEN seconds!",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ },
+ {
+  "who": "KC",
+  "file": "adam/L04b.mp3",
+  "text": "Who is THAT?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L04c.mp3",
+  "text": "That's Thayah, bro.",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L05.mp3",
+  "text": "Heads DOWN! We're blessing this food, and I stop for NOTHING!",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L05b.mp3",
+  "text": "WHOSE phone was that?!",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L06.mp3",
+  "text": "It was my MOM, I swear!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L06b.mp3",
+  "text": "Interrupt my prayer again, and this goes DEEPER!",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L07.mp3",
+  "text": "She's… perfect.",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "KC",
+  "file": "adam/L07b.mp3",
+  "text": "Mir, she's INSANE! Get her out of here!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L07c.mp3",
+  "text": "She threw a CHAIR at me, bro!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L08.mp3",
+  "text": "Leave us alone and take her out? Got it!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L08b.mp3",
+  "text": "Are you talking about me?",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L09.mp3",
+  "text": "I FEEL like you're talking about me! Thou shalt not GOSSIP!",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L10.mp3",
+  "text": "Why does she have a LASER?! Where was she KEEPING that?!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L10b.mp3",
+  "text": "And she's got great aim! Marry me!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "KC",
+  "file": "adam/L10c.mp3",
+  "text": "She stops for nothing… except the blessing!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L11.mp3",
+  "text": "Business one-oh-one—know your customer! Thayah! NOBODY blessed the dessert!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Campus Officer",
+  "file": "adam/L11b.mp3",
+  "text": "Campus police! Ma'am, you're under… oh. We'll wait.",
+  "model": "eleven_v3",
+  "pitch": 0.9,
+  "tempo": 1.18
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L11c.mp3",
+  "text": "…Amen. Okay, let's go.",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L12.mp3",
+  "text": "I'll wait for her, bro. However long it takes.",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L12b.mp3",
+  "text": "She got arrested for LASERS, bro! That's not even a real charge!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Thayah",
+  "file": "adam/L13.mp3",
+  "text": "Are YOU talking about me?",
+  "model": "eleven_v3",
+  "target_hz": 275,
+  "maximum_pitch": 2.1,
+  "tempo": 1.2
+ }
+]

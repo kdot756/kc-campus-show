@@ -1,0 +1,151 @@
+[
+ {
+  "who": "KC",
+  "file": "adam/L01.mp3",
+  "text": "My best friend told Santa our roommate had superior rizz—and triggered a full-scale North Pole laser shootout!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L02.mp3",
+  "text": "Open the window, gang! She's making me knit ugly sweaters! Save me!",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 158,
+  "minimum_pitch": 0.85,
+  "tempo": 1.36
+ },
+ {
+  "who": "Santa Claus",
+  "file": "adam/L03.mp3",
+  "text": "Ho-ho-nooo… she locked me out of my own workshop for a guy in an orange tee!",
+  "model": "eleven_v3",
+  "pitch": 0.91,
+  "tempo": 1.22
+ },
+ {
+  "who": "KC",
+  "file": "adam/L04a.mp3",
+  "text": "My bad, Santa—total accident! Let Mir explain!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L04b.mp3",
+  "text": "Basically, Santa, she ditched you because Wayne has superior rizz!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L05.mp3",
+  "text": "Bro, why would you phrase it like that?! We're on the permanent naughty list! Down! He's coming back armed!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Santa Claus",
+  "file": "adam/L06.mp3",
+  "text": "Nobody steals Mrs. Claus! Open fire, boys!",
+  "model": "eleven_v3",
+  "pitch": 0.91,
+  "tempo": 1.22
+ },
+ {
+  "who": "KC",
+  "file": "adam/L06a.mp3",
+  "text": "Behind the car! Mir, slide under that conveyor! Michael, jump! Caldie, we need cover!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Caldie",
+  "file": "adam/L07.mp3",
+  "text": "Hey! You singed my purple hoodie! Burna Mode—ACTIVATED! Catch this!",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "minimum_pitch": 0.9,
+  "maximum_pitch": 2.02,
+  "tempo": 1.1
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L07a.mp3",
+  "text": "Duck, Urkel! KC, I got your boost! Use the snowbank as a ramp!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Dean Vance",
+  "file": "adam/L11.mp3",
+  "text": "Why am I getting calls about a laser shootout at the North Pole?! You're all FIRED!",
+  "model": "eleven_v3",
+  "pitch": 0.78,
+  "tempo": 1.095
+ },
+ {
+  "who": "KC",
+  "file": "adam/L08a.mp3",
+  "text": "Business one-oh-one—a wish under duress is void! I'll block the lasers with my textbook. Michael, ring that bell!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L08b.mp3",
+  "text": "Got the bell! I officially reverse Wayne's wish!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mrs. Claus",
+  "file": "adam/L09.mp3",
+  "text": "Oh, my! Santa, darling, what was I doing?! And who ate all my gingerbread cookies?!",
+  "model": "eleven_v3",
+  "target_hz": 285,
+  "maximum_pitch": 2.1,
+  "tempo": 1.15
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L10a.mp3",
+  "text": "I.D.K. gang. Thanks for the save!",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 158,
+  "minimum_pitch": 0.85,
+  "tempo": 1.36
+ },
+ {
+  "who": "Terry",
+  "file": "adam/L10b.mp3",
+  "text": "Good hustle, Wilt. Let's bounce before he checks his cookie jar.",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 260,
+  "maximum_pitch": 2.3,
+  "tempo": 1.25
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L12.mp3",
+  "text": "Yo, the cookies were worth it.",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 158,
+  "minimum_pitch": 0.85,
+  "tempo": 1.36
+ }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "My best friend summoned a rapper in our dorm bathroom mirror—and it got the wrong roommate!",
+    "action": "FRAME 0 POSTER: Michael with dreads, no glasses, a white tank top and a huge chain that says BIG MICHAEL holds KC off the floor by the shirt. Behind them the mirror is cracked and glowing. Mir is upside down in a laundry cart.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L02",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "On foe nem! King Kon is the GREATEST rapper in all of Cricago!",
+    "action": "King Kon posters everywhere. Mir dances on the couch, swinging the plain gold chain from Wayne.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L02b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Mir, you've never even BEEN to Cricago.",
+    "action": "KC turns the speaker down. Mir turns it back up.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L03",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "I'm FROM Cricago, bro. I stopped talking like that in high school.",
+    "action": "PLANT: the music dips. Michael looks away. Mir and KC look at each other.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L03b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Yes, ma'am! Sorry… thought that was my mom calling.",
+    "action": "PLANT: a phone rings. Michael jumps up perfectly straight and fixes his collar.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Watch this, bro. Three times in the mirror. On foe nem. On foe nem. ON FOE NEM!",
+    "action": "Michael is washing his hands at the next sink. Lights flicker on every one. On the third the whole dorm shakes.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L05",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Nothing?! I got DRESSED UP for this!",
+    "action": "Mir stomps out of the bathroom. Steam rolls out behind him.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L05b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Uh… Mir? Who's that behind you?",
+    "action": "REVEAL: boots, then the chain, then the dreads come through the steam.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L06",
+    "speaker": "Foe Nem",
+    "vo": false,
+    "text": "The name's Michael Foe Nem. What's so funny?",
+    "action": "Re-hook. Bass drop. Mirror-light behind him. The letters on the chain spin to BIG MICHAEL.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Nice wig, Urkel!",
+    "action": "Mir flicks one of the dreads.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L07",
+    "speaker": "Foe Nem",
+    "vo": false,
+    "text": "Call me that again and I'll do WORSE!",
+    "action": "He spins Mir around by the varsity jacket like a helicopter and lets go. Mir flies down the hallway into a laundry cart, socks everywhere. KC jumps in between them.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L07b",
+    "speaker": "Foe Nem",
+    "vo": false,
+    "text": "And YOU. Never get in my way again.",
+    "action": "He lifts KC off the floor by the shirt, one hand.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L08",
+    "speaker": "Foe Nem",
+    "vo": false,
+    "text": "Now get up. Y'all are filming my music video.",
+    "action": "He drops KC and throws Mir a camera.",
+    "zone": "Bathroom"
+  },
+  {
+    "id": "L09",
+    "speaker": "Foe Nem",
+    "vo": false,
+    "text": "Library on lock, got my card on me! Late for a year and they're scared of me!",
+    "action": "MUSIC VIDEO: low angles, headlights, Mir throwing sheets of notebook paper like money, KC holding a desk lamp as a light.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L09b",
+    "speaker": "Foe Nem",
+    "vo": false,
+    "text": "Color-coded notes, yeah, I'm hard on 'em! Got a B-plus ONCE, put the squad on 'em!",
+    "action": "He slams highlighters on the hood of a car. The view counter on Mir's phone spins.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L10",
+    "speaker": "Mom",
+    "vo": true,
+    "text": "Is he doing this AGAIN?",
+    "action": "The RA duty phone rings in KC's hand. Phone call, seen on both ends: Mom in her kitchen, watching the video on a tablet.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L10b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Again?! What do you MEAN, again?!",
+    "action": "KC hides behind the car. A shadow with dreads falls over the hood.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L10c",
+    "speaker": "Mom",
+    "vo": true,
+    "text": "No time to explain, baby. Put me on speaker.",
+    "action": "She rolls up her sleeves.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Business one-oh-one—when he won't listen, call his BOSS!",
+    "action": "Hush. KC slides under a swinging chain, vaults the car, and jams the phone into the concert speaker stack. Every speaker lights up.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L11b",
+    "speaker": "Mom",
+    "vo": true,
+    "text": "NOW, Michael…",
+    "action": "One gold sound wave. Hit-stop. Paper, socks and car alarms go flying. The dreads pop back into an afro and the glasses land on his nose.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L12",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Hey, Mom! How you doing?",
+    "action": "Michael stands perfectly straight, hands behind his back, in a tank top.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L12b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Big Michael got a BEDTIME!",
+    "action": "Mir rolls on the asphalt. Socks are still stuck to him.",
+    "zone": "Parking lot"
+  },
+  {
+    "id": "L13",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro… where did all this money come from?",
+    "action": "TWIST: Michael is holding a duffel bag of cash. In the car window behind him, the reflection still has dreads, and it winks. The ground shakes into the opening shot.",
+    "zone": "Parking lot"
+  }
+]

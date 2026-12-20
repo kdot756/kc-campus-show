@@ -121,7 +121,7 @@ def lounge_set():
 
 def quad_set():
     c = coll('EP34 snowy campus quad'); s = 'quad'
-    snow = color('Quad snow', 'B4CFEF'); path = color('Quad path brick', 'B5706A'); brick = color('Miller brick', 'A9483A')
+    snow = color('Quad snow', 'B4CFEF'); path = color('Quad path brick', '8A3A30'); brick = color('Miller brick', 'A9483A')  # 2026-12-12: path was B5706A (rendered pale pink; quad shots failed contrast)
     trim = color('Miller trim', 'F4EFE6'); win = emit_mat('Miller window glow', rig.srgb('FFC965'), 2.2); door = color('Miller door', '2E5E4E')
     solid('Quad snow ground', c, (50, 44, .15), (QX, 2, -.09), snow)
     box('Quad brick path', c, (4, 30, .02), (QX, 0, .0), path)
@@ -188,7 +188,7 @@ def richer_sets():
     # --- vivid night town (kc/vivid.py): snowy street with lit windows + xmas bulbs below the roof, and on both sides of the quad
     VV.town(c, RX, 14, -7, width=40, rows=1, night=True, seed=34, store='NORTH POLE TOYS', lawn='B4CFEF'); tag(VV.made(), 'roof', 'wall_detail', 'night-town')
     for sx in (-1, 1):
-        VV.town(c, QX + sx * 42, 2, 0, width=14, rows=1, night=True, seed=340 + sx, lawn='B4CFEF', sky=False)
+        VV.town(c, QX + sx * 42, 2 if sx > 0 else 9.5, 0, width=14, rows=1, night=True, seed=340 + sx, lawn='B4CFEF', sky=False)  # 2026-12-12: left street was at y=2, i.e. INSIDE the lounge (x 33-47): its road/lawn covered the oak floor and a lamppost stood in lounge shots; y0 9.5 puts road+lamps behind the lounge back wall (y 4.1)
     tag(VV.made(), 'quad', 'wall_detail', 'night-street')
     # --- lounge: wainscot + crown on side walls, picture frames, plank lines, warm sconces
     wains = color('Lounge wainscot wood', '7A4A2A'); trim = color('Lounge crown white', 'FFFFFF')
@@ -259,12 +259,19 @@ def blocking(cast):
                   Mir=dict(kind='stand', p0=L(.9, .5), yaw=-15), Michael=dict(kind='stand', p0=L(2.4, .1), yaw=-25))
     # idle fix: KC strolls up to the group while Mr. M talks (was standing still through L02)
     S.append((at('L02'), nxt('L02'), 'lounge', dict(lounge, KC=dict(kind='walk', p0=L(-1.2, -.8), p1=L(-.6, .2)))))
+    # 2026-12-12 story (Kendal: Michael never spoke before Mir's 'Say less, Urkel'): L02b Michael says they need night vision, Mir grins
+    S.append((at('L02b'), nxt('L02b'), 'lounge', dict(lounge, KC=dict(kind='stand', p0=L(-.6, .2), yaw=15),
+                                                       Mir=dict(kind='stand', p0=L(.9, .5), yaw=35), Michael=dict(kind='stand', p0=L(2.4, .1), yaw=-45))))
     l3 = {k: v for k, v in lounge.items() if k != 'MrM'}
     l3 = dict(l3, Mir=dict(kind='stand', p0=L(.9, .5), yaw=-5, pose=dict(ArmR=(-95, -10, 0))))
     S.append((at('L03'), nxt('L03'), 'lounge', l3))
-    l4 = dict(KC=dict(kind='stand', p0=L(-.6, .2), yaw=10), Mir=dict(kind='stand', p0=L(.9, .5), yaw=10),
-              Michael=dict(kind='stand', p0=L(2.4, .1), yaw=20, pose=dict(ArmR=(-100, -20, 0))))
-    S.append((at('L04'), nxt('L04'), 'lounge', l4))
+    # 2026-12-12 story: L04 is Michael's clapback, SEEN: he steps up to Mir and points at him ('Stop calling me that'), then all three
+    # turn to the window ('And look - red coat by the quad trees!'). Split = the shot cut (same formula as the shot loop).
+    s4 = at('L04') + round((nxt('L04') - at('L04')) / 2)
+    S.append((at('L04'), s4, 'lounge', dict(KC=dict(kind='stand', p0=L(-.6, .2), yaw=25), Mir=dict(kind='stand', p0=L(.9, .5), yaw=45),
+              Michael=dict(kind='walk', p0=L(2.4, .1), p1=L(2.1, .05), yaw=-70, pose=dict(ArmR=(-90, 0, 0))))))
+    S.append((s4, nxt('L04'), 'lounge', dict(KC=dict(kind='stand', p0=L(-.6, .2), yaw=129), Mir=dict(kind='stand', p0=L(.9, .5), yaw=138),
+              Michael=dict(kind='stand', p0=L(2.1, .05), yaw=154, pose=dict(ArmR=(-100, -20, 0))))))  # face the window (LX+4, 3.9)
     S.append((at('L04b'), nxt('L04b'), 'quad', dict(
         Gary=dict(kind='sprint', p0=Q(9, 6.5), p1=Q(1.2, 4.0), linear=True),
         KC=dict(kind='sprint', p0=Q(12.4, 2.2), p1=Q(5.2, 2.4), linear=True),
@@ -278,7 +285,7 @@ def blocking(cast):
         Michael=dict(kind='sprint', p0=Q(7.2, 4.4), p1=Q(4.6, 4.6), linear=True))))
     S.append((t_split, nxt('L05a'), 'quad', dict(
         Gary=dict(kind='sit', p0=Q(-1.8, 3.7), yaw=20),
-        KC=dict(kind='dive', p0=Q(2.6, 2.4), p1=Q(1.0, 2.3), yaw=-90, h=.6, ground=.12),
+        KC=dict(kind='dive', p0=Q(2.6, 2.4), p1=Q(1.0, 2.3), yaw=-90, h=.6, ground=.2),  # 2026-12-12: was .12, the book clipped the snow f863-866
         Mir=dict(kind='walk', p0=Q(4.0, .4), p1=Q(3.4, .3), yaw=-60),
         Michael=dict(kind='walk', p0=Q(4.6, 4.6), p1=Q(3.9, 4.6), yaw=-110))))
     q5 = dict(Gary=dict(kind='sit', p0=Q(-1.8, 3.7), yaw=20, pose=dict(ArmR=(-70, -10, 0))),
@@ -309,7 +316,7 @@ def blocking(cast):
                                                      Mir=dict(kind='sprint', p0=R(1.6, .4), p1=R(1.2, -2.0)))))
     trio = dict(KC=dict(kind='stand', p0=R(-.4, -2.6), yaw=175), Michael=dict(kind='lookup', p0=R(-2.5, -3.4), yaw=160, point=True),
                 Mir=dict(kind='stand', p0=R(1.7, -3.0), yaw=-170, pose=dict(ArmR=(-95, -5, 0))),
-                SantaFig=dict(kind='stand', p0=R(3.6, 4.3), yaw=-150))
+                SantaFig=dict(kind='stand', p0=R(3.6, 4.3), yaw=-22))  # 2026-12-12: turns to face the kids (was -150, back to them; failed the shots check)
     S.append((at('L08'), nxt('L08'), 'roof', trio))
     S.append((at('L08b'), nxt('L08b'), 'roof', dict(trio, Mir=dict(kind='stagger', p0=R(1.7, -3.0), p1=R(1.7, -3.3), yaw=-170))))
     S.append((at('L08c'), B['REVEAL_FLASH'] + 3, 'roof', dict(trio, KC=dict(kind='stand', p0=R(-.4, -2.6), yaw=170, pose=dict(ArmR=(-92, -4, 0))),
@@ -324,25 +331,62 @@ def blocking(cast):
     S.append((at('L10a'), nxt('L10a'), 'roof', dict(end9, KC=dict(kind='stand', p0=R(-.4, -2.6), yaw=0, pose=dict(ArmL=(-75, 10, 0))),
                                                      Michael=dict(kind='stand', p0=R(-2.5, -3.2), yaw=40, pose=dict(Head=(15, 0, 20))))))
     S.append((at('L10b'), end0, 'roof', dict(KC=dict(kind='lookup', p0=R(-.4, -2.6), yaw=180), Mir=dict(kind='lookup', p0=R(1.7, -3.0), yaw=170),
-                                              Michael=dict(kind='stand', p0=R(-2.5, -3.2), yaw=10, pose=dict(Head=(20, 0, 0))))))
+                                              Michael=dict(kind='stand', p0=R(-2.5, -3.2), yaw=140, pose=dict(Head=(20, 0, 0))))))  # 2026-12-12: faces the untouched snow (was 10)
     return S
+
+
+def despike_cams(cov, half=5, tol_loc=.05, tol_rot=math.radians(1.5)):
+    """Episode-level fix (shared camera code untouched): per shot, any camera channel value that leaves the rolling median of the
+    surrounding +-half frames by more than tol is put back on the median. Monotonic pans/dollies equal their median, so they are
+    unchanged; only short V-shaped dips/spikes go. camera_fx then re-keys every frame from these curves (its noise modifiers are
+    removed here, as camera_fx does itself)."""
+    fixed = 0
+    for s in cov.shots:
+        cam = bpy.data.objects.get(s['camera']); f0, f1 = s['f0'], s['f1']
+        fcs = V._fc(cam, ('location', 'rotation_euler'))
+        if len(fcs) < 6 or f1 - f0 < 2 * half: continue
+        for fc in fcs:
+            for m in list(fc.modifiers): fc.modifiers.remove(m)
+            vals = [fc.evaluate(f) for f in range(f0, f1)]
+            tol = tol_loc if fc.data_path == 'location' else tol_rot
+            out = []
+            for i, v in enumerate(vals):
+                w = sorted(vals[max(0, i - half):i + half + 1]); med = w[len(w) // 2]
+                out.append(med if abs(v - med) > tol else v)
+            if out != vals:
+                fixed += sum(a != b for a, b in zip(out, vals)); V._set_keys(fc, list(zip(range(f0, f1), out)))
+    print('DESPIKE fixed values', fixed, flush=True)
 
 
 SHOTS = {
     'L01': [(WIDE, 'SantaFig', None), (TRACK, 'Mir', None), (TRACK, 'SantaFig', None), (TRACK, 'KC', None)],
-    'L02': [(ECU, 'MrM', None), (OTS, 'MrM', 'KC'), (ECU, 'MrM', None), (WIDE, 'MrM', None)],
-    'L03': [(ECU, 'Mir', None), (TRACK, 'Mir', None), (ECU, 'Mir', None)],
-    'L04': [(TRACK, 'Michael', None), (OTS, 'Michael', 'Mir')],
-    'L04b': [(WIDE, 'Mir', None)], 'L05a': [(TRACK, 'Mir', None), (WIDE, 'Mir', None)],
+    # 2026-12-12 story context (Kendal: 'people must be able to see what the story is'): open the lounge on a wide (Mr M, the boys, the
+    # window), show Michael's setup line, reveal Mir's foil camera, film the clapback and the turn to the window, show the red figure run.
+    'L02': [(WIDE, 'MrM', None, dict(fixed=((LX - 2.2, -5.0, 2.3), (LX - .1, 1.0, 1.0), 22))), (ECU, 'MrM', None), (TRACK, 'MrM', None), (ECU, 'MrM', None)],
+    'L02b': [(TRACK, 'Michael', None, dict(fixed=((LX + .8, -1.7, 1.5), (LX + 2.3, .15, 1.1), 30))), (ECU, 'Mir', None)],
+    'L03': [(WIDE, 'Mir', None, dict(fixed=((LX + .6, -2.0, 1.45), (LX + .9, .5, 1.25), 30))), (ECU, 'Mir', None), (TRACK, 'Mir', None)],
+    'L04': [(TRACK, 'Michael', None, dict(fixed=((LX + 1.5, -2.6, 1.45), (LX + 1.6, .3, 1.1), 26))),    # clapback two-shot: Michael points at Mir
+            (WIDE, 'Michael', None, dict(fixed=((LX + 3.5, 3.3, 1.75), (LX + 1.2, .3, 1.2), 24)))],    # from the window: all three look out
+    'L04b': [(TRACK, 'Gary', None, dict(fixed=((QX + 3.0, 3.2, 1.2), (QX + 7.5, 5.6, 1.1), 24))),     # low, ahead: the red figure runs at us
+             (WIDE, 'Gary', None, dict(fixed=((QX - 1.5, -1.0, 3.6), (QX + 3.5, 3.8, .6), 22)))],    # high: he passes the lamppost, the kids chase behind
+    'L05a': [(TRACK, 'Mir', None), (WIDE, 'KC', None, dict(fixed=((QX - 3.4, 1.4, 1.0), (QX + .8, 2.4, .9), 22)))],  # 2026-12-12: low front lens on the tackle (auto cam sat under the snow at f864; tested on a copy)
     'L05b': [(TRACK, 'Gary', None), (WIDE, 'Mir', None)], 'L05c': [(TRACK, 'Gary', None)],
     'L06': [(TRACK, 'Mir', None)], 'L06b': [(WIDE, 'Michael', None), (OTS, 'KC', 'Michael')],
     'L07': [(TRACK, 'KC', None), (WIDE, 'KC', None)],
-    'L07b': [(WIDE, 'Mir', None), (TRACK, 'Mir', None)], 'L07c': [(TRACK, 'Mir', None)],
-    'L08': [(WIDE, 'KC', None)], 'L08b': [(TRACK, 'Michael', None), (WIDE, 'Mir', None)],
-    'L08c': [(TRACK, 'KC', None)], 'L09a': [(TRACK, 'Mir', None), (WIDE, 'KC', None)],
-    'L09b': [(TRACK, 'KC', None)], 'L10a': [(TRACK, 'Michael', None)], 'L10b': [(TRACK, 'Michael', None)],
+    # 2026-12-12 story clarity: the roof beats were filmed on the wrong kid (the slide and the save were on Mir). Hand-placed lenses,
+    # prototyped as stills on a copy of the blend (scratchpad lens34 rounds 1-4), like ep35's L06b/L06c.
+    'L07b': [(TRACK, 'Michael', None, dict(fixed=((RX - .2, -8.6, 2.6), (RX - 1.2, -1.5, .8), 22))),    # from the edge: they land, Michael starts sliding at us
+             (WIDE, 'Michael', None, dict(fixed=((RX - 3.2, -8.9, 1.3), (RX - 1.4, -4.5, .6), 20)))],   # at the parapet: he slides at us, KC sprints behind
+    'L07c': [(TRACK, 'KC', None, dict(fixed=((RX + 1.5, -9.0, 2.2), (RX - 1.5, -4.5, .4), 20)))],      # from the edge: KC dives flat, book out to Michael
+    'L08': [(WIDE, 'SantaFig', None, dict(fixed=((RX - 1.0, -7.8, 3.4), (RX + 3.0, 3.8, 1.8), 24)))],  # over the kids: the red figure by the chimney
+    'L08b': [(TRACK, 'Mir', None), (WIDE, 'Mir', None)],  # 2026-12-12: 'Somebody aim me!' is Mir's line (was on Michael)
+    'L08c': [(TRACK, 'KC', None)],  # KC's flash on his face (side-on lenses could not frame KC + the figure 8 m apart; tested on a copy)
+    'L09a': [(TRACK, 'Mir', None), (WIDE, 'KC', None)],
+    'L09b': [(TRACK, 'KC', None, dict(fixed=((RX - .2, -5.0, 1.4), (RX - .1, -2.6, 1.3), 24)))],      # low: the gold bell on the book under KC's face
+    'L10a': [(TRACK, 'Michael', None)],
+    'L10b': [(WIDE, 'Michael', None, dict(fixed=((RX + 2.0, 1.2, .5), (RX - .9, -2.9, 1.3), 32)))],  # from the untouched snow, kids looking up
 }
-HUD = [('B0_HOOK', 'FOOTPRINTS\n0'), ('B1_STAKES', 'SANTA RADAR\n500 FT'), ('flash_charge', 'FLASH\n999%'),
+HUD = [('B0_HOOK', 'FOOTPRINTS\n0'), ('B1_STAKES', 'SANTA\n500 FT'), ('flash_charge', 'FLASH\n999%'),
        ('B4_ROOF', 'ROOF\n40 FT UP'), ('REVEAL_FLASH', 'PIXELS\n0'), ('B7_TWIST', 'FOOTPRINTS\n0')]
 SETS = {'roof': dict(kind='exterior', area=(RX - 8.5, RX + 8.5, -8, 8.5, 0)),
         'lounge': dict(kind='interior', area=(LX - 5.5, LX + 5.5, -6, 3.2, 0)),
@@ -414,9 +458,8 @@ def main():
     bl = V.handprop(cast['KC'], 'L', 'Golden sleigh bell', 'bell'); bl.parent = book; bl.location = (-.06, -.17, -.2); bl.rotation_euler = (-math.pi / 2, 0, 0)
     nt = V.handprop(cast['KC'], 'L', 'Gold ink note', 'note'); nt.parent = book; nt.location = (.07, -.085, -.26)
     handoff = at('L08c', .3)
-    V.show_window(cam_mir, [(1, handoff), (END - 3, END + 1)], END)
-    V.show_window(cam_kc, [(handoff, END - 3)], END)
-    V.show_window(bl, [(B['REVEAL_FLASH'], END - 3)], END); V.show_window(nt, [(B['REVEAL_FLASH'], END - 3)], END)
+    PROP_WINDOWS = [(cam_mir, 'Mir', [(1, handoff), (END - 3, END + 1)]), (cam_kc, 'KC', [(handoff, END - 3)]),
+                    (bl, 'KC', [(B['REVEAL_FLASH'], END - 3)]), (nt, 'KC', [(B['REVEAL_FLASH'], END - 3)])]
     segs = blocking(cast)
     perf = V.Perf(scene, fluid=True)  # Kendal: more fluid animation
     perf.panic = PANIC_WIN = [(at('L07b'), nxt('L07c'))]  # round 3: scared acting / faces while Michael slides off the icy roof edge
@@ -437,6 +480,10 @@ def main():
         V.visibility(cast[n], vis[n], END)
     spiral = effects(cast, c)
     for n in EXTRAS: V.visibility(cast[n], [(END + 5, END + 6)], END)
+    # 2026-12-12: prop windows keyed AFTER V.visibility - it re-keys every child of KC/Mir (hand props included), which showed the
+    # golden bell + note on KC's book from frame 1 and spoiled the reveal. Each window is still clipped to its owner's visibility.
+    for o, owner, w in PROP_WINDOWS:
+        V.show_window(o, [(max(a, x), min(b, y)) for a, b in w for x, y in vis[owner] if max(a, x) < min(b, y)], END)
     H = V.sample_heads(scene, {n: cast[n] for n in mains}, END)
     shots = V.Shots(scene, cast, H, shakes=[(B['IMPACT_TACKLE'], .05), (B['REHOOK'], .04), (B['IMPACT_BOOST'], .045), (B['REVEAL_FLASH'], .07), (8, .03)])
     shots.kscale = 1.6  # Kendal: smoother, eased camera tracking (wider subject-track smoothing window)
@@ -448,22 +495,27 @@ def main():
         n = max(min(len(plan), (b - a) // 24), math.ceil((b - a) / cap), 1)
         cuts = [a + round((b - a) * k / n) for k in range(n + 1)]
         for k in range(n):
-            st, subj, lis = plan[k % len(plan)]
+            st, subj, lis, *opt = plan[k % len(plan)]; opt = opt[0] if opt else {}  # 2026-12-12: optional dict(fixed=...) like ep35
             f0, f1 = cuts[k], cuts[k + 1]
+            if opt.get('fixed') and shots.cov.shots and shots.cov.shots[-1]['style'] == st:  # a hand-placed lens takes whichever label
+                st = TRACK if st == WIDE else WIDE  # the previous auto shot did not use (Coverage rule)
             if not inwin(subj, f0, f1):
                 subj = next((m for m in ('KC', 'Mir', 'Michael', 'Gary', 'MrM') if inwin(m, f0, f1)), None)
                 if subj is None:  # someone visible at the start, e.g. during the boost launches
                     subj = next(m for m in ('KC', 'Mir', 'Michael') if any(x <= f0 + 1 < y for x, y in windows[m]))
             shots.add(f0, f1, st, subj, row['id'] + ' ' + str(k + 1), listener=lis if lis and inwin(lis, f0, f1) else None,
-                      set_id=seg_set(f0), stunt=row['id'] in ('L04b', 'L05a', 'L07', 'L07b', 'L07c'), allow_ecu=seg_set(f0) == 'lounge')
+                      set_id=seg_set(f0), stunt=row['id'] in ('L04b', 'L05a', 'L07', 'L07b', 'L07c'), allow_ecu=seg_set(f0) == 'lounge',
+                      fixed=opt.get('fixed'))
     cov = shots.cov
+    despike_cams(cov)  # 2026-12-12 Kendal 'camera glitches': 3-5 frame dips of the auto track path (0.4 m / 10 deg) removed before camera_fx
     V.camera_fx(scene, cov, END, panic=('L04b', 'L05a', 'L07b', 'L07c'), extra_shakes=[(B['IMPACT_GRAB'], .05)], footfalls=perf.footfalls)
     V.loop_to_opening(scene, cov, {n: cast[n] for n in mains}, END, keep_objects=[spiral])
     V.IMPACTS[:] = [B[k] for k in ('IMPACT_TACKLE', 'IMPACT_MISFIRE', 'IMPACT_BOOST', 'IMPACT_GRAB', 'REVEAL_FLASH') if k in B]
     rep = [] if os.environ.get('KC_PREVIEW_NO_EXTRAS') else V.place_extras_framed(scene, cov.shots, cast, {n: cast[n] for n in EXTRAS}, SETS, H, END, defer_verify=True)  # env flag only for quick look-dev stills; pipeline never sets it
     V.hitstop(cast, [B['IMPACT_TACKLE'], B['IMPACT_BOOST'], B['IMPACT_GRAB'], B['REVEAL_FLASH']], 3)  # round 3: big hits freeze 3 frames
     V.squash(cast, perf)
-    V.hud(scene, coll('EP34 stakes HUD'), cov.shots, HUD, B, END, hold=45, plate=False)  # stakes card only ~2.5 s per change (Kendal: no title the whole time)
+    _fc = scene.frame_current; scene.frame_set(0)  # 2026-12-12: size stakes labels with each camera's START lens (ECU push-in keys end at 1.16x; sized at the pushed lens the L02 1 label was 84 px < 86 at its first frame)
+    V.hud(scene, coll('EP34 stakes HUD'), cov.shots, HUD, B, END, hold=45, plate=False); scene.frame_set(_fc)  # stakes card only ~2.5 s per change (Kendal: no title the whole time)
     faces = A.Faces({n: cast[n] for n in mains + list(EXTRAS)}, END)
     mood = {'L01': 5, 'L05a': 4, 'L06': 5, 'L06b': 5, 'L07b': 5, 'L08': 5, 'L08b': 4, 'L09a': 5, 'L09b': 5, 'L10a': 5, 'L10b': 5}
     faces.expr('SantaFig', 1, END, eyes=2, mouth=0); faces.expr('Gary', 1, END, eyes=2, mouth=8)
@@ -475,9 +527,12 @@ def main():
         faces.lipsync(who, str(AUD / row['file']), row['start'])
     V.react_faces(faces, segs, mains, skip=('Gary', 'SantaFig', 'Golem', 'Hulk', 'Officer'))
     V.danger_faces(faces, segs, mains, skip=('Gary', 'SantaFig', 'Golem', 'Hulk', 'Officer'), panic=PANIC_WIN)
+    s4 = at('L04') + round((nxt('L04') - at('L04')) / 2)
+    faces.expr('Michael', at('L04'), s4, eyes=6)  # 2026-12-12: clapback look while he points at Mir
     faces.finalize()
     if not os.environ.get('KC_PREVIEW_NO_EXTRAS'):  # extras verify AFTER faces exist (face/hair meshes can block the check's ray)
         rep += V.LAST_VERIFY()
+        from kc import camsmooth_ep34; camsmooth_ep34.nudge_extra('ExtraNia', at('L07c'), nxt('L07c'), dx=-.7)  # 2026-12-12: KC's L07c slide ran into her arm (clipping f1522-1536)
     if os.environ.get('KC_PLACE_TEST'):  # scratch placement test only: print gaps, never save
         print('PLACETEST', [(r['shot'], r['placed']) for r in rep], flush=True); print('PLACEWHY', rep, flush=True); return
     # round 3 FX after the extras verify (so the verify's rays never see FX; fx_finalize then clears FX off every check ray)
@@ -487,11 +542,16 @@ def main():
     scene_audio(scene, P, AUD, 'EP34')
     from kc.sets_ep08 import smooth_materials
     smooth_materials()
+    # 2026-12-12 Kendal "enhance those backgrounds x300": env pass added LAST (after cameras/extras/faces/lights), like env_ep35.
+    if not os.environ.get('KC_NO_ENV'):
+        from kc import env_ep34
+        env_ep34.build(scene, cov.shots, END, str(REPORT / 'env_guard.txt'))
     for name, frame in B.items(): scene.timeline_markers.new(name, frame=frame)
     meta = dict(spectacle_objects=['SantaFig_Root', 'Hook sparkle spiral'], exception_windows=[],
                 sets=[dict(id=k, kind=v['kind']) for k, v in SETS.items()], vehicles=[], buildings=[dict(id='millerhall')])
     scene['qa_v21'] = json.dumps(meta)
     scene['episode'] = 'EP34'; scene['shots'] = json.dumps(cov.shots)
+    from kc import camsmooth_ep34; camsmooth_ep34.apply(scene)  # 2026-12-12: final camera smoothing (stair-step/dip glitches); last camera step
     scene.frame_set(1); scene.camera = bpy.data.objects[cov.shots[0]['camera']]
     bpy.ops.file.pack_all(); bpy.context.preferences.filepaths.save_version = 0
     if os.environ.get('KC_PREVIEW_NO_EXTRAS'):  # look-dev preview only: never touches the pipeline blend/report

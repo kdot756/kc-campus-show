@@ -1,0 +1,186 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "My roommate stole the Christmas charity bucket—and the bell ringers turned out to be an actual army!",
+    "action": "FRAME 0 POSTER: a red and gold tank with a giant bell for a cannon bursts through the lounge wall. Bell ringers in long red coats slide down ropes. Wayne runs at the camera hugging an overflowing bucket.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L02",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Secret Santa rules! Split up, shop, and meet back here in thirty minutes!",
+    "action": "The squad walks through the decorated mall, right past a bell ringer and a red bucket.",
+    "zone": "Mall"
+  },
+  {
+    "id": "L02b",
+    "speaker": "Captain Bell",
+    "vo": false,
+    "text": "Merry Christmas, boys! Money goes in, the bell stops!",
+    "action": "PLANT: a coin drops in the bucket. The ringing stops dead and the ringer salutes. One second later it starts again.",
+    "zone": "Mall"
+  },
+  {
+    "id": "L03",
+    "speaker": "KC",
+    "vo": true,
+    "text": "I got socks. Mir got hair gel. Michael got… another green shirt.",
+    "action": "Fast shopping montage, one gag per cut. Michael holds his new green shirt against the green shirt he is wearing.",
+    "zone": "Mall"
+  },
+  {
+    "id": "L03b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Huh… nobody's watching that bucket. NOBODY.",
+    "action": "The ringer bends down to tie a boot. Wayne looks left, looks right. Cut to black before we see it.",
+    "zone": "Mall"
+  },
+  {
+    "id": "L04",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I'm gonna buy a car with my new findings, if you catch my drift, gang.",
+    "action": "Wayne leans on the wall, wearing a coat that clinks when he breathes.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "What are you even talking about, Wayne?",
+    "action": "KC does not look up from wrapping socks.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L05",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "What findings, bro? You had four dollars!",
+    "action": "Michael lowers his glasses.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L05b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Is the drift in the room with us?",
+    "action": "Mir looks under a couch cushion for it.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L05c",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Let's just say Christmas came early. In a bucket.",
+    "action": "He winks so hard that three coins fall out of his sleeve.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L06",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "A bucket? Wayne… the CHARITY bucket?!",
+    "action": "Everybody stops. One coin rolls across the floor and tips over.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Okay, I STOLE it! It was just sitting there, gang!",
+    "action": "Re-hook. His coat bursts open and an avalanche of coins pours out. Outside, every bell in the city starts ringing at once.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L07",
+    "speaker": "Captain Bell",
+    "vo": false,
+    "text": "Donation Army! You have ten seconds to return the bucket!",
+    "action": "REVEAL: searchlights hit the windows. Rows of red coats march across the snow behind the bell tank.",
+    "zone": "Dorm lawn"
+  },
+  {
+    "id": "L07b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "They got a TANK?! For a BUCKET?!",
+    "action": "Mir, KC and Michael squashed against the window. Wayne is already hiding behind them.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L08",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Incoming! They're ringing at us! My glasses are VIBRATING!",
+    "action": "Gold sound rings smash through the window and flip the couch. Michael slides across the floor.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L08b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I already spent some of it! On Mir's present!",
+    "action": "PLANT: Wayne holds up a small gift box. Something gold and heavy swings inside it.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L09",
+    "speaker": "Dean Vance",
+    "vo": true,
+    "text": "Why is there a TANK on my lawn?! You're all FIRED!",
+    "action": "Phone call, seen on both ends: Dean in pajamas at his kitchen table; KC ducking with the phone as the window goes.",
+    "zone": "Dorm lawn"
+  },
+  {
+    "id": "L09b",
+    "speaker": "Captain Bell",
+    "vo": false,
+    "text": "Ring the BIG one!",
+    "action": "The tank swings its giant bell toward the dorm. The snow on the ground starts to hum.",
+    "zone": "Dorm lawn"
+  },
+  {
+    "id": "L10",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Money goes in… the bell stops. Wayne, gimme that bucket!",
+    "action": "Match cut to the coin dropping at the mall in L02b.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Business one-oh-one—always return the investment, with interest!",
+    "action": "Hush. KC sprints across the snow through the rope lines, runs up the tank barrel and slam-dunks the whole bucket into the slot on top, socks money included. Hit-stop. Every bell stops. The army snaps a salute.",
+    "zone": "Dorm lawn"
+  },
+  {
+    "id": "L12",
+    "speaker": "Captain Bell",
+    "vo": false,
+    "text": "You're twenty dollars short, soldier. Grab a bell.",
+    "action": "The Captain drops a tiny red hat on Wayne's head.",
+    "zone": "Dorm lawn"
+  },
+  {
+    "id": "L12b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "He'll work it off, Captain.",
+    "action": "KC pats Wayne on the back. Wayne looks betrayed.",
+    "zone": "Dorm lawn"
+  },
+  {
+    "id": "L13",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Merry Christmas… hey! Somebody stole my BUCKET!",
+    "action": "TWIST: Wayne is ringing the bell at the mall, and his bucket is gone. Behind him the whole army slowly turns around. Same framing as the opening shot.",
+    "zone": "Mall"
+  }
+]

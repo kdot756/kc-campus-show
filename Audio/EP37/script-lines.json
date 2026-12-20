@@ -1,0 +1,122 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "My roommate rang a cursed Christmas bell at our dorm toy drive—and Mrs. Claus kicked down the doors in a blizzard to kidnap him!",
+    "action": "FRAME 0 POSTER: towering Mrs. Claus hoists a screaming Wayne over her shoulder in a swirling lobby snowstorm; kids duck behind gift boxes. HUD: BLIZZARD 100%.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L02",
+    "speaker": "Caldie",
+    "vo": false,
+    "text": "Wayne! My whole bag of peppermint candy canes is gone! I was saving those for the kids!",
+    "action": "Bright festive lobby; Caldie storms up while Terry tapes boxes by the tree. HUD: TOY DRIVE 0 CANDY CANES.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L03",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I.D.K. gang. Check out this North Pole photo—Mrs. Claus definitely wants me. She's going, for real.",
+    "action": "Wayne crunches a candy cane and holds up his phone.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L04",
+    "speaker": "Terry",
+    "vo": false,
+    "text": "Wallie, Santa's been married for a thousand years, bro. Ion really care, pass that tape.",
+    "action": "Terry twirls the tape roll; Wayne rolls his eyes.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L05",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "My name is WAYNE! Look—a golden bell at the bottom of the toy bin!",
+    "action": "Wayne digs in the donation bin and pulls out a glowing golden Wish Bell. HUD: WISH BELL 1.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L06a",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Careful, Urkel—that bell is radiating Lab Four North Pole magic!",
+    "action": "Mir scans the bell with her phone; the screen spikes red.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Stop calling me that, bro! Put it down, Wayne!",
+    "action": "Michael lunges for the bell; Wayne lifts it out of reach. Re-hook.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L07",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I wish Mrs. Claus was going, gang!",
+    "action": "Hush, then DING: the doors blow open, a candy-cane portal rips across the lobby, boxes and kids slide in the wind.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L08",
+    "speaker": "Mrs. Claus",
+    "vo": false,
+    "text": "Come along, my sweet Wayne! Hot cocoa is waiting at the North Pole!",
+    "action": "Giant Mrs. Claus steps out of the blizzard (impact shake) and scoops Wayne onto her shoulder. HUD: BLIZZARD 200%.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L08b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Everybody down! Mir, grab the tree! Michael, hold Caldie—the portal's pulling her in!",
+    "action": "The portal sucks Caldie across the floor; KC dives and catches her wrist, Michael anchors KC, Mir hugs the tree.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L09",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Wait—abort the wish! Put me down! Help!",
+    "action": "Mrs. Claus vaults the toy tables and leaps back into the portal with Wayne; the portal slams shut and the wind drops everyone in a heap.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L09b",
+    "speaker": "Caldie",
+    "vo": false,
+    "text": "My candy canes! She took my candy canes too!",
+    "action": "Caldie points at the empty bin, hair full of snow.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L10",
+    "speaker": "Mr. M",
+    "vo": false,
+    "text": "Evening, fellas! Toy drive looking—never mind, I don't want to know why it's snowing inside. Take my keys.",
+    "action": "Mr. M strolls in with his mug, eyes the snowdrift, and tosses KC his car keys.",
+    "zone": "Lobby toy drive"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Grab your coats! Business one-oh-one—we're driving to the North Pole to cancel that wish!",
+    "action": "The squad sprints through the snow and piles into Mr. M's idling sedan. HUD: NORTH POLE EXPRESS.",
+    "zone": "Snowy front lot"
+  },
+  {
+    "id": "L12",
+    "speaker": "KC",
+    "vo": true,
+    "text": "We floored it north to save Wayne—even though we still owed Caldie two hundred dollars in candy canes.",
+    "action": "The sedan peels out into a glowing candy-cane highway portal; the final syllable cuts back to the opening shot (loop). HUD: CANDY CANE DEBT $200.",
+    "zone": "Snowy front lot"
+  }
+]

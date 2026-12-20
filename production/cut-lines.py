@@ -10,7 +10,7 @@ middle of the gaps). Lines not found are listed as missing.
 import importlib.util, json, re, subprocess, sys
 from pathlib import Path
 
-LAB = Path(r"/opt/kc/Youtube/_voice-lab")
+LAB = Path(__file__).resolve().parents[1] / "kit" / "voice-lab"
 FFMPEG = "ffmpeg"
 spec = importlib.util.spec_from_file_location("vs", LAB / "voice-script.py")
 vs = importlib.util.module_from_spec(spec); sys.path.insert(0, str(LAB)); spec.loader.exec_module(vs)

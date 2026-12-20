@@ -1,0 +1,138 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "My best friend told Santa our roommate had superior rizz—and triggered a full-scale North Pole laser shootout!",
+    "action": "FRAME 0 POSTER: Santa on a flying reindeer fires dual candy-cane laser blasters while the squad dives behind snowbanks. HUD: LASER CROSSFIRE 100%.",
+    "zone": "Workshop courtyard"
+  },
+  {
+    "id": "L02",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Open the window, gang! She's making me knit ugly sweaters! Save me!",
+    "action": "Mr. M's sedan skids to a stop in the snow; Wayne bangs on the frosted workshop window, holding a half-knit ugly sweater.",
+    "zone": "Frosted window"
+  },
+  {
+    "id": "L03",
+    "speaker": "Santa Claus",
+    "vo": false,
+    "text": "Ho-ho-nooo… she locked me out of my own workshop for a guy in an orange tee!",
+    "action": "Santa sits on a snowbank blowing his nose into a giant red handkerchief as the squad hops out.",
+    "zone": "Snowbank"
+  },
+  {
+    "id": "L04a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "My bad, Santa—total accident! Let Mir explain!",
+    "action": "KC nudges Mir forward.",
+    "zone": "Snowbank"
+  },
+  {
+    "id": "L04b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Basically, Santa, she ditched you because Wayne has superior rizz!",
+    "action": "Snap-zoom: Santa freezes; his eyes glow red. HUD: SANTA RAGE 100%.",
+    "zone": "Snowbank"
+  },
+  {
+    "id": "L05",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro, why would you phrase it like that?! We're on the permanent naughty list! Down! He's coming back armed!",
+    "action": "Santa whistles, a reindeer lands, and he rides it straight into his toy factory.",
+    "zone": "Factory doors"
+  },
+  {
+    "id": "L06",
+    "speaker": "Santa Claus",
+    "vo": false,
+    "text": "Nobody steals Mrs. Claus! Open fire, boys!",
+    "action": "Re-hook: Santa bursts back out on the reindeer, tossing laser blasters to his elves; red and green bolts rain across the snow (impact shake). HUD: SANTA RAGE 200%.",
+    "zone": "Workshop courtyard"
+  },
+  {
+    "id": "L06a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Behind the car! Mir, slide under that conveyor! Michael, jump! Caldie, we need cover!",
+    "action": "KC dive-rolls behind the sedan as bolts hit the snow; Mir slides under the toy conveyor; Michael vaults a snowbank.",
+    "zone": "Workshop courtyard"
+  },
+  {
+    "id": "L07",
+    "speaker": "Caldie",
+    "vo": false,
+    "text": "Hey! You singed my purple hoodie! Burna Mode—ACTIVATED! Catch this!",
+    "action": "Caldie's braids lift, flames roar up, and she hurls giant snowballs that knock two blasters out of the elves' hands. HUD: BURNA MODE ON.",
+    "zone": "Workshop courtyard"
+  },
+  {
+    "id": "L07a",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Duck, Urkel! KC, I got your boost! Use the snowbank as a ramp!",
+    "action": "Mir yanks Michael clear of a laser sweep and cups her hands for KC.",
+    "zone": "Workshop courtyard"
+  },
+  {
+    "id": "L11",
+    "speaker": "Dean Vance",
+    "vo": true,
+    "text": "Why am I getting calls about a laser shootout at the North Pole?! You're all FIRED!",
+    "action": "Phone call: Dean yells into his phone in his office (intercut with KC running with his phone in the North Pole battle).",
+    "zone": "Workshop courtyard"
+  },
+  {
+    "id": "L08a",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Business one-oh-one—a wish under duress is void! I'll block the lasers with my textbook. Michael, ring that bell!",
+    "action": "Hush, then KC launches off Mir's boost and the snowbank ramp through the window, deflecting bolts with his 800-page textbook.",
+    "zone": "Workshop interior"
+  },
+  {
+    "id": "L08b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Got the bell! I officially reverse Wayne's wish!",
+    "action": "Michael snatches the golden Wish Bell and rings it: hit-stop, golden shockwave. HUD: WISH REVERSED.",
+    "zone": "Workshop interior"
+  },
+  {
+    "id": "L09",
+    "speaker": "Mrs. Claus",
+    "vo": false,
+    "text": "Oh, my! Santa, darling, what was I doing?! And who ate all my gingerbread cookies?!",
+    "action": "The spell breaks; Mrs. Claus shrinks to normal size and hugs Santa; Wayne tumbles out covered in cookie crumbs.",
+    "zone": "Workshop doors"
+  },
+  {
+    "id": "L10a",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I.D.K. gang. Thanks for the save!",
+    "action": "Wayne wipes crumbs off his mouth.",
+    "zone": "Sedan curb"
+  },
+  {
+    "id": "L10b",
+    "speaker": "Terry",
+    "vo": false,
+    "text": "Good hustle, Wilt. Let's bounce before he checks his cookie jar.",
+    "action": "Terry laughs by the sedan; Santa waves goodbye.",
+    "zone": "Sedan curb"
+  },
+  {
+    "id": "L12",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Yo, the cookies were worth it.",
+    "action": "Wayne reveals one last gingerbread cookie; Santa starts a harmless snowball chase that matches the opening shot (loop).",
+    "zone": "Sedan"
+  }
+]

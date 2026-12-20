@@ -1,0 +1,156 @@
+[
+ {
+  "who": "KC",
+  "file": "adam/L01.mp3",
+  "text": "We got stuck working the dorm shift on Christmas Day—and one shady Secret Santa trade built a present monster that gift-wraps people!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mr. M",
+  "file": "adam/L02.mp3",
+  "text": "Merry Christmas, fellas! Appreciate y'all covering the holiday shift. And no, I don't even want to know why Mir's holding a barcode scanner.",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 186,
+  "maximum_pitch": 1.72,
+  "tempo": 1.2
+ },
+ {
+  "who": "Terry",
+  "file": "adam/L03.mp3",
+  "text": "Wallie, open the gold box so we can finish Secret Santa. Ion really care if it's socks.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 2.0,
+  "tempo": 1.25
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L04.mp3",
+  "text": "My name is WAYNE! Hold up—this tag says 'To Mir,' scratched out!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L04b.mp3",
+  "text": "Mir! Did you just re-gift your Secret Santa, bro?!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L05.mp3",
+  "text": "My Gift-Scanner said fruitcake! Barcode scanner, toothbrush motor, duct tape—it's never wrong!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L05b.mp3",
+  "text": "Then why are the presents standing up?!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L06.mp3",
+  "text": "It's wrapping me! Quit staring and pull, Urkel!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L06b.mp3",
+  "text": "Says the guy who gets curve-balled by a candy cane! Now I'm wrapped too!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Terry",
+  "file": "adam/L07.mp3",
+  "text": "Yeah, that's your problem, bro. Good luck with the boxes.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 2.0,
+  "tempo": 1.25
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L08.mp3",
+  "text": "I've seen this before, gang! And I know a guy from the North Pole, gang! Yo, Pip!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Pip",
+  "file": "adam/L08b.mp3",
+  "text": "Re-Gift Loop. That fruitcake's the heart. Somebody refuses it, or the whole dorm gets wrapped. I'm on break.",
+  "model": "eleven_v3",
+  "target_hz": 310,
+  "maximum_pitch": 2.35,
+  "tempo": 1.3
+ },
+ {
+  "who": "Dean Vance",
+  "file": "adam/L09.mp3",
+  "text": "Why is Miller Hall gift-wrapped on Christmas Day?! You're all FIRED!",
+  "model": "eleven_v3",
+  "pitch": 0.78,
+  "tempo": 1.15
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L10.mp3",
+  "text": "It's up to my hairline! Any day now, KC!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "KC",
+  "file": "adam/L10b.mp3",
+  "text": "Hey, gift bag! Over here! Wrap this!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L11.mp3",
+  "text": "Business one-oh-one—a gift isn't valid without acceptance! Return to sender!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L12.mp3",
+  "text": "Merry Christmas, squad. Wayne, that's my cookie.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mr. M",
+  "file": "adam/L12b.mp3",
+  "text": "Fellas! Almost forgot your present! I made y'all a fruitcake!",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 186,
+  "maximum_pitch": 1.72,
+  "tempo": 1.2
+ }
+]

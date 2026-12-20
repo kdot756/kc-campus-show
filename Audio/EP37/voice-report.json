@@ -1,0 +1,126 @@
+{
+ "script": "ep37_mrs_claus_kidnapped_my_roommate_v2_KC.md",
+ "lines": {
+  "L01": {
+   "who": "KC",
+   "file": "L01_KC_VO.wav",
+   "raw_hz": 119,
+   "pitch": 1.45,
+   "out_hz": 166,
+   "secs": 5.47
+  },
+  "L02": {
+   "who": "Caldie",
+   "file": "L02_Caldie.wav",
+   "raw_hz": 231,
+   "pitch": 1.148,
+   "out_hz": 267,
+   "secs": 4.85
+  },
+  "L03": {
+   "who": "Wayne",
+   "file": "L03_Wayne.wav",
+   "raw_hz": 125,
+   "pitch": 1.264,
+   "out_hz": 148,
+   "secs": 4.52
+  },
+  "L04": {
+   "who": "Terry",
+   "file": "L04_Terry.wav",
+   "raw_hz": 129,
+   "pitch": 2.015,
+   "out_hz": 255,
+   "secs": 3.51
+  },
+  "L05": {
+   "who": "Wayne",
+   "file": "L05_Wayne.wav",
+   "raw_hz": 175,
+   "pitch": 0.905,
+   "out_hz": 161,
+   "secs": 2.89
+  },
+  "L06a": {
+   "who": "Mir",
+   "file": "L06a_Mir.wav",
+   "raw_hz": 151,
+   "pitch": 1.563,
+   "out_hz": 238,
+   "secs": 3.18
+  },
+  "L06b": {
+   "who": "Michael",
+   "file": "L06b_Michael.wav",
+   "raw_hz": 253,
+   "pitch": 0.85,
+   "out_hz": 216,
+   "secs": 2.19
+  },
+  "L07": {
+   "who": "Wayne",
+   "file": "L07_Wayne.wav",
+   "raw_hz": 134,
+   "pitch": 1.178,
+   "out_hz": 155,
+   "secs": 1.32
+  },
+  "L08": {
+   "who": "Mrs. Claus",
+   "file": "L08_MrsClaus.wav",
+   "raw_hz": 207,
+   "pitch": 1.377,
+   "out_hz": 279,
+   "secs": 3.68
+  },
+  "L08b": {
+   "who": "KC",
+   "file": "L08b_KC.wav",
+   "raw_hz": 170,
+   "pitch": 1.45,
+   "out_hz": 240,
+   "secs": 3.54
+  },
+  "L09": {
+   "who": "Wayne",
+   "file": "L09_Wayne.wav",
+   "raw_hz": 170,
+   "pitch": 0.928,
+   "out_hz": 170,
+   "secs": 1.44
+  },
+  "L09b": {
+   "who": "Caldie",
+   "file": "L09b_Caldie.wav",
+   "raw_hz": 255,
+   "pitch": 1.038,
+   "out_hz": 264,
+   "secs": 3.29
+  },
+  "L10": {
+   "who": "Mr. M",
+   "file": "L10_MrM.wav",
+   "raw_hz": 161,
+   "pitch": 1.159,
+   "out_hz": 183,
+   "secs": 5.65
+  },
+  "L11": {
+   "who": "KC",
+   "file": "L11_KC.wav",
+   "raw_hz": 164,
+   "pitch": 1.45,
+   "out_hz": 233,
+   "secs": 3.96
+  },
+  "L12": {
+   "who": "KC",
+   "file": "L12_KC_VO.wav",
+   "raw_hz": 124,
+   "pitch": 1.45,
+   "out_hz": 174,
+   "secs": 4.17
+  }
+ },
+ "total_secs": 53.66
+}

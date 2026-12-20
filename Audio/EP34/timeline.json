@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 64.2,
-  "end": 1927,
+  "duration": 66.83333333333333,
+  "end": 2006,
   "lines": [
     {
       "id": "L01",
@@ -30,6 +30,19 @@
       "end": 13.733333333333333
     },
     {
+      "id": "L02b",
+      "speaker": "Michael",
+      "vo": false,
+      "text": "Bet! But it's pitch black out there. We'd need night vision!",
+      "zone": "Lounge",
+      "action": "Michael pushes up his glasses, thinking out loud; Mir grins.",
+      "file": "locked/L02b_Michael.wav",
+      "f0": 416,
+      "f1": 492,
+      "start": 13.833333333333334,
+      "end": 16.366666666666667
+    },
+    {
       "id": "L03",
       "speaker": "Mir",
       "vo": false,
@@ -37,10 +50,10 @@
       "zone": "Lounge",
       "action": "Giant face-fill: Mir holds up the sparking foil camera. HUD: FLASH CHARGE 999%.",
       "file": "locked/L03_Mir.wav",
-      "f0": 416,
-      "f1": 604,
-      "start": 13.833333333333334,
-      "end": 20.1
+      "f0": 495,
+      "f1": 683,
+      "start": 16.466666666666665,
+      "end": 22.733333333333334
     },
     {
       "id": "L04",
@@ -50,10 +63,10 @@
       "zone": "Lounge",
       "action": "Michael points out the window; all three bolt.",
       "file": "locked/L04_Michael.wav",
-      "f0": 607,
-      "f1": 726,
-      "start": 20.2,
-      "end": 24.166666666666668
+      "f0": 686,
+      "f1": 805,
+      "start": 22.833333333333332,
+      "end": 26.8
     },
     {
       "id": "L04b",
@@ -63,10 +76,10 @@
       "zone": "Quad",
       "action": "Full-speed chase across the snowy quad, the red figure weaving between lampposts and pines.",
       "file": "locked/L04b_Mir.wav",
-      "f0": 729,
-      "f1": 790,
-      "start": 24.266666666666666,
-      "end": 26.3
+      "f0": 808,
+      "f1": 869,
+      "start": 26.9,
+      "end": 28.933333333333334
     },
     {
       "id": "L05a",
@@ -76,10 +89,10 @@
       "zone": "Quad",
       "action": "Chase across the snowy quad; KC dive-tackles a red figure into a snowbank (snow burst).",
       "file": "locked/L05a_KC.wav",
-      "f0": 793,
-      "f1": 863,
-      "start": 26.4,
-      "end": 28.733333333333334
+      "f0": 872,
+      "f1": 942,
+      "start": 29.033333333333335,
+      "end": 31.366666666666667
     },
     {
       "id": "L05b",
@@ -89,10 +102,10 @@
       "zone": "Quad",
       "action": "Gary sits up in the snow, coffee still in hand; Mir's camera misfires, FLASH.",
       "file": "locked/L05b_MallSanta.wav",
-      "f0": 866,
-      "f1": 992,
-      "start": 28.833333333333332,
-      "end": 33.03333333333333
+      "f0": 945,
+      "f1": 1071,
+      "start": 31.466666666666665,
+      "end": 35.666666666666664
     },
     {
       "id": "L05c",
@@ -102,10 +115,10 @@
       "zone": "Quad",
       "action": "Gary brushes snow off and stomps away.",
       "file": "locked/L05c_MallSanta.wav",
-      "f0": 995,
-      "f1": 1067,
-      "start": 33.13333333333333,
-      "end": 35.53333333333333
+      "f0": 1074,
+      "f1": 1146,
+      "start": 35.766666666666666,
+      "end": 38.166666666666664
     },
     {
       "id": "L06",
@@ -115,10 +128,10 @@
       "zone": "Quad",
       "action": "Re-hook: Mir staggers back from the flash; sleigh bells jingle on the roof above. HUD: TARGET ROOF.",
       "file": "locked/L06_Mir.wav",
-      "f0": 1070,
-      "f1": 1135,
-      "start": 35.63333333333333,
-      "end": 37.8
+      "f0": 1149,
+      "f1": 1214,
+      "start": 38.266666666666666,
+      "end": 40.43333333333333
     },
     {
       "id": "L06b",
@@ -128,10 +141,10 @@
       "zone": "Quad",
       "action": "Everyone looks up at the roofline.",
       "file": "locked/L06b_Michael.wav",
-      "f0": 1138,
-      "f1": 1227,
-      "start": 37.9,
-      "end": 40.86666666666667
+      "f0": 1217,
+      "f1": 1306,
+      "start": 40.53333333333333,
+      "end": 43.5
     },
     {
       "id": "L07",
@@ -141,10 +154,10 @@
       "zone": "Quad",
       "action": "KC boosts Michael and Mir up the wall, then leaps after them.",
       "file": "locked/L07_KC.wav",
-      "f0": 1230,
-      "f1": 1312,
-      "start": 40.96666666666667,
-      "end": 43.7
+      "f0": 1309,
+      "f1": 1391,
+      "start": 43.6,
+      "end": 46.333333333333336
     },
     {
       "id": "L07b",
@@ -154,10 +167,10 @@
       "zone": "Roof",
       "action": "Michael slides across the icy roof toward the edge.",
       "file": "locked/L07b_Michael.wav",
-      "f0": 1317,
-      "f1": 1420,
-      "start": 43.86666666666667,
-      "end": 47.3
+      "f0": 1396,
+      "f1": 1499,
+      "start": 46.5,
+      "end": 49.93333333333333
     },
     {
       "id": "L07c",
@@ -167,10 +180,10 @@
       "zone": "Roof",
       "action": "KC dives flat and holds out the Business Law textbook; Michael grabs it at the edge.",
       "file": "locked/L07c_KC.wav",
-      "f0": 1423,
-      "f1": 1455,
-      "start": 47.4,
-      "end": 48.46666666666667
+      "f0": 1502,
+      "f1": 1534,
+      "start": 50.03333333333333,
+      "end": 51.1
     },
     {
       "id": "L08",
@@ -180,10 +193,10 @@
       "zone": "Roof",
       "action": "A tall red silhouette by the chimney.",
       "file": "locked/L08_Michael.wav",
-      "f0": 1458,
-      "f1": 1503,
-      "start": 48.56666666666667,
-      "end": 50.06666666666667
+      "f0": 1537,
+      "f1": 1582,
+      "start": 51.2,
+      "end": 52.7
     },
     {
       "id": "L08b",
@@ -193,10 +206,10 @@
       "zone": "Roof",
       "action": "Mir squints, waving the camera blindly.",
       "file": "locked/L08b_Mir.wav",
-      "f0": 1506,
-      "f1": 1602,
-      "start": 50.166666666666664,
-      "end": 53.36666666666667
+      "f0": 1585,
+      "f1": 1681,
+      "start": 52.8,
+      "end": 56.0
     },
     {
       "id": "L08c",
@@ -206,10 +219,10 @@
       "zone": "Roof",
       "action": "Hush, then KC snaps it: FLASH-BOOM, hit-stop, the figure vanishes in gold sparks.",
       "file": "locked/L08c_KC.wav",
-      "f0": 1605,
-      "f1": 1639,
-      "start": 53.46666666666667,
-      "end": 54.6
+      "f0": 1684,
+      "f1": 1718,
+      "start": 56.1,
+      "end": 57.233333333333334
     },
     {
       "id": "L09a",
@@ -219,10 +232,10 @@
       "zone": "Roof",
       "action": "Mir shakes the blank camera.",
       "file": "locked/L09a_Mir.wav",
-      "f0": 1657,
-      "f1": 1743,
-      "start": 55.2,
-      "end": 58.06666666666667
+      "f0": 1736,
+      "f1": 1822,
+      "start": 57.833333333333336,
+      "end": 60.7
     },
     {
       "id": "L09b",
@@ -232,10 +245,10 @@
       "zone": "Roof",
       "action": "A glowing golden sleigh bell and a gold-ink note sit on KC's textbook.",
       "file": "locked/L09b_KC.wav",
-      "f0": 1746,
-      "f1": 1779,
-      "start": 58.166666666666664,
-      "end": 59.266666666666666
+      "f0": 1825,
+      "f1": 1858,
+      "start": 60.8,
+      "end": 61.9
     },
     {
       "id": "L10a",
@@ -245,10 +258,10 @@
       "zone": "Roof",
       "action": "Michael reads the note; gold sparkles drift into the stars.",
       "file": "locked/L10a_Michael.wav",
-      "f0": 1785,
-      "f1": 1859,
-      "start": 59.46666666666667,
-      "end": 61.93333333333333
+      "f0": 1864,
+      "f1": 1938,
+      "start": 62.1,
+      "end": 64.56666666666666
     },
     {
       "id": "L10b",
@@ -258,42 +271,42 @@
       "zone": "Roof",
       "action": "Callback: the camera tilts to the untouched snow, matching the opening frame.",
       "file": "locked/L10b_Michael.wav",
-      "f0": 1867,
-      "f1": 1918,
-      "start": 62.2,
-      "end": 63.9
+      "f0": 1946,
+      "f1": 1997,
+      "start": 64.83333333333333,
+      "end": 66.53333333333333
     }
   ],
   "beats": {
     "B0_HOOK": 1,
     "B1_STAKES": 180,
-    "B2_SHORTCUT": 416,
-    "B3_CHASE": 729,
-    "B3_WRONG": 866,
-    "REHOOK": 935,
-    "B4_ROOF": 1230,
-    "B5_SLIDE": 1317,
-    "B5_SAVE": 1423,
-    "B6_KCMOVE": 1605,
-    "REVEAL_FLASH": 1652,
-    "B6_BELL": 1746,
-    "B7_TWIST": 1867,
-    "IMPACT_TACKLE": 864,
-    "IMPACT_MISFIRE": 935,
-    "IMPACT_BOOST": 1294,
-    "IMPACT_GRAB": 1452,
+    "B2_SHORTCUT": 495,
+    "B3_CHASE": 808,
+    "B3_WRONG": 945,
+    "REHOOK": 1014,
+    "B4_ROOF": 1309,
+    "B5_SLIDE": 1396,
+    "B5_SAVE": 1502,
+    "B6_KCMOVE": 1684,
+    "REVEAL_FLASH": 1731,
+    "B6_BELL": 1825,
+    "B7_TWIST": 1946,
+    "IMPACT_TACKLE": 943,
+    "IMPACT_MISFIRE": 1014,
+    "IMPACT_BOOST": 1373,
+    "IMPACT_GRAB": 1531,
     "rewind": 174,
-    "flash_charge": 548,
+    "flash_charge": 627,
     "hook_flash": 8
   },
-  "dialogue_gain": 0.41332410226782756,
+  "dialogue_gain": 0.4202714684075182,
   "audio_qa": {
     "music_reference": "music-reference.wav",
     "music_ducked": "music-ducked.wav",
     "biggest_reveal_beat": "REVEAL_FLASH",
     "hush": {
-      "start": 54.6,
-      "end": 55.03333333333333
+      "start": 57.233333333333334,
+      "end": 57.666666666666664
     },
     "impact_beats": [
       "IMPACT_TACKLE",

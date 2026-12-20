@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 67.7,
-  "end": 2032,
+  "duration": 72.93333333333334,
+  "end": 2189,
   "lines": [
     {
       "id": "L01",
@@ -82,6 +82,19 @@
       "end": 30.133333333333333
     },
     {
+      "id": "L05b",
+      "speaker": "Michael",
+      "vo": false,
+      "text": "Uh... guys? The gold's got eyes.",
+      "zone": "Vault",
+      "action": "Story fix (Kendal: 'the golem needs a better introduction'): the door swings open on shelves of gold; a 10-ft brass Golem stands dormant among them, head down, until its red visor flickers on. HUD: VAULT GOLEM ONLINE.",
+      "file": "locked/L05b_Michael.wav",
+      "f0": 911,
+      "f1": 979,
+      "start": 30.333333333333332,
+      "end": 32.6
+    },
+    {
       "id": "L06",
       "speaker": "Vault Golem",
       "vo": false,
@@ -89,10 +102,10 @@
       "zone": "Vault",
       "action": "The 10-ft Golem stomps out and slams both fists down; red laser bars light up.",
       "file": "locked/L06_VaultGolem.wav",
-      "f0": 907,
-      "f1": 997,
-      "start": 30.2,
-      "end": 33.2
+      "f0": 983,
+      "f1": 1073,
+      "start": 32.733333333333334,
+      "end": 35.733333333333334
     },
     {
       "id": "L06b",
@@ -102,10 +115,10 @@
       "zone": "Vault",
       "action": "A giant fist sweeps over the squad as they dive flat.",
       "file": "locked/L06b_Michael.wav",
-      "f0": 1001,
-      "f1": 1063,
-      "start": 33.333333333333336,
-      "end": 35.4
+      "f0": 1077,
+      "f1": 1139,
+      "start": 35.86666666666667,
+      "end": 37.93333333333333
     },
     {
       "id": "L06c",
@@ -115,10 +128,10 @@
       "zone": "Vault",
       "action": "The squad sprints in different directions between the stone pillars.",
       "file": "locked/L06c_KC.wav",
-      "f0": 1065,
-      "f1": 1132,
-      "start": 35.46666666666667,
-      "end": 37.7
+      "f0": 1141,
+      "f1": 1208,
+      "start": 38.0,
+      "end": 40.233333333333334
     },
     {
       "id": "L06d",
@@ -128,10 +141,10 @@
       "zone": "Vault",
       "action": "The Golem corners Wayne against a pillar.",
       "file": "locked/L06d_Wayne.wav",
-      "f0": 1134,
-      "f1": 1193,
-      "start": 37.766666666666666,
-      "end": 39.733333333333334
+      "f0": 1210,
+      "f1": 1269,
+      "start": 40.3,
+      "end": 42.266666666666666
     },
     {
       "id": "L07",
@@ -141,10 +154,23 @@
       "zone": "Vault",
       "action": "Hush, then Mr. M sets his mug down and shoulder-checks the Golem into the wall: hit-stop, impact.",
       "file": "locked/L07_MrM.wav",
-      "f0": 1195,
-      "f1": 1330,
-      "start": 39.8,
-      "end": 44.3
+      "f0": 1271,
+      "f1": 1406,
+      "start": 42.333333333333336,
+      "end": 46.833333333333336
+    },
+    {
+      "id": "L07b",
+      "speaker": "Vault Golem",
+      "vo": false,
+      "text": "SYSTEM... OFFLINE.",
+      "zone": "Vault",
+      "action": "Story fix (Kendal: 'I don't see the golem being defeated'): the Golem crumples to its knees and its red visor flickers out.",
+      "file": "locked/L07b_VaultGolem.wav",
+      "f0": 1428,
+      "f1": 1467,
+      "start": 47.56666666666667,
+      "end": 48.86666666666667
     },
     {
       "id": "L08",
@@ -154,10 +180,10 @@
       "zone": "Vault",
       "action": "Mr. M picks his mug back up without a scratch.",
       "file": "locked/L08_Michael.wav",
-      "f0": 1348,
-      "f1": 1397,
-      "start": 44.9,
-      "end": 46.53333333333333
+      "f0": 1473,
+      "f1": 1522,
+      "start": 49.06666666666667,
+      "end": 50.7
     },
     {
       "id": "L08b",
@@ -167,10 +193,10 @@
       "zone": "Vault",
       "action": "The trophy glows behind blinking laser bars.",
       "file": "locked/L08b_Mir.wav",
-      "f0": 1399,
-      "f1": 1492,
-      "start": 46.6,
-      "end": 49.7
+      "f0": 1524,
+      "f1": 1617,
+      "start": 50.766666666666666,
+      "end": 53.86666666666667
     },
     {
       "id": "L08c",
@@ -180,10 +206,23 @@
       "zone": "Vault",
       "action": "KC counts, slides under the lasers and snatches the trophy.",
       "file": "locked/L08c_KC.wav",
-      "f0": 1494,
-      "f1": 1570,
-      "start": 49.766666666666666,
-      "end": 52.3
+      "f0": 1619,
+      "f1": 1695,
+      "start": 53.93333333333333,
+      "end": 56.46666666666667
+    },
+    {
+      "id": "L08d",
+      "speaker": "Mir",
+      "vo": false,
+      "text": "He actually got it!",
+      "zone": "Vault",
+      "action": "Story fix (Kendal: 'they need to pick the thing up'): KC lifts the 1984 trophy overhead; the squad cheers.",
+      "file": "locked/L08d_Mir.wav",
+      "f0": 1698,
+      "f1": 1727,
+      "start": 56.56666666666667,
+      "end": 57.53333333333333
     },
     {
       "id": "L09a",
@@ -193,10 +232,10 @@
       "zone": "Boardroom",
       "action": "KC sets the trophy on the boardroom table. HUD: TROPHY RECOVERED.",
       "file": "locked/L09a_KC.wav",
-      "f0": 1576,
-      "f1": 1648,
-      "start": 52.5,
-      "end": 54.9
+      "f0": 1733,
+      "f1": 1805,
+      "start": 57.733333333333334,
+      "end": 60.13333333333333
     },
     {
       "id": "L09b",
@@ -206,10 +245,10 @@
       "zone": "Boardroom",
       "action": "Dean clutches the trophy.",
       "file": "locked/L09b_DeanVance.wav",
-      "f0": 1650,
-      "f1": 1814,
-      "start": 54.96666666666667,
-      "end": 60.43333333333333
+      "f0": 1807,
+      "f1": 1971,
+      "start": 60.2,
+      "end": 65.66666666666667
     },
     {
       "id": "L10a",
@@ -219,10 +258,10 @@
       "zone": "Office",
       "action": "Back in the office, everybody laughs.",
       "file": "locked/L10a_MrM.wav",
-      "f0": 1818,
-      "f1": 1966,
-      "start": 60.56666666666667,
-      "end": 65.5
+      "f0": 1975,
+      "f1": 2123,
+      "start": 65.8,
+      "end": 70.73333333333333
     },
     {
       "id": "L10b",
@@ -232,10 +271,10 @@
       "zone": "Office",
       "action": "Twist: the Golem waves from the office door.",
       "file": "locked/L10b_Michael.wav",
-      "f0": 1972,
-      "f1": 2026,
-      "start": 65.7,
-      "end": 67.5
+      "f0": 2129,
+      "f1": 2183,
+      "start": 70.93333333333334,
+      "end": 72.73333333333333
     }
   ],
   "beats": {
@@ -244,31 +283,33 @@
     "B2_SHORTCUT": 503,
     "B3_VAULT": 746,
     "REHOOK": 873,
-    "B4_GOLEM": 907,
-    "B5_CHASE": 1065,
-    "B5_CORNER": 1134,
-    "B6_MRM": 1195,
-    "SMASH": 1343,
-    "B6_KCMOVE": 1494,
-    "B7_DELIVER": 1576,
-    "B8_REHIRED": 1732,
-    "B9_TWIST": 1972,
+    "B4_GOLEM": 983,
+    "B5_CHASE": 1141,
+    "B5_CORNER": 1210,
+    "B6_MRM": 1271,
+    "SMASH": 1419,
+    "B6_KCMOVE": 1619,
+    "B7_DELIVER": 1733,
+    "B8_REHIRED": 1889,
+    "B9_TWIST": 2129,
+    "GOLEM_WAKE": 953,
+    "GOLEM_OFF": 1451,
     "IMPACT_SLIP": 299,
     "IMPACT_ZAP": 873,
-    "IMPACT_SLAM": 957,
-    "IMPACT_SWING": 1023,
-    "IMPACT_SLIDE": 1559,
+    "IMPACT_SLAM": 1033,
+    "IMPACT_SWING": 1099,
+    "IMPACT_SLIDE": 1672,
     "rewind": 138,
     "hook_hit": 8
   },
-  "dialogue_gain": 0.4495357194501938,
+  "dialogue_gain": 0.4451866284137019,
   "audio_qa": {
     "music_reference": "music-reference.wav",
     "music_ducked": "music-ducked.wav",
     "biggest_reveal_beat": "SMASH",
     "hush": {
-      "start": 44.3,
-      "end": 44.733333333333334
+      "start": 46.833333333333336,
+      "end": 47.266666666666666
     },
     "impact_beats": [
       "IMPACT_SLIP",

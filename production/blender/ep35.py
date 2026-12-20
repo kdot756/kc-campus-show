@@ -64,7 +64,7 @@ def vault_set():
     for x, y in ((-2.4, 1.2), (2.4, 1.2), (-5.6, -6.2), (5.6, -6.2)):
         tag([solid('Stone pillar', c, (.8, .8, 5.0), (VX + x, y, 2.5), color('Pillar stone', 'D4A373')),
              box('Pillar band', c, (.84, .84, .12), (VX + x, y, 1.2), trim)], s, 'dressing', 'pillar-%d-%d' % (x, y))
-    tag([solid('Trophy pedestal', c, (.7, .7, 1.0), (VX + 7.0, 4.6, .5), dark), box('Pedestal cap', c, (.8, .8, .06), (VX + 7.0, 4.6, 1.03), trim)], s, 'dressing', 'pedestal')
+    tag([solid('Trophy pedestal', c, (.7, .7, 1.0), (VX + 4.5, 4.4, .5), dark), box('Pedestal cap', c, (.8, .8, .06), (VX + 4.5, 4.4, 1.03), trim)], s, 'dressing', 'pedestal')  # story fix 2026-12-11: at the end of KC's slide (was x 7.0, y 4.6)
     for x in (3.0, 6.0):
         tag([solid('Laser post', c, (.18, .18, 2.0), (VX + x, 3.4, 1.0), steel)], s, 'dressing', 'laser-posts')
     tag([solid('Filing cabinet', c, (.6, .7, 1.4), (VX - 7.4, 3.6 - i * .75, .7), color('Cabinet olive', '6B8E23')) for i in range(3)], s, 'dressing', 'cabinets')
@@ -236,7 +236,7 @@ def blocking(cast):
     # L01 hook (flash-forward): Mr. M braces against the Golem, squad grabs the trophy
     hook = dict(Golem=dict(kind='stand', p0=Vv(-1.0, 3.0), yaw=-15, yaw1=25, pose=dict(ArmR=(-150, -20, 0), ArmL=(-140, 20, 0))),
                 MrM=dict(kind='stand', p0=Vv(-.8, 1.0), yaw=175, pose=dict(ArmR=(-85, -15, 0), ArmL=(-85, 15, 0))),
-                KC=dict(kind='stand', p0=Vv(4.5, 2.6), yaw=170, pose=dict(ArmR=(-100, -10, 0))),
+                KC=dict(kind='lookup', p0=Vv(4.5, 2.6), yaw=170, point=True),  # Grok's L01 tweak, as in the committed ep35.blend (kept per Kendal 2026-12-11)
                 Mir=dict(kind='lookup', p0=Vv(5.8, 2.1), yaw=-160),
                 Michael=dict(kind='stand', p0=Vv(3.3, 2.1), yaw=150, pose=dict(ArmL=(-120, 20, 0))))
     S.append((1, nxt('L01'), 'vault', hook))
@@ -252,13 +252,26 @@ def blocking(cast):
     S.append((at('L04b'), nxt('L04b'), 'office', dict(off, KC=dict(kind='stand', p0=O(.6, .3), yaw=-120), Wayne=dict(kind='stand', p0=O(-.4, -2.0), yaw=-160))))
     # vault crack
     zap = B['IMPACT_ZAP']
+    dormant = dict(kind='stand', p0=Vv(-4.0, 7.6), yaw=0, pose=dict(Head=(28, 0, 0), ArmR=(8, -6, 0), ArmL=(8, 6, 0)))  # head down, powered off
     crack = dict(Mir=dict(kind='crouch', p0=Vv(-4.0, 4.4), yaw=-50), KC=dict(kind='stand', p0=Vv(-2.0, 3.0), yaw=160),
                  Michael=dict(kind='stand', p0=Vv(-5.9, 2.9), yaw=-150), Wayne=dict(kind='stand', p0=Vv(-4.2, 1.6), yaw=175))
     S.append((at('L05'), zap, 'vault', crack))
     S.append((zap, nxt('L05'), 'vault', dict(crack, Mir=dict(kind='stagger', p0=Vv(-4.0, 4.4), p1=Vv(-3.9, 2.9), yaw=-30),
                                                Michael=dict(kind='stagger', p0=Vv(-5.9, 2.9), p1=Vv(-6.0, 1.6), yaw=-160),
-                                               Wayne=dict(kind='stagger', p0=Vv(-4.2, 1.6), p1=Vv(-3.6, .2), yaw=175),
-                                               KC=dict(kind='stagger', p0=Vv(-2.0, 3.0), p1=Vv(-1.4, 1.8), yaw=160))))
+                                               Wayne=dict(kind='stagger', p0=Vv(-4.2, 1.6), p1=Vv(-3.6, .2), yaw=160),  # yaw 160: flung right arm clears the stone pillar
+                                               KC=dict(kind='stagger', p0=Vv(-2.0, 3.0), p1=Vv(-1.4, 1.8), yaw=160),
+                                               Golem=dormant)))
+    # story fix 2026-12-11 (Kendal: 'the golem needs a better introduction'): the squad stares into the open vault; Michael spots it
+    # ("The gold's got eyes"), the visor ignites at GOLEM_WAKE, the Golem lifts its head and arms, the kids flinch; L06 it stomps out
+    wake = B['GOLEM_WAKE']
+    stare = dict(Mir=dict(kind='lookup', p0=Vv(-3.9, 2.9), yaw=180), Wayne=dict(kind='stand', p0=Vv(-3.6, .2), yaw=175),
+                 KC=dict(kind='stand', p0=Vv(-1.4, 1.8), yaw=160))  # stands: lookup arms clipped the stone pillars
+    S.append((at('L05b'), wake, 'vault', dict(stare, Golem=dormant, Michael=dict(kind='stand', p0=Vv(-6.0, 1.6), yaw=162, pose=dict(ArmL=(-115, 20, 0))))))
+    S.append((wake, nxt('L05b'), 'vault', dict(Golem=dict(kind='stand', p0=Vv(-4.0, 7.6), yaw=0, pose=dict(ArmR=(-40, -30, 0), ArmL=(-40, 30, 0))),
+                                               Mir=dict(kind='flinch', p0=Vv(-3.9, 2.9), p1=Vv(-3.9, 2.9), yaw=180, at=3),
+                                               Wayne=dict(kind='flinch', p0=Vv(-3.6, .2), p1=Vv(-3.6, .2), yaw=175, at=4),
+                                               KC=dict(kind='flinch', p0=Vv(-1.4, 1.8), p1=Vv(-1.4, 1.8), yaw=160, at=5),
+                                               Michael=dict(kind='flinch', p0=Vv(-6.0, 1.6), p1=Vv(-6.0, 1.6), yaw=162, at=2))))
     # Golem stomps out
     S.append((at('L06'), nxt('L06'), 'vault', dict(Golem=dict(kind='stomp', p0=Vv(-4.0, 7.6), p1=Vv(-4.0, 4.0), yaw=0, ay=6),  # narrow arms through the door
                                                    Mir=dict(kind='walk', p0=Vv(-3.9, 2.9), p1=Vv(-4.0, -.4), yaw=180),
@@ -270,7 +283,7 @@ def blocking(cast):
     # A) Golem coils (10-frame hold) and swings the forehand at IMPACT_SWING 1023 = near miss; kids flinch and stagger back.
     # B) on "Duck," (1039) everyone drops HARD within 3 frames and stays down cowering; the heavy BACKHAND whips over their
     #    heads at 1049 (3-frame snap, hit-stop, follow-through that drags the Golem round); they pop up at 1061 and sprint at 1065.
-    hit = B['IMPACT_SWING']; split = hit + 13; duck_at = 1039; back = 1049; pop = 1061
+    hit = B['IMPACT_SWING']; split = hit + 13; duck_at = at('L06b') + 38; back = at('L06b') + 48; pop = at('L06b') + 60  # were 1039/1049/1061 with L06b at 1001
     kids0 = dict(Mir=(Vv(-4.0, -.4), Vv(-4.0, -.8), 180), Michael=(Vv(-5.8, .2), Vv(-6.0, -.2), 155),
                  Wayne=(Vv(-2.2, -.6), Vv(-2.05, -1.0), -159), KC=(Vv(-.6, .8), Vv(-.3, .5), -133))
     A_ = dict(Golem=dict(kind='swing', p0=Vv(-4.0, 4.0), p1=Vv(-4.2, 3.6), yaw=0, side='R', impact=hit, hold=10))
@@ -294,16 +307,23 @@ def blocking(cast):
     smash = B['SMASH']; l7 = ROWS['L07']
     calm = dict(KC=dict(kind='stand', p0=Vv(4.2, -1.2), yaw=80), Mir=dict(kind='stand', p0=Vv(.0, -4.6), yaw=130),
                 Michael=dict(kind='stand', p0=Vv(-1.6, -5.4), yaw=160))
-    S.append((at('L07'), l7['f1'], 'vault', dict(calm, MrM=dict(kind='walk', p0=Vv(5.4, -3.4), p1=Vv(-1.4, -2.2)),
-                                                  Golem=dict(kind='stand', p0=Vv(-4.4, -1.2), yaw=-60, pose=dict(ArmR=(-140, -25, 0))),
-                                                  Wayne=dict(kind='sprint', p0=Vv(2.2, -4.6), p1=Vv(3.4, -6.4)))))
+    # story fix 2026-12-11: the Golem turns to face Mr. M as he walks in (two heavy steps), so the shoulder-check is face to face
+    mid = at('L07', .5)
+    S.append((at('L07'), mid, 'vault', dict(calm, MrM=dict(kind='walk', p0=Vv(5.4, -3.4), p1=Vv(2.0, -2.8)),
+                                             Golem=dict(kind='stand', p0=Vv(-4.4, -1.2), yaw=-60, pose=dict(ArmR=(-140, -25, 0))),
+                                             Wayne=dict(kind='sprint', p0=Vv(2.2, -4.6), p1=Vv(3.4, -6.4)))))
+    S.append((mid, l7['f1'], 'vault', dict(calm, MrM=dict(kind='walk', p0=Vv(2.0, -2.8), p1=Vv(-1.4, -2.2)),
+                                            Golem=dict(kind='stomp', p0=Vv(-4.4, -1.2), p1=Vv(-4.3, -1.3), yaw=-60, yaw1=80, ay=10, pose=dict(ArmR=(-120, -25, 0), ArmL=(-100, 25, 0))),
+                                            Wayne=dict(kind='stand', p0=Vv(3.4, -6.4), yaw=170))))
     S.append((l7['f1'], smash, 'vault', dict(calm, MrM=dict(kind='run', p0=Vv(-1.4, -2.2), p1=Vv(-2.75, -1.75), yaw=-110),
-                                              Golem=dict(kind='stand', p0=Vv(-4.4, -1.2), yaw=-60, pose=dict(ArmR=(-140, -25, 0))),
+                                              Golem=dict(kind='stand', p0=Vv(-4.3, -1.3), yaw=80, pose=dict(ArmR=(-140, -25, 0), ArmL=(-120, 25, 0))),
                                               Wayne=dict(kind='stand', p0=Vv(3.4, -6.4), yaw=170))))
     S.append((smash, nxt('L07'), 'vault', dict(calm, MrM=dict(kind='stand', p0=Vv(-2.75, -1.75), yaw=-110, pose=dict(ArmL=(-40, 30, 0))),
-                                                Golem=dict(kind='stagger', p0=Vv(-4.4, -1.2), p1=Vv(-5.3, -.8), yaw=-60),
+                                                Golem=dict(kind='stagger', p0=Vv(-4.3, -1.3), p1=Vv(-5.3, -.8), yaw=80, yaw1=40),
                                                 Wayne=dict(kind='stand', p0=Vv(3.4, -6.4), yaw=170))))
-    down = dict(kind='crouch', p0=Vv(-5.3, -.8), yaw=-60)
+    down = dict(kind='crouch', p0=Vv(-5.3, -.8), yaw=40)  # knocked to its knees, still facing Mr. M
+    S.append((at('L07b'), nxt('L07b'), 'vault', dict(calm, Golem=down, MrM=dict(kind='stand', p0=Vv(-2.75, -1.75), yaw=-110, pose=dict(ArmL=(-40, 30, 0))),
+                                                      Wayne=dict(kind='stand', p0=Vv(3.4, -6.4), yaw=170))))  # "SYSTEM... OFFLINE." visor dies
     S.append((at('L08'), nxt('L08'), 'vault', dict(Golem=down, MrM=dict(kind='stand', p0=Vv(-2.75, -1.75), yaw=-150),
                                                     Michael=dict(kind='stand', p0=Vv(-1.0, -4.4), yaw=150, pose=dict(ArmL=(-130, 30, 0))),
                                                     Mir=dict(kind='stand', p0=Vv(.6, -3.6), yaw=130), KC=dict(kind='walk', p0=Vv(4.2, -1.2), p1=Vv(4.5, 1.2)),
@@ -314,20 +334,26 @@ def blocking(cast):
     go = at('L08c', .45)
     S.append((at('L08c'), go, 'vault', dict(KC=dict(kind='crouch', p0=Vv(4.5, 1.2), yaw=180), Mir=dict(kind='stand', p0=Vv(3.2, -.2), yaw=150),
                                              Michael=dict(kind='stand', p0=Vv(5.9, .7), yaw=-150))))
-    S.append((go, nxt('L08c'), 'vault', dict(KC=dict(kind='sitslide', p0=Vv(4.5, 1.2), p1=Vv(4.5, 3.3), yaw=180, ground=.1, pose=dict(ArmR=(35, -25, 0), ArmL=(35, 25, 0))),
-                                              Mir=dict(kind='lookup', p0=Vv(3.2, -.2), yaw=160), Michael=dict(kind='lookup', p0=Vv(5.9, .7), yaw=-160))))
+    s_end, reach, lift = at('L08c', .70), at('L08c', .76), at('L08c', .82)  # story fix 2026-12-11: a visible pickup, not a prop pop
+    watch = dict(Mir=dict(kind='lookup', p0=Vv(3.2, -.2), yaw=160), Michael=dict(kind='lookup', p0=Vv(5.9, .7), yaw=-160))
+    S.append((go, s_end, 'vault', dict(watch, KC=dict(kind='sitslide', p0=Vv(4.5, 1.2), p1=Vv(4.5, 3.0), yaw=180, ground=.1, pose=dict(ArmR=(35, -25, 0), ArmL=(35, 25, 0))))))
+    S.append((s_end, reach, 'vault', dict(watch, KC=dict(kind='walk', p0=Vv(4.5, 3.0), p1=Vv(4.5, 3.1), yaw=180, pose=dict(ArmR=(-120, -8, 0), ArmL=(-115, 8, 0))))))  # up and one step to the pedestal
+    S.append((reach, lift, 'vault', dict(watch, KC=dict(kind='stand', p0=Vv(4.5, 3.1), yaw=180, pose=dict(ArmR=(-125, -8, 0), ArmL=(-120, 8, 0))))))  # both hands on it
+    S.append((lift, nxt('L08d'), 'vault', dict(Mir=dict(kind='lookup', p0=Vv(3.2, -.2), yaw=160, pose=dict(ArmR=(-160, -20, 0), ArmL=(-160, 20, 0))),
+                                               Michael=dict(kind='lookup', p0=Vv(5.9, .7), yaw=-160, pose=dict(ArmL=(-165, 20, 0))),
+                                               KC=dict(kind='stand', p0=Vv(4.5, 3.1), yaw=180, pose=dict(ArmR=(-168, -12, 0), ArmL=(-100, 30, 0))))))  # trophy overhead, squad cheers
     # boardroom delivery
     room = dict(Mir=dict(kind='stand', p0=Bb(1.2, -.9), yaw=-170), Michael=dict(kind='stand', p0=Bb(2.6, -1.0), yaw=-160),
                 Wayne=dict(kind='stand', p0=Bb(-2.6, -.8), yaw=160), MrM=dict(kind='stand', p0=Bb(-1.8, -2.0), yaw=175))
     S.append((at('L09a'), nxt('L09a'), 'boardroom', dict(room, KC=dict(kind='walk', p0=Bb(-.5, -1.4), p1=Bb(-.5, .2), yaw=180, pose=dict(ArmR=(-75, -5, 0))),
                                                           Dean=dict(kind='stand', p0=Bb(.4, 2.85), yaw=10))))
     S.append((at('L09b'), nxt('L09b'), 'boardroom', dict(room, KC=dict(kind='stand', p0=Bb(-.5, .2), yaw=170),
-                                                          Dean=dict(kind='stand', p0=Bb(.4, 2.85), yaw=0, pose=dict(ArmR=(-80, -5, 0), ArmL=(-60, 20, 0))))))
-    fin = dict(MrM=dict(kind='stand', p0=O(-.8, 1.4), yaw=-20, pose=dict(ArmL=(-60, 25, 0))), KC=dict(kind='stand', p0=O(.6, .2), yaw=-40),
+                                                          Dean=dict(kind='stand', p0=Bb(.4, 2.85), yaw=0, pose=dict(ArmR=(-80, -5, 0), ArmL=(-165, 15, 0))))))
+    fin = dict(MrM=dict(kind='stand', p0=O(-.8, 1.4), yaw=-20, pose=dict(ArmL=(-60, 25, 0))), KC=dict(kind='stand', p0=O(.4, .2), yaw=-40),
                Mir=dict(kind='stand', p0=O(2.05, .75), yaw=-60), Michael=dict(kind='stand', p0=O(2.9, -.2), yaw=-60), Wayne=dict(kind='stand', p0=O(-.95, -1.3), yaw=-100))
     S.append((at('L10a'), nxt('L10a'), 'office', fin))
-    S.append((at('L10b'), end0, 'office', dict(MrM=dict(kind='lookup', p0=O(-.8, 1.4), yaw=170), KC=dict(kind='lookup', p0=O(.6, .2), yaw=170),
-                                               Mir=dict(kind='lookup', p0=O(2.05, .75), yaw=175), Michael=dict(kind='stand', p0=O(2.9, -.2), yaw=-20, pose=dict(ArmR=(-120, -20, 0))),
+    S.append((at('L10b'), end0, 'office', dict(MrM=dict(kind='lookup', p0=O(-.8, 1.4), yaw=170), KC=dict(kind='stand', p0=O(.4, .2), yaw=-190),
+                                               Mir=dict(kind='lookup', p0=O(2.05, .75), yaw=-185), Michael=dict(kind='stand', p0=O(2.9, -.2), yaw=-20, pose=dict(ArmR=(-120, -20, 0))),
                                                Wayne=dict(kind='lookup', p0=O(-.95, -1.3), yaw=170),
                                                Golem=dict(kind='stand', p0=O(3.9, 5.4), yaw=0, pose=dict(ArmR=(-172, -25, 0))))))
     return S
@@ -339,18 +365,32 @@ SHOTS = {
     'L03': [(ECU, 'MrM', None), (TRACK, 'MrM', None), (ECU, 'MrM', None)],
     'L04a': [(TRACK, 'KC', None)], 'L04b': [(ECU, 'Wayne', None), (TRACK, 'Wayne', None), (OTS, 'Wayne', 'KC')],
     # action lines open WIDE on the threat (Golem + kids, whole bodies); L05 no longer ends WIDE so L06's opener isn't flipped
-    'L05': [(TRACK, 'Mir', None), (WIDE, 'KC', None), (TRACK, 'KC', None)],
+    # story fix 2026-12-11 (Kendal: 'I don't see them finding the vault'): door + Mir's whisk, Mir's brag, then the door bursting open on the gold
+    'L05': [(WIDE, 'Mir', None, dict(fixed=((VX - 4.9, 2.0, 3.0), (VX - 4.0, 5.4, .4), 20))), (ECU, 'Mir', None),
+            (TRACK, 'Mir', None, dict(fixed=((VX - 4.6, 0.0, 3.8), (VX - 4.0, 5.4, .9), 24)))],
     # round 3: L06b 2 (the duck) = low-angle WIDE on the Golem that sees the ducking kids + the backhand over their heads; the
     # styles around it are re-ordered so no two consecutive shots share a preset (Coverage rule)
-    'L06': [(WIDE, 'Golem', None), (TRACK, 'Golem', None)], 'L06b': [(ECU, 'Golem', None, dict(fixed=((VX - 4.6, -1.3, 3.4), (VX - 3.9, 3.4, 1.2), 24))), (WIDE, 'Golem', None, dict(fixed=((VX - 5.0, -4.4, 3.6), (VX - 4.4, 1.6, 1.94), 20)))],  # v4: staged low-angle lenses: forehand near-miss, then the duck + backhand over the kids  # v4: no OTS shoulder clutter; duck shot tighter, 3/4 side so the backhand over the kids reads
+    # Golem intro (Kendal 2026-12-11): Michael spots it, then a low hero lens frames the dormant Golem in the vault door as its visor
+    # ignites; L06 a low side lens as it stomps out under the SUB-LEVEL VAULT sign, then the wide slam
+    'L05b': [(ECU, 'Michael', None), (WIDE, 'Golem', None, dict(fixed=((VX - 4.6, 3.5, .45), (VX - 4.0, 7.0, 1.1), 18)))],
+    'L06': [(TRACK, 'Golem', None, dict(fixed=((VX - 1.2, 2.6, .5), (VX - 4.0, 5.2, 1.3), 20))), (WIDE, 'Golem', None)], 'L06b': [(ECU, 'Golem', None, dict(fixed=((VX - 4.6, -1.3, 3.4), (VX - 3.9, 3.4, 1.2), 24))), (WIDE, 'Golem', None, dict(fixed=((VX - 5.0, -4.4, 3.6), (VX - 4.4, 1.6, 1.94), 20)))],  # v4: staged low-angle lenses: forehand near-miss, then the duck + backhand over the kids  # v4: no OTS shoulder clutter; duck shot tighter, 3/4 side so the backhand over the kids reads
     'L06c': [(TRACK, 'KC', None, dict(fixed=((VX + 6.4, -2.8, 1.1), (VX + 1.22, -.42, 1.0)))), (WIDE, 'Golem', None, dict(fixed=((VX + 1.5, -9.6, 4.6), (VX - 3.2, 1.0, .9), 24)))], 'L06d': [(TRACK, 'Golem', None), (ECU, 'Wayne', None)],
-    'L07': [(WIDE, 'MrM', None), (TRACK, 'MrM', None), (ECU, 'MrM', None)],
-    'L08': [(WIDE, 'Golem', None), (ECU, 'Michael', None)], 'L08b': [(TRACK, 'Mir', None)],
-    'L08c': [(ECU, 'KC', None), (WIDE, 'KC', None)],
-    'L09a': [(TRACK, 'Dean', None), (WIDE, 'Dean', None)], 'L09b': [(TRACK, 'Dean', None), (OTS, 'Dean', 'KC'), (TRACK, 'Dean', None)],
-    'L10a': [(TRACK, 'MrM', None), (ECU, 'MrM', None), (WIDE, 'MrM', None)], 'L10b': [(ECU, 'Michael', None), (TRACK, 'Golem', None)],
+    # story fix 2026-12-11 (Kendal: 'what happened to Cam in that fight'): Mr. M walks at the Golem, his line, then the shoulder-check in one
+    # frame with both bodies (the smash used to land inside his ECU), then the Golem crumpled + visor dark with Mr. M over it
+    'L07': [(WIDE, 'MrM', None, dict(fixed=((VX - 2.6, -1.0, 2.0), (VX + 3.5, -3.3, 1.4), 22))), (ECU, 'MrM', None),
+            (TRACK, 'Golem', None, dict(fixed=((VX - .2, -4.6, 2.4), (VX - 3.8, -1.3, 1.5), 20)))],  # Golem now faces Mr. M as he charges in
+    'L07b': [(ECU, 'Golem', None, dict(fixed=((VX - 2.6, -3.6, 1.5), (VX - 4.84, -1.33, 1.1), 24)))],  # kneeling, its visor dying
+    'L08': [(WIDE, 'Golem', None, dict(fixed=((VX - 2.8, -5.2, 2.6), (VX - 4.2, -1.2, .9), 24))), (ECU, 'Michael', None)],  # Mr. M standing over the dark Golem
+    # story fix: the reward on screen - trophy big in the foreground behind the lit laser grid, KC slides under it to the pedestal
+    'L08b': [(TRACK, 'Mir', None), (WIDE, 'Mir', None, dict(fixed=((VX + 5.4, 5.5, 1.3), (VX + 3.8, 1.0, 1.6), 20)))],  # beside the pedestal at trophy height: the reward big, grid + kids beyond
+    'L08c': [(ECU, 'KC', None), (WIDE, 'KC', None, dict(fixed=((VX + 2.6, 5.4, 2.4), (VX + 5.3, 2.4, .6), 22))),  # the slide under the bars (high, left of the pedestal)
+             (TRACK, 'Mir', None, dict(fixed=((VX + 6.6, 5.4, 1.2), (VX + 4.14, 2.25, 1.6), 18)))],  # KC hoists the trophy, Mir + Michael cheer (KC's face passes behind the cup as he reaches, so Mir is the framed face)
+    'L08d': [(ECU, 'Mir', None)],
+    'L09a': [(TRACK, 'KC', None, dict(fixed=((BX - 2.0, 1.8, 1.6), (BX - .5, -.6, 1.2), 24))), (WIDE, 'Dean', None)], 'L09b': [(TRACK, 'Dean', None), (OTS, 'Dean', 'KC'), (TRACK, 'Dean', None)],
+    'L10a': [(TRACK, 'MrM', None), (ECU, 'MrM', None), (TRACK, 'MrM', None, dict(prefer=[30, -30, 45, -45, 15]))],  # retime moved an extra's arm into the old WIDE
+    'L10b': [(ECU, 'Michael', None), (WIDE, 'Golem', None, dict(fixed=((OX+3.0, 1.8, 1.0), (OX+3.9, 5.4, 1.9), 24)))],  # 2026-12-12: auto ECU on the Golem was a chest slab; low lens through the window
 }
-HUD = [('B0_HOOK', 'VAULT GOLEM\n100%'), ('B1_STAKES', 'FIRED AT\n5:00 PM'), ('B3_VAULT', 'VAULT LOCKS\n3'),
+HUD = [('B0_HOOK', 'VAULT GOLEM\n100%'), ('B1_STAKES', 'FIRED AT\n5:00 PM'), ('B3_VAULT', 'VAULT LOCKS\n3'), ('GOLEM_WAKE', 'VAULT GOLEM\nONLINE'),
        ('SMASH', 'VAULT GOLEM\n0%'), ('B7_DELIVER', 'TROPHY\n1984')]
 SETS = {'office': dict(kind='interior', area=(OX - 5.5, OX + 5.5, -4, 3.0, 0)),
         'boardroom': dict(kind='interior', area=(BX - 5.5, BX + 5.5, -3.5, 3.0, 0))}
@@ -368,7 +408,7 @@ def effects(cast, c):
     bars = []
     for z in (1.55, 1.75, 1.95, 2.15):
         o = box('Laser bar', c, (2.8, .06, .06), (VX + 4.5, 2.4, z), laser); o['noclip'] = True; bars.append(o)
-    on = [(at('L08c'), at('L08c', 1))]  # steady, only for the slide (they blocked faces earlier in the vault)
+    b0 = at('L08b'); on = [(b0, b0 + 40), (b0 + 45, b0 + 85), (b0 + 90, at('L08c', 1))]  # story fix: lit from Mir's laser-grid line (blink = reset), steady through the slide
     for o in bars: V.show_window(o, on, END)
     zap = B['IMPACT_ZAP']
     for i in range(24):
@@ -399,6 +439,26 @@ def effects(cast, c):
     return beacon
 
 
+TRO = 2.2  # trophy prop scale (story fix 2026-12-11)
+
+
+def visor_power():
+    """Story fix 2026-12-11: the Golem's red visor flickers out after Mr. M's shoulder-check (it is beaten) and relights for the L10b twist."""
+    sock = bpy.data.materials['Golem visor red'].node_tree.nodes['Emission'].inputs['Strength']; sm = B['SMASH']; wk = B['GOLEM_WAKE']; o7 = at('L07b')
+    keys = [(1, 4), (nxt('L01'), 0), (wk, 2.5), (wk + 2, 0), (wk + 4, 5), (wk + 7, 4),  # intro: dormant, then the eyes ignite
+            (sm + 1, 4), (sm + 3, .3), (sm + 6, 4),  # jolt on the shoulder-check
+            (o7 + 3, 1.5), (o7 + 7, 4), (o7 + 11, .6), (o7 + 15, 3), (o7 + 19, .4), (o7 + 24, 2), (o7 + 29, .5), (o7 + 33, .15), (o7 + 37, 0),  # SYSTEM... OFFLINE.
+            (at('L10b') - 1, 0), (at('L10b'), 4)]
+    for f, v in keys: sock.default_value = v; sock.keyframe_insert('default_value', frame=f)
+    glow = bpy.data.objects.new('Golem eye glow', bpy.data.lights.new('Golem eye glow', 'POINT')); bpy.context.scene.collection.objects.link(glow)
+    glow.data.color = (1, .12, .1); glow.data.shadow_soft_size = .15; glow.parent = bpy.data.objects['Golem_Head']; glow.location = (0, -.55, .26)
+    for f, v in keys: glow.data.energy = v * 30; glow.data.keyframe_insert('energy', frame=f)
+    for fc in A.fcurves(glow.data):
+        for k in fc.keyframe_points: k.interpolation = 'CONSTANT'
+    for fc in A.fcurves(bpy.data.materials['Golem visor red'].node_tree):  # Blender 5 slotted actions
+        for k in fc.keyframe_points: k.interpolation = 'CONSTANT'
+
+
 def main():
     bpy.ops.object.select_all(action='SELECT'); bpy.ops.object.delete(use_global=False)
     scene = bpy.context.scene; V.render_settings(scene, END)
@@ -412,14 +472,15 @@ def main():
     V.handprop(cast['Wayne'], 'L', 'Wayne trail mix', 'trailmix')
     kc_tro = V.handprop(cast['KC'], 'R', 'KC carries trophy', 'trophy')
     dean_tro = V.handprop(cast['Dean'], 'L', 'Dean hugs trophy', 'trophy')
-    ped = empty('Pedestal trophy', c, (VX + 7.0, 4.6, 1.22)); tro_c = coll('EP35 placed trophies')
+    ped = empty('Pedestal trophy', c, (VX + 4.5, 4.4, 1.47)); tro_c = coll('EP35 placed trophies')
     for o in V.handprop(cast['KC'], 'L', 'Pedestal trophy prop', 'trophy', tro_c).children_recursive: pass
     pt = bpy.data.objects['Pedestal trophy prop']; pt.parent = ped; pt.location = (0, 0, 0)
     for o in pt.children_recursive: o['actor'] = ''; o['noclip'] = True
-    tab = empty('Table trophy', c, (BX - .4, 1.25, 1.0))
+    tab = empty('Table trophy', c, (BX - .4, 1.25, 1.23))
     tt = V.handprop(cast['KC'], 'L', 'Table trophy prop', 'trophy', tro_c); tt.parent = tab; tt.location = (0, 0, 0)
     for o in tt.children_recursive: o['actor'] = ''; o['noclip'] = True
-    grab = at('L08c', .92); place = at('L09a', .75); take = at('L09b', .12)
+    for o in (kc_tro, dean_tro, pt, tt): o.scale = (TRO, TRO, TRO)  # story fix: the 0.3 m trophy was unreadable; 2.2x so the reward reads
+    grab = at('L08c', .80); place = at('L09a', .75); take = at('L09b', .12)
     V.show_window(pt, [(1, grab), (END - 3, END + 1)], END)
     V.show_window(kc_tro, [(grab, place)], END)
     V.show_window(tt, [(place, take)], END)
@@ -441,7 +502,15 @@ def main():
     V.secondary({n: cast[n] for n in mains}, END)  # KC's chain swings as a pendulum
     for n in mains:
         V.visibility(cast[n], windows[n] + ([(END - 3, END + 1)] if n in ('KC', 'Mir', 'Michael', 'MrM', 'Golem') else []), END)
+    # story fix 2026-12-11: V.visibility re-keys every child of an actor, so KC's carried trophy (and Dean's) showed in their hands all
+    # episode (a stray trophy beside KC before the pickup). Re-key them to their own windows: the L01 hook + loop tail, the pickup to the
+    # boardroom table; Dean only once he takes it.
+    for o, w in ((kc_tro, [(1, nxt('L01')), (grab, place), (END - 3, END + 1)]), (dean_tro, [(take, nxt('L09b'))])):
+        for x in [o, *o.children_recursive]:
+            if x.animation_data: x.animation_data_clear()
+        V.show_window(o, w, END)
     beacon = effects(cast, c)
+    visor_power()
     for n in EXTRAS: V.visibility(cast[n], [(END + 5, END + 6)], END)
     H = V.sample_heads(scene, {n: cast[n] for n in mains}, END)
     shots = V.Shots(scene, cast, H, shakes=[(B['IMPACT_SLIP'], .03), (B['IMPACT_ZAP'], .04), (B['IMPACT_SLAM'], .06), (B['IMPACT_SWING'], .05),
@@ -462,6 +531,8 @@ def main():
         for k in range(n):
             st, subj, lis, *opt = plan[k % len(plan)]; opt = opt[0] if opt else {}
             f0, f1 = cuts[k], cuts[k + 1]
+            if opt.get('fixed') and shots.cov.shots and shots.cov.shots[-1]['style'] == st:  # story fix: a hand-placed lens takes whichever label
+                st = TRACK if st == WIDE else WIDE  # the previous auto shot did not use (Coverage rule); v5 lenses never hit this
             if not inwin(subj, f0, f1):
                 subj = next((m for m in ('KC', 'Mir', 'Michael', 'Wayne', 'MrM', 'Dean', 'Golem') if inwin(m, f0, f1)), None)
                 if subj is None:
@@ -470,7 +541,7 @@ def main():
                       set_id=seg_set(f0), stunt=row['id'] in ('L06', 'L06b', 'L06c', 'L06d', 'L07', 'L08c'),
                       prefer=opt.get('prefer', [0, 15, -15, 30, -30, 45, -45] if row['id'] == 'L08c' else None), dist=opt.get('dist'), fixed=opt.get('fixed'))
     cov = shots.cov
-    BACKHAND = 1049  # the Golem's backhand over the ducking kids (L06b)
+    BACKHAND = at('L06b') + 48  # the Golem's backhand over the ducking kids (L06b; was 1049 before the story-fix retime)
     V.camera_fx(scene, cov, END, panic=('L06b', 'L06c', 'L06d'), extra_shakes=[(BACKHAND, .07)], footfalls=perf.footfalls)
     V.loop_to_opening(scene, cov, {n: cast[n] for n in mains}, END, keep_objects=[beacon])
     V.IMPACTS[:] = [B[k] for k in ('IMPACT_ZAP', 'IMPACT_SLAM', 'IMPACT_SWING', 'SMASH', 'IMPACT_SLIDE') if k in B] + [BACKHAND]
@@ -498,6 +569,9 @@ def main():
     scene_audio(scene, P, AUD, 'EP35')
     from kc.sets_ep08 import smooth_materials
     smooth_materials()
+    # brief6 "100x the environment": added LAST, after cameras/extras/faces/lights are final, so v5 cameras + motion can't change.
+    from kc import env_ep35
+    env_ep35.build(scene, cov.shots, END, str(REPORT / 'env_guard.txt'))
     for name, frame in B.items(): scene.timeline_markers.new(name, frame=frame)
     meta = dict(spectacle_objects=['Golem_Root', 'Alarm beacon spin'], exception_windows=[],
                 sets=[dict(id='vault', kind='interior'), dict(id='office', kind='interior'), dict(id='boardroom', kind='interior')], vehicles=[], buildings=[])

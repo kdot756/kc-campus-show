@@ -48,6 +48,14 @@
     "zone": "Vault"
   },
   {
+    "id": "L05b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Uh... guys? The gold's got eyes.",
+    "action": "Story fix (Kendal: 'the golem needs a better introduction'): the door swings open on shelves of gold; a 10-ft brass Golem stands dormant among them, head down, until its red visor flickers on. HUD: VAULT GOLEM ONLINE.",
+    "zone": "Vault"
+  },
+  {
     "id": "L06",
     "speaker": "Vault Golem",
     "vo": false,
@@ -88,6 +96,14 @@
     "zone": "Vault"
   },
   {
+    "id": "L07b",
+    "speaker": "Vault Golem",
+    "vo": false,
+    "text": "SYSTEM... OFFLINE.",
+    "action": "Story fix (Kendal: 'I don't see the golem being defeated'): the Golem crumples to its knees and its red visor flickers out.",
+    "zone": "Vault"
+  },
+  {
     "id": "L08",
     "speaker": "Michael",
     "vo": false,
@@ -109,6 +125,14 @@
     "vo": false,
     "text": "Then I go on two. Timing is everything.",
     "action": "KC counts, slides under the lasers and snatches the trophy.",
+    "zone": "Vault"
+  },
+  {
+    "id": "L08d",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "He actually got it!",
+    "action": "Story fix (Kendal: 'they need to pick the thing up'): KC lifts the 1984 trophy overhead; the squad cheers.",
     "zone": "Vault"
   },
   {

@@ -1,0 +1,229 @@
+EP36 env guard: 3372 pieces built, 219 removed, 3153 kept (225 legacy pieces within 0.6 m of an actor -> solid for check_clipping)
+sampled 939 frames (step 2), actor margin 0.15 m
+actor max height: Chris 1.98, ExtraJada 1.81, ExtraLeo 1.81, ExtraNia 1.82, ExtraOwen 1.82, Hulk 3.83, KC 4.04, Michael 2.27, Mir 2.28, MrM 1.93, Officer 1.81, Wayne 15.82
+STRUCT ISSUES: 0
+REMOVED:
+  ENV Door frame                           door-decor     within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Door jamb.001                        door-decor     within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Door handle                          door-decor     wraps lens CAM_TRACK_04 · L02a 1 f137
+  ENV Whiteboard doodle                    door-decor     wraps lens CAM_TRACK_04 · L02a 1 f143
+  ENV Name star                            door-decor     wraps lens CAM_TRACK_04 · L02a 1 f139
+  ENV Name tag                             door-decor     wraps lens CAM_TRACK_04 · L02a 1 f137
+  ENV Curtain                              window-dress   on an actor path
+  ENV Box stack.003                        move-out-boxes wraps lens CAM_TRACK_04 · L02a 1 f135
+  ENV Box stack tape.003                   move-out-boxes wraps lens CAM_TRACK_04 · L02a 1 f135
+  ENV Box stack label.002                  move-out-boxes within 1.6 m in front of CAM_TRACK_04 · L02a 1 f135
+  ENV Box stack.004                        move-out-boxes wraps lens CAM_TRACK_04 · L02a 1 f135
+  ENV Box stack tape.004                   move-out-boxes wraps lens CAM_TRACK_04 · L02a 1 f135
+  ENV Box stack label.003                  move-out-boxes within 1.6 m in front of CAM_TRACK_04 · L02a 1 f135
+  ENV Suitcase rib.002                     suitcases      wraps lens CAM_TRACK_04 · L02a 1 f135
+  ENV Suitcase rib.003                     suitcases      wraps lens CAM_TRACK_04 · L02a 1 f135
+  ENV Hand truck rail                      hand-truck     wraps lens CAM_OTS_06 · L02b 1 f221
+  ENV Hand truck nose                      hand-truck     wraps lens CAM_OTS_06 · L02b 1 f221
+  ENV RA board                             ra-board       wraps lens CAM_ECU_14 · L03c 1 f515
+  ENV RA board art                         ra-board       within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV RA board text                        ra-board       within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV RA board text.001                    ra-board       within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV Ceiling tile.216                     ceiling-tiles  on an actor path
+  ENV Ceiling tile.217                     ceiling-tiles  on an actor path
+  ENV Ceiling tile.218                     ceiling-tiles  on an actor path
+  ENV Ceiling tile.225                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f107
+  ENV Ceiling tile.226                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f103
+  ENV Ceiling tile.227                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f97
+  ENV Ceiling tile.228                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f97
+  ENV Ceiling tile.229                     ceiling-tiles  on an actor path
+  ENV Ceiling tile.233                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f131
+  ENV Ceiling tile.234                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f121
+  ENV Ceiling tile.235                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f113
+  ENV Ceiling tile.236                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f107
+  ENV Ceiling tile.237                     ceiling-tiles  sightline CAM_WIDE_03 · L01 3 f109
+  ENV Ceiling tile.238                     ceiling-tiles  on an actor path
+  ENV Ceiling tile.239                     ceiling-tiles  on an actor path
+  ENV Ceiling tile.240                     ceiling-tiles  on an actor path
+  ENV Crown moulding.022                   crown-moulding wraps lens CAM_WIDE_18 · L04 3 f719
+  ENV Door frame.002                       door-decor     wraps lens CAM_WIDE_18 · L04 3 f699
+  ENV Door jamb.005                        door-decor     within 1.6 m in front of CAM_WIDE_18 · L04 3 f697
+  ENV Door whiteboard.002                  door-decor     wraps lens CAM_WIDE_18 · L04 3 f729
+  ENV Whiteboard doodle.004                door-decor     wraps lens CAM_WIDE_18 · L04 3 f739
+  ENV Name star.004                        door-decor     wraps lens CAM_WIDE_18 · L04 3 f697
+  ENV Name tag.004                         door-decor     wraps lens CAM_WIDE_18 · L04 3 f719
+  ENV Name star.005                        door-decor     within 1.6 m in front of CAM_WIDE_18 · L04 3 f699
+  ENV Name tag.005                         door-decor     within 1.6 m in front of CAM_WIDE_18 · L04 3 f697
+  ENV Box stack.008                        move-out-boxes within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1243
+  ENV Box stack tape.008                   move-out-boxes within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1243
+  ENV Box stack.009                        move-out-boxes within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1049
+  ENV Box stack tape.009                   move-out-boxes wraps lens CAM_WIDE_18 · L04 3 f697
+  ENV Box stack.010                        move-out-boxes wraps lens CAM_WIDE_18 · L04 3 f697
+  ENV Box stack tape.010                   move-out-boxes wraps lens CAM_WIDE_18 · L04 3 f697
+  ENV Box stack label.006                  move-out-boxes within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1065
+  ENV Box stack.011                        move-out-boxes on an actor path
+  ENV Box stack label.007                  move-out-boxes on an actor path
+  ENV Box stack.012                        move-out-boxes on an actor path
+  ENV Box stack tape.012                   move-out-boxes on an actor path
+  ENV Box stack label.008                  move-out-boxes on an actor path
+  ENV Suitcase.002                         suitcases      wraps lens CAM_WIDE_18 · L04 3 f743
+  ENV Suitcase wheel.004                   suitcases      within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1257
+  ENV Suitcase handle rod.004              suitcases      wraps lens CAM_WIDE_18 · L04 3 f721
+  ENV Suitcase handle rod.005              suitcases      wraps lens CAM_WIDE_18 · L04 3 f737
+  ENV Suitcase handle.002                  suitcases      wraps lens CAM_WIDE_18 · L04 3 f719
+  ENV Suitcase rib.004                     suitcases      within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1255
+  ENV Suitcase rib.005                     suitcases      within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1253
+  ENV Suitcase.003                         suitcases      on an actor path
+  ENV Suitcase handle rod.006              suitcases      on an actor path
+  ENV Suitcase handle rod.007              suitcases      on an actor path
+  ENV Suitcase handle.003                  suitcases      on an actor path
+  ENV Bean bag                             bean-bag       on an actor path
+  ENV Desk chair base                      desk-chair     within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1049
+  ENV Desk chair post                      desk-chair     within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1047
+  ENV Desk chair seat                      desk-chair     within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1043
+  ENV Desk chair back                      desk-chair     within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1043
+  ENV Door frame.005                       door-decor     on an actor path
+  ENV Door jamb.011                        door-decor     on an actor path
+  ENV Door whiteboard.005                  door-decor     on an actor path
+  ENV Name star.010                        door-decor     on an actor path
+  ENV Name tag.010                         door-decor     on an actor path
+  ENV Name star.011                        door-decor     on an actor path
+  ENV Name tag.011                         door-decor     on an actor path
+  ENV Curtain.004                          window-dress   on an actor path
+  ENV Valance.002                          window-dress   on an actor path
+  ENV Window sill.002                      window-dress   on an actor path
+  ENV Door glass                           exit-door-kit  on an actor path
+  ENV Door glass.001                       exit-door-kit  on an actor path
+  ENV Exit door frame                      exit-door-kit  on an actor path
+  ENV Bench leg                            bench          wraps lens CAM_TRACK_42 · L09a 1 f1647
+  ENV Box stack.018                        move-out-boxes on an actor path
+  ENV Box stack tape.018                   move-out-boxes on an actor path
+  ENV Box stack.019                        move-out-boxes on an actor path
+  ENV Box stack tape.019                   move-out-boxes on an actor path
+  ENV Suitcase.005                         suitcases      wraps lens CAM_ECU_36 · L07 2 f1423
+  ENV Suitcase handle.005                  suitcases      wraps lens CAM_ECU_36 · L07 2 f1427
+  ENV Suitcase rib.011                     suitcases      wraps lens CAM_ECU_36 · L07 2 f1421
+  ENV Recessed millwork.003                inlaid-wainscot-left within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV Millwork inner field.003             inlaid-wainscot-left within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV Millwork bead.003                    inlaid-wainscot-left within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV Recessed millwork.029                inlaid-wainscot-back wraps lens CAM_WIDE_10 · L03a 1 f390
+  ENV Millwork inner field.029             inlaid-wainscot-back wraps lens CAM_WIDE_10 · L03a 1 f390
+  ENV Millwork bead.029                    inlaid-wainscot-back wraps lens CAM_WIDE_10 · L03a 1 f390
+  ENV Enamel sign                          side-hall-directory wraps lens CAM_WIDE_15 · L03c 2 f575
+  ENV Sign keyline                         side-hall-directory wraps lens CAM_WIDE_15 · L03c 2 f585
+  ENV Campus print building                side-hall-directory wraps lens CAM_ECU_14 · L03c 1 f529
+  ENV Campus print roof                    side-hall-directory wraps lens CAM_ECU_14 · L03c 1 f523
+  ENV Campus print window                  side-hall-directory wraps lens CAM_WIDE_15 · L03c 2 f591
+  ENV Campus print window.001              side-hall-directory wraps lens CAM_WIDE_15 · L03c 2 f583
+  ENV Campus print building.001            side-hall-directory wraps lens CAM_ECU_14 · L03c 1 f515
+  ENV Campus print window.002              side-hall-directory wraps lens CAM_ECU_14 · L03c 1 f517
+  ENV Campus print window.003              side-hall-directory wraps lens CAM_WIDE_15 · L03c 2 f567
+  ENV Campus print window.005              side-hall-directory wraps lens CAM_ECU_14 · L03c 1 f514
+  ENV Campus print window.024              window-wall-gallery within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Painted chair rail cap.002           painted-chair-rail-left wraps lens CAM_WIDE_15 · L03c 2 f573
+  ENV Chair rail inlay.002                 painted-chair-rail-left wraps lens CAM_WIDE_15 · L03c 2 f573
+  ENV Fluted pilaster.001                  pilasters-left wraps lens CAM_WIDE_15 · L03c 2 f571
+  ENV Painted flute.003                    pilasters-left wraps lens CAM_WIDE_15 · L03c 2 f585
+  ENV Painted flute.004                    pilasters-left wraps lens CAM_WIDE_15 · L03c 2 f583
+  ENV Painted flute.005                    pilasters-left wraps lens CAM_WIDE_15 · L03c 2 f581
+  ENV Packing station placard              hall-wayfinding within 1.6 m in front of CAM_WIDE_15 · L03c 2 f556
+  ENV Packing placard lettering            hall-wayfinding within 1.6 m in front of CAM_WIDE_15 · L03c 2 f556
+  ENV Packing station placard.001          hall-wayfinding within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV Packing placard lettering.001        hall-wayfinding within 1.6 m in front of CAM_ECU_14 · L03c 1 f514
+  ENV Window casing                        window-millwork on an actor path
+  ENV Window casing bead                   window-millwork on an actor path
+  ENV Supply boxes                         setback-move-out wraps lens CAM_TRACK_13 · L03b 2 f485
+  ENV Supply boxes tape                    setback-move-out wraps lens CAM_WIDE_43 · L09b 1 f1730
+  ENV Supply boxes.001                     setback-move-out within 1.6 m in front of CAM_ECU_14 · L03c 1 f537
+  ENV Supply boxes tape.001                setback-move-out wraps lens CAM_WIDE_43 · L09b 1 f1729
+  ENV Move-out cabinet shelf               window-side-move-out-storage wraps lens CAM_WIDE_10 · L03a 1 f391
+  ENV Move-out cabinet shelf.001           window-side-move-out-storage wraps lens CAM_WIDE_10 · L03a 1 f390
+  ENV Move-out cabinet end                 window-side-move-out-storage wraps lens CAM_TRACK_04 · L02a 1 f137
+  ENV Move-out cabinet end.001             window-side-move-out-storage wraps lens CAM_WIDE_10 · L03a 1 f390
+  ENV Move-out supply bin                  window-side-move-out-storage within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Supply bin handle                    window-side-move-out-storage within 1.6 m in front of CAM_WIDE_10 · L03a 1 f407
+  ENV Move-out supply bin.001              window-side-move-out-storage within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Supply bin handle.001                window-side-move-out-storage within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Move-out supply bin.002              window-side-move-out-storage wraps lens CAM_WIDE_10 · L03a 1 f391
+  ENV Supply bin handle.002                window-side-move-out-storage within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Move-out cabinet label strip         window-side-move-out-storage wraps lens CAM_WIDE_10 · L03a 1 f395
+  ENV Move-out cabinet label               window-side-move-out-storage within 1.6 m in front of CAM_WIDE_10 · L03a 1 f390
+  ENV Recessed millwork.064                inlaid-wainscot-back within 1.6 m in front of CAM_WIDE_27 · L05c 2 f1073
+  ENV Millwork inner field.064             inlaid-wainscot-back within 1.6 m in front of CAM_WIDE_27 · L05c 2 f1073
+  ENV Millwork bead.064                    inlaid-wainscot-back within 1.6 m in front of CAM_WIDE_27 · L05c 2 f1073
+  ENV Recessed millwork.065                inlaid-wainscot-back within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1045
+  ENV Millwork inner field.065             inlaid-wainscot-back within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1045
+  ENV Millwork bead.065                    inlaid-wainscot-back within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1045
+  ENV Recessed millwork.066                inlaid-wainscot-back within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1245
+  ENV Millwork inner field.066             inlaid-wainscot-back within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1247
+  ENV Millwork bead.066                    inlaid-wainscot-back within 1.6 m in front of CAM_WIDE_31 · L06b 1 f1247
+  ENV Display header.001                   side-hall-directory wraps lens CAM_WIDE_27 · L05c 2 f1073
+  ENV Campus print frame.007               window-wall-gallery within 1.6 m in front of CAM_WIDE_18 · L04 3 f709
+  ENV Campus print paper.007               window-wall-gallery within 1.6 m in front of CAM_WIDE_18 · L04 3 f721
+  ENV Campus print sky.007                 window-wall-gallery within 1.6 m in front of CAM_WIDE_18 · L04 3 f729
+  ENV Campus print window.056              window-wall-gallery wraps lens CAM_ECU_16 · L04 1 f629
+  ENV Campus print building.031            window-wall-gallery on an actor path
+  ENV Campus print window.062              window-wall-gallery on an actor path
+  ENV Campus print window.063              window-wall-gallery on an actor path
+  ENV Campus print title.007               window-wall-gallery on an actor path
+  ENV Enamel sign.007                      window-wall-gallery wraps lens CAM_TRACK_26 · L05c 1 f1047
+  ENV Sign keyline.007                     window-wall-gallery wraps lens CAM_TRACK_26 · L05c 1 f1047
+  ENV Hall sign lettering.007              window-wall-gallery wraps lens CAM_TRACK_26 · L05c 1 f1047
+  ENV Back gallery stile.006               window-apron   within 1.6 m in front of CAM_WIDE_27 · L05c 2 f1073
+  ENV Stile brass bead.006                 window-apron   within 1.6 m in front of CAM_WIDE_27 · L05c 2 f1073
+  ENV Back gallery stile.007               window-apron   within 1.6 m in front of CAM_TRACK_26 · L05c 1 f1049
+  ENV Stile brass bead.007                 window-apron   fills 8% of CAM_TRACK_26 · L05c 1 f1049
+  ENV Return trolley rail.001              setback-move-out wraps lens CAM_WIDE_21 · L04c 1 f813
+  ENV Return trolley nose                  setback-move-out wraps lens CAM_WIDE_27 · L05c 2 f1073
+  ENV Return trolley box                   setback-move-out wraps lens CAM_WIDE_21 · L04c 1 f811
+  ENV Return trolley box tape              setback-move-out wraps lens CAM_WIDE_21 · L04c 1 f813
+  ENV Return trolley box label             setback-move-out wraps lens CAM_WIDE_27 · L05c 2 f1073
+  ENV Return trolley box.001               setback-move-out wraps lens CAM_WIDE_21 · L04c 1 f813
+  ENV Return trolley box tape.001          setback-move-out wraps lens CAM_WIDE_21 · L04c 1 f813
+  ENV Return trolley box label.001         setback-move-out wraps lens CAM_WIDE_27 · L05c 2 f1077
+  ENV Key desk supplies                    setback-move-out within 1.6 m in front of CAM_ECU_16 · L04 1 f598
+  ENV Key desk supplies tape               setback-move-out wraps lens CAM_ECU_16 · L04 1 f607
+  ENV Key desk supplies.001                setback-move-out within 1.6 m in front of CAM_ECU_16 · L04 1 f598
+  ENV Key desk supplies tape.001           setback-move-out within 1.6 m in front of CAM_ECU_16 · L04 1 f598
+  ENV Key desk supplies label              setback-move-out within 1.6 m in front of CAM_ECU_16 · L04 1 f598
+  ENV Move-out cabinet shelf.002           window-side-move-out-storage on an actor path
+  ENV Move-out cabinet shelf.003           window-side-move-out-storage on an actor path
+  ENV Move-out cabinet end.002             window-side-move-out-storage within 1.6 m in front of CAM_ECU_16 · L04 1 f598
+  ENV Move-out cabinet end.003             window-side-move-out-storage on an actor path
+  ENV Move-out supply bin.004              window-side-move-out-storage on an actor path
+  ENV Move-out supply bin.005              window-side-move-out-storage on an actor path
+  ENV Supply bin handle.005                window-side-move-out-storage on an actor path
+  ENV Move-out cabinet label strip.001     window-side-move-out-storage on an actor path
+  ENV Move-out cabinet label.001           window-side-move-out-storage on an actor path
+  ENV Recessed millwork.077                inlaid-wainscot-left wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Millwork inner field.077             inlaid-wainscot-left wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Millwork bead.077                    inlaid-wainscot-left wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Recessed millwork.078                inlaid-wainscot-left on an actor path
+  ENV Millwork inner field.078             inlaid-wainscot-left on an actor path
+  ENV Millwork bead.078                    inlaid-wainscot-left on an actor path
+  ENV Recessed millwork.079                inlaid-wainscot-left on an actor path
+  ENV Millwork inner field.079             inlaid-wainscot-left on an actor path
+  ENV Millwork bead.079                    inlaid-wainscot-left on an actor path
+  ENV Painted chair rail cap.028           painted-chair-rail-left wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Chair rail inlay.028                 painted-chair-rail-left wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Painted chair rail cap.029           painted-chair-rail-left wraps lens CAM_TRACK_37 · L07b 1 f1499
+  ENV Chair rail inlay.029                 painted-chair-rail-left wraps lens CAM_TRACK_37 · L07b 1 f1497
+  ENV Painted chair rail cap.030           painted-chair-rail-left on an actor path
+  ENV Chair rail inlay.030                 painted-chair-rail-left on an actor path
+  ENV Back gallery stile.013               window-apron   on an actor path
+  ENV Stile brass bead.013                 window-apron   on an actor path
+  ENV Campus map surround.003              hall-wayfinding wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Campus map paper.003                 hall-wayfinding wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Map title field.003                  hall-wayfinding wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Campus map title.003                 hall-wayfinding wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Map river.003                        hall-wayfinding wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Campus map block.021                 hall-wayfinding wraps lens CAM_TRACK_37 · L07b 1 f1497
+  ENV Campus map block.023                 hall-wayfinding wraps lens CAM_TRACK_37 · L07b 1 f1470
+  ENV Window casing.004                    window-millwork on an actor path
+  ENV Window casing bead.004               window-millwork on an actor path
+  ENV Window mullion.004                   window-millwork on an actor path
+  ENV Window transom.002                   window-millwork on an actor path
+  ENV Shuttle luggage boxes                setback-move-out on an actor path
+  ENV Shuttle luggage boxes tape           setback-move-out on an actor path
+  ENV Shuttle luggage boxes.001            setback-move-out within 1.6 m in front of CAM_TRACK_37 · L07b 1 f1470
+  ENV Shuttle luggage boxes tape.001       setback-move-out within 1.6 m in front of CAM_TRACK_37 · L07b 1 f1470
+
+ADDED DECOR KEPT (after the existing path and sightline guard):
+  corridor: 634 pieces before joining, plus 4 practical lights
+  lobby: 656 pieces before joining, plus 4 practical lights
+  exit: 668 pieces before joining, plus 4 practical lights

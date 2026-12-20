@@ -2,6 +2,8 @@
 
 (Tool-neutral standard for any AI coding/agent tool: Codex, Claude, Gemini, Grok, ChatGPT agents. `CLAUDE.md` has the same content for Claude Code. If the two ever differ, the newer file wins and Kendal's latest message beats both.)
 
+Read `CODEX_QUALITY_MEMORY.md` for Kendal's later EP38+ decisions and the visual review of the five most recent completed episodes. Its later user decisions supersede older HUD and sample instructions below.
+
 Kendal's channel is @kcstorymode. Series: KC Campus Show (Roblox-style Blender YouTube Shorts). Kendal approved the EP35 v5 sample as THE standard ("PERFECT", Dec 11 2026); every new
 episode must match it. For a step-by-step checklist read `.claude/skills/kc-episode/SKILL.md` (plain markdown; any agent can follow it).
 Paths: `SHOW="/opt/kc/Youtube/Shorts Rebrand/KC Campus Show"` (quote it, it has spaces), `P=$SHOW/production`, `B=$SHOW/production/blender`.

@@ -1,0 +1,99 @@
+{
+ "episode": "INTRO_S1",
+ "fps": 30,
+ "end": 1003,
+ "dialogue_gain": 1.0,
+ "beats": {},
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "KC",
+   "vo": false,
+   "text": "Yo, I'm KC. RA at Miller Hall. Being an RA was supposed to be easy.",
+   "f0": 1,
+   "f1": 170,
+   "file": "L01_KC.wav",
+   "start": 0.0
+  },
+  {
+   "id": "L02",
+   "speaker": "KC",
+   "vo": true,
+   "text": "My best friends Mir and Michael. Mir's the genius engineer whose inventions always go wrong.",
+   "f0": 172,
+   "f1": 313,
+   "file": "L02_KC_VO.wav",
+   "start": 5.7
+  },
+  {
+   "id": "L03",
+   "speaker": "Mir",
+   "vo": false,
+   "text": "Relax, bro. Engineering, baby.",
+   "f0": 319,
+   "f1": 385,
+   "file": "L03_Mir.wav",
+   "start": 10.6
+  },
+  {
+   "id": "L04",
+   "speaker": "KC",
+   "vo": true,
+   "text": "And Michael's the rule book with glasses who tries to keep us alive.",
+   "f0": 388,
+   "f1": 470,
+   "file": "L04_KC_VO.wav",
+   "start": 12.9
+  },
+  {
+   "id": "L05",
+   "speaker": "KC",
+   "vo": true,
+   "text": "Wayne knows every campus curse and talks way too much.",
+   "f0": 473,
+   "f1": 547,
+   "file": "L05_KC_VO.wav",
+   "start": 15.733333333333333
+  },
+  {
+   "id": "L06",
+   "speaker": "KC",
+   "vo": true,
+   "text": "And Terry, the smooth athlete who always ends up in the middle of it.",
+   "f0": 549,
+   "f1": 640,
+   "file": "L06_KC_VO.wav",
+   "start": 18.266666666666666
+  },
+  {
+   "id": "L07",
+   "speaker": "KC",
+   "vo": true,
+   "text": "Together we fought portals, pizza roll time loops, raid bosses, vending machines, ghosts, and a pixel dragon.",
+   "f0": 643,
+   "f1": 799,
+   "file": "L07_KC_VO.wav",
+   "start": 21.4
+  },
+  {
+   "id": "L08",
+   "speaker": "KC",
+   "vo": false,
+   "text": "Then our group chat predicted the future. Spoiler. Not good.",
+   "f0": 802,
+   "f1": 910,
+   "file": "L08_KC.wav",
+   "start": 26.7
+  },
+  {
+   "id": "L09",
+   "speaker": "KC",
+   "vo": false,
+   "text": "Welcome to season one.",
+   "f0": 911,
+   "f1": 1003,
+   "file": "L09_KC.wav",
+   "start": 30.333333333333332
+  }
+ ]
+}

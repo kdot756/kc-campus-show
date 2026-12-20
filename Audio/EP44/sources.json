@@ -1,0 +1,196 @@
+[
+ {
+  "who": "KC",
+  "file": "adam/L01.mp3",
+  "text": "My roommate stole the Christmas charity bucket—and the bell ringers turned out to be an actual army!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L02.mp3",
+  "text": "Secret Santa rules! Split up, shop, and meet back here in thirty minutes!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Captain Bell",
+  "file": "adam/L02b.mp3",
+  "text": "Merry Christmas, boys! Money goes in, the bell stops!",
+  "model": "eleven_v3",
+  "pitch": 0.92,
+  "tempo": 1.2
+ },
+ {
+  "who": "KC",
+  "file": "adam/L03.mp3",
+  "text": "I got socks. Mir got hair gel. Michael got… another green shirt.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L03b.mp3",
+  "text": "Huh… nobody's watching that bucket. NOBODY.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L04.mp3",
+  "text": "I'm gonna buy a car with my new findings, if you catch my drift, gang.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "KC",
+  "file": "adam/L04b.mp3",
+  "text": "What are you even talking about, Wayne?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L05.mp3",
+  "text": "What findings, bro? You had four dollars!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L05b.mp3",
+  "text": "Is the drift in the room with us?",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L05c.mp3",
+  "text": "Let's just say Christmas came early. In a bucket.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L06.mp3",
+  "text": "A bucket? Wayne… the CHARITY bucket?!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L06b.mp3",
+  "text": "Okay, I STOLE it! It was just sitting there, gang!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Captain Bell",
+  "file": "adam/L07.mp3",
+  "text": "Donation Army! You have ten seconds to return the bucket!",
+  "model": "eleven_v3",
+  "pitch": 0.92,
+  "tempo": 1.2
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L07b.mp3",
+  "text": "They got a TANK?! For a BUCKET?!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L08.mp3",
+  "text": "Incoming! They're ringing at us! My glasses are VIBRATING!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L08b.mp3",
+  "text": "I already spent some of it! On Mir's present!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Dean Vance",
+  "file": "adam/L09.mp3",
+  "text": "Why is there a TANK on my lawn?! You're all FIRED!",
+  "model": "eleven_v3",
+  "pitch": 0.78,
+  "tempo": 1.15
+ },
+ {
+  "who": "Captain Bell",
+  "file": "adam/L09b.mp3",
+  "text": "Ring the BIG one!",
+  "model": "eleven_v3",
+  "pitch": 0.92,
+  "tempo": 1.2
+ },
+ {
+  "who": "KC",
+  "file": "adam/L10.mp3",
+  "text": "Money goes in… the bell stops. Wayne, gimme that bucket!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L11.mp3",
+  "text": "Business one-oh-one—always return the investment, with interest!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Captain Bell",
+  "file": "adam/L12.mp3",
+  "text": "You're twenty dollars short, soldier. Grab a bell.",
+  "model": "eleven_v3",
+  "pitch": 0.92,
+  "tempo": 1.2
+ },
+ {
+  "who": "KC",
+  "file": "adam/L12b.mp3",
+  "text": "He'll work it off, Captain.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L13.mp3",
+  "text": "Merry Christmas… hey! Somebody stole my BUCKET!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ }
+]

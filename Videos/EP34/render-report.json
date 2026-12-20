@@ -1,0 +1,65 @@
+{
+  "output": "KC-Campus-Show-EP34-Catch-Santa-On-Camera.mp4",
+  "seconds": 67.1,
+  "pictureSeconds": 66.83333333333333,
+  "frames": 2013,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "sourceSize": [
+    1080,
+    1920
+  ],
+  "upscale": false,
+  "loudnessLUFS": -14.2,
+  "truePeakDBTP": -1.0,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": null,
+  "captionFont": "Luckiest Guy",
+  "captionColor": "#4CC9F0",
+  "spoken_words": 236,
+  "measured_wpm": 211.8703241895262,
+  "creative_checks": {
+    "pacing_report.txt": "NOT RUN for this build",
+    "shots_report.txt": "PASS",
+    "clipping_report.txt": "NOT RUN for this build",
+    "idle_report.txt": "PASS",
+    "look_report.txt": "FAIL: 2 issue(s)",
+    "verify": "kit verify failed (IndexError: list index out of range); known kit regex bug. Loudness/frames measured by hand with ebur128.",
+    "loudness_range_LU": 5.8,
+    "clipping_note": "Story pass 2 build 77c8bd225a9c: every-frame clipping found KC x ExtraNia f1522-1536 (L07c slide); ExtraNia moved 0.7 m for L07c (ep34.py nudge_extra), re-check over f1495-1545 CLEAN on 8181a6499dc1 (private unmodified copy). No other frames changed.",
+    "dressing_report.txt": "FAIL: 2 issue(s)",
+    "script_lint": "PASS"
+  },
+  "captionSize": 100,
+  "video_encoding": {
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "preset": "fast",
+    "crf": 17,
+    "colorspace": "BT.709"
+  },
+  "audio_encoding": {
+    "codec": "AAC",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bitrate": 192000
+  },
+  "sha256": "db504831037110c62b6096e9d92e347e6f0a77ffa5c37532ad3cf0e7e2484071",
+  "source_script": "Action adaptation of Kendal's EP34 script (authorized: edit scripts, more action). Kendal's lines kept except L04's second 'Urkel' (lint limit) and the old L10 split for a <=3 s callback last line. Added L04b, L05c, L06b, L07b, L07c, L08b, L08c for the quad chase + dive tackle, boost launch, icy-roof slide save and KC taking the camera.",
+  "scene_sha256": "8181a6499dc1b04b5c675cbf103fa973edaae230ff8de211192dbccc70ffb960",
+  "frames_directory": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\kc-campus-show\\production\\blender\\frames_ep34_8181a6499dc1",
+  "decisions": [
+    "Kendal authorized script edits for more action. Runtime held at ~64 s (channel audit: 1:06-1:10 episodes average 65.9% viewed vs 41% for 1:15-1:31). Kendal's header word count (284) was wrong; real count 225. New character Gary the mall Santa: Adam pitch 0.82, tempo 1.12, eleven_v3. Michael uses target 210 Hz with minimum_pitch 0.85 honoured by the fixed cut-lines clamp. Caption font Luckiest Guy, highlight #4CC9F0.",
+    "2026-12-12: EP35-quality rebuild: ep35-style fixed lenses on stunt shots, environment pass kc/env_ep34.py (Christmas-night town, aurora, market, rink, toy shop, teal lounge ceiling), stakes label sized at the start lens, quad street moved out of the lounge, cover words moved onto the snow floor. Kendal approved the environment stills ('I like the visuals let's get to building'). Rendered on the Windows laptop with 2 workers. Loudness range raised with production/mix-ep34-dyn.py (was 1.4 LU): calm talk up to 4.5 dB lower, chase/roof music+SFX bed lifted 2.5-3.5 dB; EP34-mix.wav kept.",
+    "2026-12-12 story pass 2 (Kendal: Michael had no line before Mir's 'Say less, Urkel', no visible clapback, camera glitches, story context): new line L02b Michael 'Bet! But it's pitch black out there. We'd need night vision!' (ElevenLabs Adam, pitch-matched to his other lines; script 236 words, 66.8 s). L04 split: Michael turns and points at Mir (angry eyes), then all three turn to the window. New fixed lenses on L02 (lounge establishing), L02b, L03, L04, L04b (Santa runs at the lens; high angle of the chase). Camera stair-steps/dips from the auto search removed with kc/camsmooth_ep34.py (median+moving average, whip/shake turns kept): max frame-to-frame position jerk 0.46 m -> 0.01 m. Rendered with 3 workers."
+  ],
+  "review": {
+    "automated": "Story pass 2 build (8181a6499dc1): shots PASS; clipping CLEAN after the ExtraNia fix (see clipping_note); idle FAIL 1 (Mir arms_out f1752-1779); look FAIL 4 (contrast L02 3, L03 3, L05b 1; saturation L03 2); dressing FAIL 9 (fewer than 2 visible extra outfits in L04b 1, L08b 1, L10b 1). Idle/look/dressing were run on 77c8bd225a9c (the ExtraNia move only touched L07c). Pacing/lint and foot-plant NOT re-run. Encoding and loudness measured at assembly.",
+    "human_visual": "Kendal approved the environment stills. Covers and final frames are checked by the agent after assembly.",
+    "listening": "Subjective listening review remains unverified.",
+    "continuous_playback": "Continuous-playback review remains unverified."
+  }
+}

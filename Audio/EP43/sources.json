@@ -1,0 +1,200 @@
+[
+ {
+  "who": "KC",
+  "file": "adam/L01.mp3",
+  "text": "My roommate brought home free ugly sweaters from the North Pole—and they turned my friends into whatever was stitched on the front!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Caldie",
+  "file": "adam/L02.mp3",
+  "text": "Ugly sweater party starts now, fellas! Ugliest sweater wins, and I do NOT lose!",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "minimum_pitch": 0.9,
+  "maximum_pitch": 2.02,
+  "tempo": 1.1
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L02b.mp3",
+  "text": "I brought a whole bag, gang! Knitted them for Mrs. Claus myself!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L03.mp3",
+  "text": "Bro, mine's already got a loose thread.",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L03b.mp3",
+  "text": "Don't pull it! One pull and the whole thing's gone!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L04.mp3",
+  "text": "You got the reindeer? That's perfect for you, Urkel!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L04b.mp3",
+  "text": "Says the snowman! Wait—why is my nose glowing?!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L05.mp3",
+  "text": "I can't feel my legs! I don't HAVE legs!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Caldie",
+  "file": "adam/L05b.mp3",
+  "text": "I'm a whole candy cane! KC, don't put yours on!",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "minimum_pitch": 0.9,
+  "maximum_pitch": 2.02,
+  "tempo": 1.1
+ },
+ {
+  "who": "KC",
+  "file": "adam/L06.mp3",
+  "text": "Wayne… what's on the front of yours?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L06b.mp3",
+  "text": "I.D.K. gang. Some kinda yeti?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Yeti Wayne",
+  "file": "adam/L07.mp3",
+  "text": "WAYNE HUNGRY! WHERE COOKIES?!",
+  "model": "eleven_v3",
+  "pitch": 0.8,
+  "tempo": 1.12
+ },
+ {
+  "who": "KC",
+  "file": "adam/L07b.mp3",
+  "text": "Everybody out! Grab Mir, the snow's melting!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L08.mp3",
+  "text": "Get on the cart! Why am I so FAST?!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L08c.mp3",
+  "text": "Slow down! My head's loose! My HEAD is loose!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Terry",
+  "file": "adam/L09.mp3",
+  "text": "Nice fur, Wallie.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 2.0,
+  "tempo": 1.25
+ },
+ {
+  "who": "Yeti Wayne",
+  "file": "adam/L09b.mp3",
+  "text": "MY NAME IS WAYNE!",
+  "model": "eleven_v3",
+  "pitch": 0.8,
+  "tempo": 1.12
+ },
+ {
+  "who": "KC",
+  "file": "adam/L10.mp3",
+  "text": "Wayne's got a loose thread too! One pull and it's gone!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L10b.mp3",
+  "text": "Hey, snowball! I ate the last cookie!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L11.mp3",
+  "text": "Business one-oh-one—every bad deal's got a loose thread! Michael, RUN!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L11b.mp3",
+  "text": "Yo… why is it cold in here? And who ate my cookies?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L12.mp3",
+  "text": "I got my legs back! I'm never skipping leg day again! Nobody touch that bag!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Terry",
+  "file": "adam/L12b.mp3",
+  "text": "Free sweater. What's a T-Rex?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 2.0,
+  "tempo": 1.25
+ }
+]

@@ -1,0 +1,202 @@
+[
+ {
+  "who": "KC",
+  "file": "adam/L01.mp3",
+  "text": "My best friend summoned a rapper in our dorm bathroom mirror—and it got the wrong roommate!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L02.mp3",
+  "text": "On foe nem! King Kon is the GREATEST rapper in all of Cricago!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "KC",
+  "file": "adam/L02b.mp3",
+  "text": "Mir, you've never even BEEN to Cricago.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L03.mp3",
+  "text": "I'm FROM Cricago, bro. I stopped talking like that in high school.",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L03b.mp3",
+  "text": "Yes, ma'am! Sorry… thought that was my mom calling.",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L04.mp3",
+  "text": "Watch this, bro. Three times in the mirror. On foe nem. On foe nem. ON FOE NEM!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L05.mp3",
+  "text": "Nothing?! I got DRESSED UP for this!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "KC",
+  "file": "adam/L05b.mp3",
+  "text": "Uh… Mir? Who's that behind you?",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Foe Nem",
+  "file": "adam/L06.mp3",
+  "text": "The name's Michael Foe Nem. What's so funny?",
+  "model": "eleven_v3",
+  "pitch": 0.86,
+  "tempo": 1.2
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L06b.mp3",
+  "text": "Nice wig, Urkel!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Foe Nem",
+  "file": "adam/L07.mp3",
+  "text": "Call me that again and I'll do WORSE!",
+  "model": "eleven_v3",
+  "pitch": 0.86,
+  "tempo": 1.2
+ },
+ {
+  "who": "Foe Nem",
+  "file": "adam/L07b.mp3",
+  "text": "And YOU. Never get in my way again.",
+  "model": "eleven_v3",
+  "pitch": 0.86,
+  "tempo": 1.2
+ },
+ {
+  "who": "Foe Nem",
+  "file": "adam/L08.mp3",
+  "text": "Now get up. Y'all are filming my music video.",
+  "model": "eleven_v3",
+  "pitch": 0.86,
+  "tempo": 1.2
+ },
+ {
+  "who": "Foe Nem",
+  "file": "adam/L09.mp3",
+  "text": "Library on lock, got my card on me! Late for a year and they're scared of me!",
+  "model": "eleven_v3",
+  "pitch": 0.86,
+  "tempo": 1.2
+ },
+ {
+  "who": "Foe Nem",
+  "file": "adam/L09b.mp3",
+  "text": "Color-coded notes, yeah, I'm hard on 'em! Got a B-plus ONCE, put the squad on 'em!",
+  "model": "eleven_v3",
+  "pitch": 0.86,
+  "tempo": 1.2
+ },
+ {
+  "who": "Mom",
+  "file": "adam/L10.mp3",
+  "text": "Is he doing this AGAIN?",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "maximum_pitch": 2.0,
+  "tempo": 1.18
+ },
+ {
+  "who": "KC",
+  "file": "adam/L10b.mp3",
+  "text": "Again?! What do you MEAN, again?!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mom",
+  "file": "adam/L10c.mp3",
+  "text": "No time to explain, baby. Put me on speaker.",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "maximum_pitch": 2.0,
+  "tempo": 1.18
+ },
+ {
+  "who": "KC",
+  "file": "adam/L11.mp3",
+  "text": "Business one-oh-one—when he won't listen, call his BOSS!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mom",
+  "file": "adam/L11b.mp3",
+  "text": "NOW, Michael…",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "maximum_pitch": 2.0,
+  "tempo": 1.18
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L12.mp3",
+  "text": "Hey, Mom! How you doing?",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L12b.mp3",
+  "text": "Big Michael got a BEDTIME!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L13.mp3",
+  "text": "Bro… where did all this money come from?",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ }
+]

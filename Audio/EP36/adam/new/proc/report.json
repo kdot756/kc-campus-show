@@ -1,0 +1,77 @@
+{
+ "ref_hz": 212,
+ "takes": {
+  "L02c_a": {
+   "raw_hz": 220,
+   "pitch": 0.965,
+   "out_hz": 211,
+   "secs": 2.48
+  },
+  "L02c_b": {
+   "raw_hz": 238,
+   "pitch": 0.894,
+   "out_hz": 214,
+   "secs": 2.36
+  },
+  "L03c_a": {
+   "raw_hz": 179,
+   "pitch": 1.186,
+   "out_hz": 209,
+   "secs": 4.01
+  },
+  "L03c_b": {
+   "raw_hz": 220,
+   "pitch": 0.965,
+   "out_hz": 211,
+   "secs": 3.46
+  },
+  "L04b_a": {
+   "raw_hz": 264,
+   "pitch": 0.85,
+   "out_hz": 224,
+   "secs": 2.36
+  },
+  "L04b_b": {
+   "raw_hz": 257,
+   "pitch": 0.85,
+   "out_hz": 220,
+   "secs": 2.49
+  },
+  "L05c_a": {
+   "raw_hz": 254,
+   "pitch": 0.85,
+   "out_hz": 214,
+   "secs": 1.93
+  },
+  "L05c_b": {
+   "raw_hz": 267,
+   "pitch": 0.85,
+   "out_hz": 231,
+   "secs": 2.08
+  },
+  "L06c_a": {
+   "raw_hz": 217,
+   "pitch": 0.978,
+   "out_hz": 218,
+   "secs": 2.77
+  },
+  "L06c_b": {
+   "raw_hz": 186,
+   "pitch": 1.142,
+   "out_hz": 211,
+   "secs": 2.94
+  },
+  "L09a_a": {
+   "raw_hz": 267,
+   "pitch": 0.85,
+   "out_hz": 234,
+   "secs": 0.95
+  },
+  "L09a_b": {
+   "raw_hz": 262,
+   "pitch": 0.85,
+   "out_hz": 222,
+   "secs": 0.85
+  }
+ }
+}

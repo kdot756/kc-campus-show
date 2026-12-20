@@ -1,0 +1,146 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "We got stuck working the dorm shift on Christmas Day—and one shady Secret Santa trade built a present monster that gift-wraps people!",
+    "action": "FRAME 0 POSTER: a ceiling-high monster made of stacked presents roars over the lounge, ribbon arms spread. Mir and Michael dangle from it, boxed to the neck with bows on top. KC slides under a ribbon swipe.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L02",
+    "speaker": "Mr. M",
+    "vo": false,
+    "text": "Merry Christmas, fellas! Appreciate y'all covering the holiday shift. And no, I don't even want to know why Mir's holding a barcode scanner.",
+    "action": "Snow outside, glowing tree. Mr. M sips his mug and heads out. PLANT: behind him Mir scans a gold box, winces, and swaps its name tag.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L03",
+    "speaker": "Terry",
+    "vo": false,
+    "text": "Wallie, open the gold box so we can finish Secret Santa. Ion really care if it's socks.",
+    "action": "Terry, feet up on the couch, slides the gold box over with one shoe. It dents the floor.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "My name is WAYNE! Hold up—this tag says 'To Mir,' scratched out!",
+    "action": "Wayne, mouth full of KC's sugar cookies, holds the tag up to camera.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Mir! Did you just re-gift your Secret Santa, bro?!",
+    "action": "Michael whips around; Mir freezes mid-tiptoe.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L05",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "My Gift-Scanner said fruitcake! Barcode scanner, toothbrush motor, duct tape—it's never wrong!",
+    "action": "Mir shows off the buzzing scanner. The gold box CHIMES behind him and gold light crawls up the tree.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L05b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Then why are the presents standing up?!",
+    "action": "REVEAL: presents snap together into legs, chest, ribbon arms. The gold fruitcake box locks in as its glowing heart.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L06",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "It's wrapping me! Quit staring and pull, Urkel!",
+    "action": "Re-hook. A ribbon yanks Mir off his feet; a box snaps shut around him, bow on his head. Michael grabs his arm and gets dragged too.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Says the guy who gets curve-balled by a candy cane! Now I'm wrapped too!",
+    "action": "SNAP: Michael is boxed to the neck beside him. Two heads, two bows, arguing.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L07",
+    "speaker": "Terry",
+    "vo": false,
+    "text": "Yeah, that's your problem, bro. Good luck with the boxes.",
+    "action": "Terry leans under one ribbon, steps over another, and strolls out without looking back. The couch gets wrapped where he sat.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L08",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I've seen this before, gang! And I know a guy from the North Pole, gang! Yo, Pip!",
+    "action": "KC and Wayne sprint down the hall, doors gift-wrapping themselves behind them. A wrapped mailbox pops open.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L08b",
+    "speaker": "Pip",
+    "vo": false,
+    "text": "Re-Gift Loop. That fruitcake's the heart. Somebody refuses it, or the whole dorm gets wrapped. I'm on break.",
+    "action": "Pip, a tiny elf temp in a scanner visor, flips a gold clipboard (DORM WRAPPED: 65%) and drops back into the mailbox.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L09",
+    "speaker": "Dean Vance",
+    "vo": true,
+    "text": "Why is Miller Hall gift-wrapped on Christmas Day?! You're all FIRED!",
+    "action": "Phone call, seen on both ends: Dean at his Christmas dinner, paper crown on, yelling into his phone; KC running with his. A ribbon snatches the phone and wraps it.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L10",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "It's up to my hairline! Any day now, KC!",
+    "action": "Only Mir's eyes and bow are showing. Michael is blowing ribbon out of his mouth.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L10b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Hey, gift bag! Over here! Wrap this!",
+    "action": "KC baits it around the steel support column. Both ribbon arms lash out, miss, and knot themselves tight around the column.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Business one-oh-one—a gift isn't valid without acceptance! Return to sender!",
+    "action": "Hush. KC runs up the stuck arm, rips the gold box out of its chest, and dunks it down the trash chute. Hit-stop, gold shockwave, the monster bursts into wrapping paper.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L12",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Merry Christmas, squad. Wayne, that's my cookie.",
+    "action": "Paper snows down. Mir and Michael flop out of their boxes. Wayne stops mid-bite.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L12b",
+    "speaker": "Mr. M",
+    "vo": false,
+    "text": "Fellas! Almost forgot your present! I made y'all a fruitcake!",
+    "action": "TWIST: Mr. M holds out an identical gold box. It chimes. Every loose present turns to look. Final frame matches the opening shot.",
+    "zone": "Lounge"
+  }
+]

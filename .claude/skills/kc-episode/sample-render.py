@@ -3,7 +3,7 @@
 #   nice -n 10 timeout 60m blender -b <copy>.blend --gpu-backend opengl -P sample-render.py -- <f0> <f1>
 # Set OUT to a folder you made (e.g. /workspace/kc-renders/diag/sampleNN). Skips frames already rendered, so it can be re-run.
 import bpy, sys, os
-OUT = os.environ.get('KC_SAMPLE_OUT', '/workspace/kc-renders/diag/sample')
+OUT = os.environ.get('KC_SAMPLE_OUT', os.path.join(os.path.dirname(bpy.data.filepath) or '.', 'renders-local-sample'))
 a = sys.argv[sys.argv.index('--') + 1:]; f0, f1 = int(a[0]), int(a[1])
 os.makedirs(OUT, exist_ok=True)
 sc = bpy.context.scene; sc.render.resolution_percentage = 50; sc.eevee.taa_render_samples = 6

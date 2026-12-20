@@ -1,0 +1,142 @@
+{
+ "script": "ep38_santa_laser_shootout_v2_KC.md",
+ "lines": {
+  "L01": {
+   "who": "KC",
+   "file": "L01_KC_VO.wav",
+   "raw_hz": 131,
+   "pitch": 1.45,
+   "out_hz": 182,
+   "secs": 5.28
+  },
+  "L02": {
+   "who": "Wayne",
+   "file": "L02_Wayne.wav",
+   "raw_hz": 175,
+   "pitch": 0.902,
+   "out_hz": 159,
+   "secs": 2.8
+  },
+  "L03": {
+   "who": "Santa Claus",
+   "file": "L03_SantaClaus.wav",
+   "raw_hz": 235,
+   "pitch": 0.91,
+   "out_hz": 214,
+   "secs": 5.0
+  },
+  "L04a": {
+   "who": "KC",
+   "file": "L04a_KC.wav",
+   "raw_hz": 182,
+   "pitch": 1.45,
+   "out_hz": 261,
+   "secs": 2.14
+  },
+  "L04b": {
+   "who": "Mir",
+   "file": "L04b_Mir.wav",
+   "raw_hz": 145,
+   "pitch": 1.632,
+   "out_hz": 235,
+   "secs": 3.25
+  },
+  "L05": {
+   "who": "Michael",
+   "file": "L05_Michael.wav",
+   "raw_hz": 264,
+   "pitch": 0.85,
+   "out_hz": 226,
+   "secs": 5.22
+  },
+  "L06": {
+   "who": "Santa Claus",
+   "file": "L06_SantaClaus.wav",
+   "raw_hz": 250,
+   "pitch": 0.91,
+   "out_hz": 229,
+   "secs": 2.68
+  },
+  "L06a": {
+   "who": "KC",
+   "file": "L06a_KC.wav",
+   "raw_hz": 202,
+   "pitch": 1.45,
+   "out_hz": 291,
+   "secs": 3.24
+  },
+  "L07": {
+   "who": "Caldie",
+   "file": "L07_Caldie.wav",
+   "raw_hz": 240,
+   "pitch": 1.104,
+   "out_hz": 262,
+   "secs": 5.25
+  },
+  "L07a": {
+   "who": "Mir",
+   "file": "L07a_Mir.wav",
+   "raw_hz": 250,
+   "pitch": 1.0,
+   "out_hz": 250,
+   "secs": 3.08
+  },
+  "L11": {
+   "who": "Dean Vance",
+   "file": "L11_DeanVance_VO.wav",
+   "raw_hz": 185,
+   "pitch": 0.78,
+   "out_hz": 156,
+   "secs": 4.52
+  },
+  "L08a": {
+   "who": "KC",
+   "file": "L08a_KC.wav",
+   "raw_hz": 167,
+   "pitch": 1.45,
+   "out_hz": 238,
+   "secs": 4.5
+  },
+  "L08b": {
+   "who": "Michael",
+   "file": "L08b_Michael.wav",
+   "raw_hz": 217,
+   "pitch": 0.967,
+   "out_hz": 214,
+   "secs": 2.81
+  },
+  "L09": {
+   "who": "Mrs. Claus",
+   "file": "L09_MrsClaus.wav",
+   "raw_hz": 253,
+   "pitch": 1.128,
+   "out_hz": 286,
+   "secs": 4.68
+  },
+  "L10a": {
+   "who": "Wayne",
+   "file": "L10a_Wayne.wav",
+   "raw_hz": 128,
+   "pitch": 1.238,
+   "out_hz": 154,
+   "secs": 1.76
+  },
+  "L10b": {
+   "who": "Terry",
+   "file": "L10b_Terry.wav",
+   "raw_hz": 120,
+   "pitch": 2.172,
+   "out_hz": 250,
+   "secs": 2.4
+  },
+  "L12": {
+   "who": "Wayne",
+   "file": "L12_Wayne.wav",
+   "raw_hz": 133,
+   "pitch": 1.185,
+   "out_hz": 161,
+   "secs": 1.15
+  }
+ },
+ "total_secs": 59.76
+}

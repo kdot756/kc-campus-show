@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 59.63333333333333,
-  "end": 1790,
+  "duration": 60.43333333333333,
+  "end": 1814,
   "lines": [
     {
       "id": "L01",
@@ -51,9 +51,9 @@
       "action": "Chris swells to giant size, boxes flying.",
       "file": "locked/L02c_Michael.wav",
       "f0": 322,
-      "f1": 388,
+      "f1": 393,
       "start": 10.7,
-      "end": 12.9
+      "end": 13.066666666666666
     },
     {
       "id": "L03a",
@@ -63,10 +63,10 @@
       "zone": "Corridor",
       "action": "Mr. M steps in, mug in hand, and throws a right hook.",
       "file": "locked/L03a_MrM.wav",
-      "f0": 390,
-      "f1": 455,
-      "start": 12.966666666666667,
-      "end": 15.133333333333333
+      "f0": 395,
+      "f1": 460,
+      "start": 13.133333333333333,
+      "end": 15.3
     },
     {
       "id": "L03b",
@@ -76,10 +76,10 @@
       "zone": "Corridor",
       "action": "Chris shoves Mr. M flying back through the drywall (hole).",
       "file": "locked/L03b_CrazyChris.wav",
-      "f0": 457,
-      "f1": 506,
-      "start": 15.2,
-      "end": 16.833333333333332
+      "f0": 462,
+      "f1": 511,
+      "start": 15.366666666666667,
+      "end": 17.0
     },
     {
       "id": "L03c",
@@ -89,10 +89,10 @@
       "zone": "Corridor",
       "action": "Mr. M's arm pokes out of the hole, mug unspilled.",
       "file": "locked/L03c_Michael.wav",
-      "f0": 514,
-      "f1": 596,
-      "start": 17.1,
-      "end": 19.833333333333332
+      "f0": 519,
+      "f1": 618,
+      "start": 17.266666666666666,
+      "end": 20.566666666666666
     },
     {
       "id": "L04",
@@ -102,10 +102,10 @@
       "zone": "Cart barricade",
       "action": "Wayne squares up; Chris uppercuts him straight up through the ceiling hole. HUD: WAYNE ALTITUDE.",
       "file": "locked/L04_Wayne.wav",
-      "f0": 598,
-      "f1": 739,
-      "start": 19.9,
-      "end": 24.6
+      "f0": 620,
+      "f1": 761,
+      "start": 20.633333333333333,
+      "end": 25.333333333333332
     },
     {
       "id": "L04b",
@@ -115,10 +115,10 @@
       "zone": "Cart barricade",
       "action": "Everybody stares up at the ceiling hole; a star twinkles.",
       "file": "locked/L04b_Michael.wav",
-      "f0": 747,
-      "f1": 809,
-      "start": 24.866666666666667,
-      "end": 26.933333333333334
+      "f0": 769,
+      "f1": 840,
+      "start": 25.6,
+      "end": 27.966666666666665
     },
     {
       "id": "L04c",
@@ -128,10 +128,10 @@
       "zone": "Cart barricade",
       "action": "Chris pounds his chest. Re-hook.",
       "file": "locked/L04c_CrazyChris.wav",
-      "f0": 811,
-      "f1": 835,
-      "start": 27.0,
-      "end": 27.8
+      "f0": 842,
+      "f1": 866,
+      "start": 28.033333333333335,
+      "end": 28.833333333333332
     },
     {
       "id": "L05a",
@@ -141,10 +141,10 @@
       "zone": "Cart barricade",
       "action": "KC ducks behind a laundry cart.",
       "file": "locked/L05a_KC.wav",
-      "f0": 837,
-      "f1": 863,
-      "start": 27.866666666666667,
-      "end": 28.733333333333334
+      "f0": 868,
+      "f1": 894,
+      "start": 28.9,
+      "end": 29.766666666666666
     },
     {
       "id": "L05b",
@@ -154,10 +154,10 @@
       "zone": "Cart barricade",
       "action": "Mir builds the collar at lightning speed.",
       "file": "locked/L05b_Mir.wav",
-      "f0": 865,
-      "f1": 1039,
-      "start": 28.8,
-      "end": 34.6
+      "f0": 896,
+      "f1": 1070,
+      "start": 29.833333333333332,
+      "end": 35.63333333333333
     },
     {
       "id": "L05c",
@@ -167,10 +167,10 @@
       "zone": "Cart barricade",
       "action": "Chris hurls the mini-fridge; the squad dives behind the carts.",
       "file": "locked/L05c_Michael.wav",
-      "f0": 1041,
-      "f1": 1102,
-      "start": 34.666666666666664,
-      "end": 36.7
+      "f0": 1072,
+      "f1": 1130,
+      "start": 35.7,
+      "end": 37.63333333333333
     },
     {
       "id": "L05d",
@@ -180,10 +180,10 @@
       "zone": "Cart barricade",
       "action": "Mir tosses the glowing collar to KC.",
       "file": "locked/L05d_Mir.wav",
-      "f0": 1104,
-      "f1": 1150,
-      "start": 36.766666666666666,
-      "end": 38.3
+      "f0": 1132,
+      "f1": 1178,
+      "start": 37.7,
+      "end": 39.233333333333334
     },
     {
       "id": "L06",
@@ -193,10 +193,10 @@
       "zone": "Cart barricade",
       "action": "Hush, then KC vaults off Michael's bat and snaps the collar on: hit-stop, blue shockwave. HUD: CALM COLLAR.",
       "file": "locked/L06_KC.wav",
-      "f0": 1152,
-      "f1": 1208,
-      "start": 38.36666666666667,
-      "end": 40.233333333333334
+      "f0": 1180,
+      "f1": 1236,
+      "start": 39.3,
+      "end": 41.166666666666664
     },
     {
       "id": "L06b",
@@ -206,10 +206,10 @@
       "zone": "Cart barricade",
       "action": "Chris shrinks back to normal.",
       "file": "locked/L06b_CrazyChris.wav",
-      "f0": 1226,
-      "f1": 1288,
-      "start": 40.833333333333336,
-      "end": 42.9
+      "f0": 1254,
+      "f1": 1316,
+      "start": 41.766666666666666,
+      "end": 43.833333333333336
     },
     {
       "id": "L06c",
@@ -219,10 +219,10 @@
       "zone": "Cart barricade",
       "action": "Michael holds up his bent bat.",
       "file": "locked/L06c_Michael.wav",
-      "f0": 1291,
-      "f1": 1365,
-      "start": 43.0,
-      "end": 45.46666666666667
+      "f0": 1319,
+      "f1": 1390,
+      "start": 43.93333333333333,
+      "end": 46.3
     },
     {
       "id": "L07",
@@ -232,10 +232,10 @@
       "zone": "Exit doors",
       "action": "The campus officer escorts Chris toward the exit doors.",
       "file": "locked/L07_CampusOfficer.wav",
-      "f0": 1367,
-      "f1": 1468,
-      "start": 45.53333333333333,
-      "end": 48.9
+      "f0": 1392,
+      "f1": 1493,
+      "start": 46.36666666666667,
+      "end": 49.733333333333334
     },
     {
       "id": "L07b",
@@ -245,10 +245,10 @@
       "zone": "Exit doors",
       "action": "Mr. M climbs back out of the wall hole, sipping his coffee.",
       "file": "locked/L07b_MrM.wav",
-      "f0": 1470,
-      "f1": 1543,
-      "start": 48.96666666666667,
-      "end": 51.4
+      "f0": 1495,
+      "f1": 1568,
+      "start": 49.8,
+      "end": 52.233333333333334
     },
     {
       "id": "L08",
@@ -258,10 +258,10 @@
       "zone": "Exit doors",
       "action": "Mir yells one last roast down the hall.",
       "file": "locked/L08_Mir.wav",
-      "f0": 1545,
-      "f1": 1616,
-      "start": 51.46666666666667,
-      "end": 53.833333333333336
+      "f0": 1570,
+      "f1": 1641,
+      "start": 52.3,
+      "end": 54.666666666666664
     },
     {
       "id": "L08b",
@@ -271,10 +271,10 @@
       "zone": "Exit doors",
       "action": "Chris stops; his eyes glow green and he swells again.",
       "file": "locked/L08b_CrazyChris.wav",
-      "f0": 1618,
-      "f1": 1640,
-      "start": 53.9,
-      "end": 54.63333333333333
+      "f0": 1643,
+      "f1": 1665,
+      "start": 54.733333333333334,
+      "end": 55.46666666666667
     },
     {
       "id": "L09a",
@@ -284,10 +284,10 @@
       "zone": "Exit doors",
       "action": "KC, Michael and Mir sprint down the hall with Chris charging behind.",
       "file": "locked/L09a_Michael.wav",
-      "f0": 1643,
-      "f1": 1670,
-      "start": 54.733333333333334,
-      "end": 55.63333333333333
+      "f0": 1668,
+      "f1": 1694,
+      "start": 55.56666666666667,
+      "end": 56.43333333333333
     },
     {
       "id": "L09b",
@@ -297,10 +297,10 @@
       "zone": "Corridor",
       "action": "Full-speed chase past the boxes.",
       "file": "locked/L09b_KC_VO.wav",
-      "f0": 1673,
-      "f1": 1729,
-      "start": 55.733333333333334,
-      "end": 57.6
+      "f0": 1697,
+      "f1": 1753,
+      "start": 56.53333333333333,
+      "end": 58.4
     },
     {
       "id": "L09c",
@@ -310,43 +310,43 @@
       "zone": "Corridor",
       "action": "Callback: a star twinkles above the ceiling hole, matching the opening frame.",
       "file": "locked/L09c_KC_VO.wav",
-      "f0": 1731,
-      "f1": 1784,
-      "start": 57.666666666666664,
-      "end": 59.43333333333333
+      "f0": 1755,
+      "f1": 1808,
+      "start": 58.46666666666667,
+      "end": 60.233333333333334
     }
   ],
   "beats": {
     "B0_HOOK": 1,
     "B1_STAKES": 135,
     "B2_SHORTCUT": 322,
-    "B3_WALL": 390,
-    "B4_ORBIT": 598,
-    "REHOOK": 811,
-    "B5_BUILD": 865,
-    "B5_FRIDGE": 1041,
-    "B6_KCMOVE": 1152,
-    "COLLAR_SNAP": 1221,
-    "B7_ESCORT": 1367,
-    "B8_ROAST": 1545,
-    "B9_CHASE": 1643,
-    "B9_TWIST": 1731,
-    "IMPACT_GROW": 335,
-    "IMPACT_WALL": 501,
-    "IMPACT_UPPERCUT": 741,
-    "IMPACT_FRIDGE": 1068,
-    "IMPACT_REGROW": 1625,
+    "B3_WALL": 395,
+    "B4_ORBIT": 620,
+    "REHOOK": 842,
+    "B5_BUILD": 896,
+    "B5_FRIDGE": 1072,
+    "B6_KCMOVE": 1180,
+    "COLLAR_SNAP": 1249,
+    "B7_ESCORT": 1392,
+    "B8_ROAST": 1570,
+    "B9_CHASE": 1668,
+    "B9_TWIST": 1755,
+    "IMPACT_GROW": 336,
+    "IMPACT_WALL": 506,
+    "IMPACT_UPPERCUT": 763,
+    "IMPACT_FRIDGE": 1098,
+    "IMPACT_REGROW": 1650,
     "rewind": 131,
     "hook_hit": 8
   },
-  "dialogue_gain": 0.41270566613291565,
+  "dialogue_gain": 0.4059612719546727,
   "audio_qa": {
     "music_reference": "music-reference.wav",
     "music_ducked": "music-ducked.wav",
     "biggest_reveal_beat": "COLLAR_SNAP",
     "hush": {
-      "start": 40.233333333333334,
-      "end": 40.666666666666664
+      "start": 41.166666666666664,
+      "end": 41.6
     },
     "impact_beats": [
       "IMPACT_GROW",

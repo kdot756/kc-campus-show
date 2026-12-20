@@ -1,0 +1,67 @@
+{
+  "output": "KC-Campus-Show-EP36-Never-Roast-Him.mp4",
+  "seconds": 60.699999999999996,
+  "pictureSeconds": 60.43333333333333,
+  "frames": 1821,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "sourceSize": [
+    1080,
+    1920
+  ],
+  "upscale": false,
+  "loudnessLUFS": -14.7,
+  "truePeakDBTP": -1.0,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": null,
+  "captionFont": "Bangers",
+  "captionColor": "#39FF14",
+  "spoken_words": 206,
+  "measured_wpm": 204.52289023717597,
+  "creative_checks": {
+    "pacing_report.txt": "PASS",
+    "shots_report.txt": "NOT RUN for this build",
+    "clipping_report.txt": "NOT RUN for this build",
+    "idle_report.txt": "NOT RUN for this build",
+    "look_report.txt": "NOT RUN for this build",
+    "verify": "kit verify failed (IndexError: list index out of range); known kit regex bug. Loudness/frames measured by hand with ebur128.",
+    "loudness_range_LU": 5.0,
+    "clipping_note": "Build 1fb50649bf20: every-frame clipping CLEAN (private unmodified copy of check_clipping.py).",
+    "dressing_report.txt": "NOT RUN for this build",
+    "script_lint": "PASS"
+  },
+  "captionSize": 100,
+  "video_encoding": {
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "preset": "fast",
+    "crf": 17,
+    "colorspace": "BT.709"
+  },
+  "audio_encoding": {
+    "codec": "AAC",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bitrate": 192000
+  },
+  "sha256": "8c6c02b9ead2b36954a74d04a815a6a8ab2bbf9e9ec9e7580940499a85a6b0c8",
+  "source_script": "Action adaptation of Kendal's EP36 script (authorized: edit scripts, more action). Kendal's lines kept except L02a ('Mir' -> 'bro', no names before 5 s), 'KC & Michael: Mir, run!!' given to Michael alone, and the closing VO split so the last line is <=3 s. Added L02c, L03c, L04b, L04c, L05c, L05d, L06b, L06c, L07b, L08b for the growth, drywall launch, orbit, fridge throw, collar toss, shrink and re-rage.",
+  "scene_sha256": "1fb50649bf203e1355f0e98b7f7ee14075c13cb4148dbb4ec7bf853edca581b5",
+  "frames_directory": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\kc-campus-show\\production\\blender\\frames_ep36_1fb50649bf20",
+  "decisions": [
+    "Kendal authorized script edits for more action. Runtime ~60 s; Kendal's sheet was only ~115 words, lines were added to reach 206 words at >=200 WPM. New characters: Crazy Chris (base + Hulk mode, Adam pitch 0.74, tempo 1.18, eleven_v3) and Campus Officer (Adam pitch 0.91, tempo 1.12, eleven_v3). Caption font Bangers, highlight #39FF14.",
+    "2026-12-13: Kendal: fix the 3 weak shots, story context and camera glitches. New fixed lenses (L02a, L03a, L03c, L04 over-the-shoulder uppercut, L04b low lens on Wayne's launch, L06c), lobby-wall camera glitch removed (frame-by-frame ray scan: 0 near hits except Mir's own arm f1132-1134 as she pops up into L05d 1).",
+    "2026-12-13: voices. A pitch/EQ normalization pass was tried and rejected by Kendal ('before is better'); originals restored byte-for-byte. Michael's 6 lines re-recorded via Kendal's ElevenLabs connector (stock Adam, eleven_v3, 2 takes each), processed with the cut-lines chain toward his EP35 pitch (212 Hz); Kendal approved them ('Yes, use new'). Timeline 1790 -> 1814 frames; captions retimed from the ElevenLabs word timings (production/captions-ep36-retime.py).",
+    "2026-12-13: environment '100x' by Codex (GPT 6.2 Sol, Claude lead): kc/env_ep36.py + kc/env_ep36_plus.py, 3 passes (saturated checker/wood/navy-mustard floors, rugs, runners, MH medallion, brick walls, murals, cork boards, pennants, lanterns, string lights, town views). Kendal: 'love the art make the full vid'. L03b 1 lens tilted up (contrast 0.146 -> 0.168). Loudness range raised with production/mix-ep36-dyn.py (1.6 -> 4.0 LU); EP36-mix.wav kept. Rendered with 3 workers until the laptop overheated and restarted at 1727/1813 frames; the last 86 frames in cool mode (1 Blender, 8 threads, Idle priority, CPU capped at 80%, restored to 100% after). Final: 1080x1920, 30 fps, 60.7 s, -14.7 LUFS, LRA 5.0 LU (ebur128 by hand).",
+    "2026-12-13 evening: render glitches from the 3-worker run (GPU/memory pressure) found and fixed: black frame 1677, lights-out frame 1288, and 27 washed/tinted hook frames between 65 and 99. Each was re-rendered (cool mode) and verified against a fresh render; frames 100-140, 336-344 and 8 other scan candidates re-rendered identical (intended content, incl. white impact flashes 1099/1249). MP4 re-assembled: 1080x1920, 30 fps, 60.7 s, -14.7 LUFS, LRA 5.0, blackdetect 0. Glitched originals kept in the session scratchpad (badframes)."
+  ],
+  "review": {
+    "automated": "Build 1fb50649bf20 (private copies of the unmodified checks): shots PASS, clipping CLEAN, idle PASS, look PASS, dressing PASS; camera ray scan 1 near hit (Mir own arm f1132-1134). Lint/pacing/story PASS on the new timeline (2026-12-13 14:40). Foot-plant measured with an approximate sole-point script (not measure_dbg.py): worst values are a camera-cut reposition (Hulk f1667-1668) and short-step walks (L07 ~2 cm/frame); small real slides likely remain. Encoding and loudness measured at assembly.",
+    "human_visual": "Kendal approved the environment stills and asked for the full video. Covers and final frames are checked by the agent after assembly.",
+    "listening": "Kendal approved the Michael re-takes from a comparison track; full-mix listening review remains unverified.",
+    "continuous_playback": "Continuous-playback review remains unverified."
+  }
+}

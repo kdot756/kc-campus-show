@@ -1,0 +1,132 @@
+[
+ {
+  "who": "KC",
+  "file": "adam/L01.mp3",
+  "text": "My roommate rang a cursed Christmas bell at our dorm toy drive—and Mrs. Claus kicked down the doors in a blizzard to kidnap him!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Caldie",
+  "file": "adam/L02.mp3",
+  "text": "Wayne! My whole bag of peppermint candy canes is gone! I was saving those for the kids!",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "minimum_pitch": 0.9,
+  "maximum_pitch": 2.02,
+  "tempo": 1.1
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L03.mp3",
+  "text": "I.D.K. gang. Check out this North Pole photo—Mrs. Claus definitely wants me. She's going, for real.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Terry",
+  "file": "adam/L04.mp3",
+  "text": "Wallie, Santa's been married for a thousand years, bro. Ion really care, pass that tape.",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 260,
+  "maximum_pitch": 2.3,
+  "tempo": 1.25
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L05.mp3",
+  "text": "My name is WAYNE! Look—a golden bell at the bottom of the toy bin!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Mir",
+  "file": "adam/L06a.mp3",
+  "text": "Careful, Urkel—that bell is radiating Lab Four North Pole magic!",
+  "model": "eleven_v3",
+  "target_hz": 236,
+  "maximum_pitch": 1.87,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "file": "adam/L06b.mp3",
+  "text": "Stop calling me that, bro! Put it down, Wayne!",
+  "model": "eleven_v3",
+  "target_hz": 210,
+  "minimum_pitch": 0.85,
+  "maximum_pitch": 1.82,
+  "tempo": 1.28
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L07.mp3",
+  "text": "I wish Mrs. Claus was going, gang!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Mrs. Claus",
+  "file": "adam/L08.mp3",
+  "text": "Come along, my sweet Wayne! Hot cocoa is waiting at the North Pole!",
+  "model": "eleven_v3",
+  "target_hz": 285,
+  "maximum_pitch": 2.1,
+  "tempo": 1.15
+ },
+ {
+  "who": "KC",
+  "file": "adam/L08b.mp3",
+  "text": "Everybody down! Mir, grab the tree! Michael, hold Caldie—the portal's pulling her in!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Wayne",
+  "file": "adam/L09.mp3",
+  "text": "Wait—abort the wish! Put me down! Help!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.264,
+  "tempo": 1.36
+ },
+ {
+  "who": "Caldie",
+  "file": "adam/L09b.mp3",
+  "text": "My candy canes! She took my candy canes too!",
+  "model": "eleven_v3",
+  "target_hz": 265,
+  "minimum_pitch": 0.9,
+  "maximum_pitch": 2.02,
+  "tempo": 1.1
+ },
+ {
+  "who": "Mr. M",
+  "file": "adam/L10.mp3",
+  "text": "Evening, fellas! Toy drive looking—never mind, I don't want to know why it's snowing inside. Take my keys.",
+  "model": "eleven_multilingual_v2",
+  "target_hz": 186,
+  "maximum_pitch": 1.72,
+  "tempo": 1.2
+ },
+ {
+  "who": "KC",
+  "file": "adam/L11.mp3",
+  "text": "Grab your coats! Business one-oh-one—we're driving to the North Pole to cancel that wish!",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ },
+ {
+  "who": "KC",
+  "file": "adam/L12.mp3",
+  "text": "We floored it north to save Wayne—even though we still owed Caldie two hundred dollars in candy canes.",
+  "model": "eleven_multilingual_v2",
+  "pitch": 1.45,
+  "tempo": 1.3255
+ }
+]

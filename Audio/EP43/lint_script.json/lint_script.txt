@@ -1,0 +1,13 @@
+{
+  "spoken_words": 209,
+  "header_words": 209,
+  "header_seconds": 61.0,
+  "measured_seconds": 62.4,
+  "gang_count": 2,
+  "urkel_count": 1,
+  "gang_pun_approval": {},
+  "planned_wpm": 205.5737704918033,
+  "issues": [],
+  "passed": true
+}
+PASS

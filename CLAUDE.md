@@ -1,5 +1,7 @@
 # KC Campus Show: how to make an episode at the APPROVED EP35-v5 quality bar
 
+Read `CODEX_QUALITY_MEMORY.md` for Kendal's later EP38+ decisions and the visual review of the five most recent completed episodes. Its later user decisions supersede older HUD and sample instructions below.
+
 Kendal's channel is @kcstorymode. Series: KC Campus Show (Roblox-style Blender YouTube Shorts). Kendal approved the EP35 v5 sample as THE standard ("PERFECT", Dec 11 2026); every new
 episode must match it. For a step-by-step checklist use the `kc-episode` skill (`.claude/skills/kc-episode/SKILL.md`).
 Paths: `SHOW="/opt/kc/Youtube/Shorts Rebrand/KC Campus Show"` (quote it, it has spaces), `P=$SHOW/production`, `B=$SHOW/production/blender`.

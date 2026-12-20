@@ -1,0 +1,190 @@
+{
+ "script": "ep44_wayne_stole_from_the_charity_bucket_KC.md",
+ "lines": {
+  "L01": {
+   "who": "KC",
+   "file": "L01_KC_VO.wav",
+   "raw_hz": 122,
+   "pitch": 1.45,
+   "out_hz": 172,
+   "secs": 3.82
+  },
+  "L02": {
+   "who": "Michael",
+   "file": "L02_Michael.wav",
+   "raw_hz": 231,
+   "pitch": 0.91,
+   "out_hz": 214,
+   "secs": 3.19
+  },
+  "L02b": {
+   "who": "Captain Bell",
+   "file": "L02b_CaptainBell.wav",
+   "raw_hz": 220,
+   "pitch": 0.92,
+   "out_hz": 203,
+   "secs": 4.0
+  },
+  "L03": {
+   "who": "KC",
+   "file": "L03_KC_VO.wav",
+   "raw_hz": 155,
+   "pitch": 1.45,
+   "out_hz": 222,
+   "secs": 3.79
+  },
+  "L03b": {
+   "who": "Wayne",
+   "file": "L03b_Wayne.wav",
+   "raw_hz": 126,
+   "pitch": 1.264,
+   "out_hz": 158,
+   "secs": 2.27
+  },
+  "L04": {
+   "who": "Wayne",
+   "file": "L04_Wayne.wav",
+   "raw_hz": 107,
+   "pitch": 1.264,
+   "out_hz": 129,
+   "secs": 2.38
+  },
+  "L04b": {
+   "who": "KC",
+   "file": "L04b_KC.wav",
+   "raw_hz": 124,
+   "pitch": 1.45,
+   "out_hz": 159,
+   "secs": 1.4
+  },
+  "L05": {
+   "who": "Michael",
+   "file": "L05_Michael.wav",
+   "raw_hz": 148,
+   "pitch": 1.422,
+   "out_hz": 206,
+   "secs": 1.71
+  },
+  "L05b": {
+   "who": "Mir",
+   "file": "L05b_Mir.wav",
+   "raw_hz": 182,
+   "pitch": 1.298,
+   "out_hz": 226,
+   "secs": 1.75
+  },
+  "L05c": {
+   "who": "Wayne",
+   "file": "L05c_Wayne.wav",
+   "raw_hz": 118,
+   "pitch": 1.264,
+   "out_hz": 145,
+   "secs": 1.88
+  },
+  "L06": {
+   "who": "Michael",
+   "file": "L06_Michael.wav",
+   "raw_hz": 235,
+   "pitch": 0.893,
+   "out_hz": 217,
+   "secs": 2.74
+  },
+  "L06b": {
+   "who": "Wayne",
+   "file": "L06b_Wayne.wav",
+   "raw_hz": 230,
+   "pitch": 1.264,
+   "out_hz": 284,
+   "secs": 1.99
+  },
+  "L07": {
+   "who": "Captain Bell",
+   "file": "L07_CaptainBell.wav",
+   "raw_hz": 222,
+   "pitch": 0.92,
+   "out_hz": 203,
+   "secs": 3.1
+  },
+  "L07b": {
+   "who": "Mir",
+   "file": "L07b_Mir.wav",
+   "raw_hz": 268,
+   "pitch": 1.0,
+   "out_hz": 270,
+   "secs": 2.16
+  },
+  "L08": {
+   "who": "Michael",
+   "file": "L08_Michael.wav",
+   "raw_hz": 286,
+   "pitch": 0.85,
+   "out_hz": 247,
+   "secs": 2.49
+  },
+  "L08b": {
+   "who": "Wayne",
+   "file": "L08b_Wayne.wav",
+   "raw_hz": 145,
+   "pitch": 1.264,
+   "out_hz": 181,
+   "secs": 1.53
+  },
+  "L09": {
+   "who": "Dean Vance",
+   "file": "L09_DeanVance_VO.wav",
+   "raw_hz": 241,
+   "pitch": 0.78,
+   "out_hz": 188,
+   "secs": 3.18
+  },
+  "L09b": {
+   "who": "Captain Bell",
+   "file": "L09b_CaptainBell.wav",
+   "raw_hz": 196,
+   "pitch": 0.92,
+   "out_hz": 180,
+   "secs": 1.23
+  },
+  "L10": {
+   "who": "KC",
+   "file": "L10_KC.wav",
+   "raw_hz": 192,
+   "pitch": 1.45,
+   "out_hz": 273,
+   "secs": 2.9
+  },
+  "L11": {
+   "who": "KC",
+   "file": "L11_KC.wav",
+   "raw_hz": 159,
+   "pitch": 1.45,
+   "out_hz": 224,
+   "secs": 2.64
+  },
+  "L12": {
+   "who": "Captain Bell",
+   "file": "L12_CaptainBell.wav",
+   "raw_hz": 200,
+   "pitch": 0.92,
+   "out_hz": 186,
+   "secs": 2.21
+  },
+  "L12b": {
+   "who": "KC",
+   "file": "L12b_KC.wav",
+   "raw_hz": 139,
+   "pitch": 1.45,
+   "out_hz": 203,
+   "secs": 0.89
+  },
+  "L13": {
+   "who": "Wayne",
+   "file": "L13_Wayne.wav",
+   "raw_hz": 195,
+   "pitch": 1.264,
+   "out_hz": 245,
+   "secs": 1.86
+  }
+ },
+ "total_secs": 55.11
+}

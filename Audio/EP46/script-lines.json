@@ -1,0 +1,226 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Disclaimer! We love Jesus. We love church. We are just SCARED of this girl.",
+    "action": "FRAME 0 POSTER, frozen solid: Thayah stands on a cafe table with a glowing white and gold laser cannon almost as big as she is, tables exploding into pizza, Michael frozen mid-dive, Mir floating with hearts for eyes. Only KC moves. He tiptoes through it in white church usher gloves, carrying an offering plate with one slice of pizza on it. She is frozen too, but her eyes slowly follow him.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L01b",
+    "speaker": "KC",
+    "vo": true,
+    "text": "My best friend invited his dream girl to lunch—and she brought a laser cannon to the cafe!",
+    "action": "KC notices her eyes. He sets the plate down very gently and runs. Everything unfreezes and KC and Michael dive at the camera.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L02",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Lunch is on me. I still don't know where this money came from.",
+    "action": "Michael slides a cash brick across the table. The cafe is warm and packed.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L02b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "My homegirl Thayah's pulling up. We go way back. That cool?",
+    "action": "Mir is fixing his hair in a napkin holder.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L03",
+    "speaker": "KC",
+    "vo": false,
+    "text": "A girl? A REAL girl?",
+    "action": "KC feels Mir's forehead.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L03b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Like… breathing, bro?",
+    "action": "Michael takes his glasses off to look at him properly.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L04",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "WHERE is the pizza?! I've been here ELEVEN seconds!",
+    "action": "The doors slam open. Crop top, shorts, big Bible under one arm. The cafe worker drops a tray.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L04b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Who is THAT?",
+    "action": "KC and Michael are cracking up.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L04c",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "That's Thayah, bro.",
+    "action": "KC and Michael stop laughing at exactly the same time.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L05",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "Heads DOWN! We're blessing this food, and I stop for NOTHING!",
+    "action": "PLANT: she folds her hands and the entire cafe freezes. Workers, forks, even the ceiling fan.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L05b",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "WHOSE phone was that?!",
+    "action": "A phone rings. A chair flies past Michael's afro and sticks in the wall.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L06",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "It was my MOM, I swear!",
+    "action": "He holds up the phone. It really does say MOM.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "Interrupt my prayer again, and this goes DEEPER!",
+    "action": "Re-hook. She opens the Bible. It is hollow. She slowly pulls out a huge gleaming pizza cutter and slices the pizza without looking.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L07",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "She's… perfect.",
+    "action": "MIR VISION: pink clouds, a harp, angels with pizza halos. Hearts beat out of his eyes.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L07b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Mir, she's INSANE! Get her out of here!",
+    "action": "KC and Michael drag him out by the jacket.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L07c",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "She threw a CHAIR at me, bro!",
+    "action": "There is a chair leg in his afro.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L08",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Leave us alone and take her out? Got it!",
+    "action": "MIR VISION again: KC and Michael are tiny angels giving a thumbs up.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L08b",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "Are you talking about me?",
+    "action": "Music cuts. She is standing between them. She was not there a second ago.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L09",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "I FEEL like you're talking about me! Thou shalt not GOSSIP!",
+    "action": "KC opens his mouth. She does not let him. The hollow Bible unfolds, panel by panel, into the laser cannon.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L10",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Why does she have a LASER?! Where was she KEEPING that?!",
+    "action": "Gold beams carve up tables, a soda machine and a cardboard chef. KC and Michael run on tabletops one step ahead.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L10b",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "And she's got great aim! Marry me!",
+    "action": "A beam trims one hair off his head. He sighs happily.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L10c",
+    "speaker": "KC",
+    "vo": false,
+    "text": "She stops for nothing… except the blessing!",
+    "action": "KC, behind a flipped table, sees a fresh dessert pizza on the counter. Match cut to the frozen cafe in L05.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Business one-oh-one—know your customer! Thayah! NOBODY blessed the dessert!",
+    "action": "Hush. KC slides the whole length of the counter on his knees and spins the pizza across the floor into the beams. It stops at her feet. Hit-stop. The cannon drops. She folds her hands and the whole cafe freezes.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L11b",
+    "speaker": "Campus Officer",
+    "vo": false,
+    "text": "Campus police! Ma'am, you're under… oh. We'll wait.",
+    "action": "Three officers burst in, see her praying, and take their hats off.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L11c",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "…Amen. Okay, let's go.",
+    "action": "She holds her wrists out. Click.",
+    "zone": "Cafe"
+  },
+  {
+    "id": "L12",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "I'll wait for her, bro. However long it takes.",
+    "action": "Mir waves at the police car with both arms. KC and Michael are burned, covered in cheese, and done.",
+    "zone": "Dorm curb"
+  },
+  {
+    "id": "L12b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "She got arrested for LASERS, bro! That's not even a real charge!",
+    "action": "Michael pulls the chair leg out of his afro and hands it to Mir.",
+    "zone": "Dorm curb"
+  },
+  {
+    "id": "L13",
+    "speaker": "Thayah",
+    "vo": false,
+    "text": "Are YOU talking about me?",
+    "action": "TWIST: in the back window of the police car, her head turns slowly and she looks right at the viewer. Cuts straight into the opening line about her.",
+    "zone": "Dorm curb"
+  }
+]

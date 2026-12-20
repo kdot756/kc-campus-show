@@ -1,0 +1,90 @@
+{
+ "flow_id": "tz2sX9SeCpM2b3jF9bQD",
+ "voice": "Adam pNInz6obpgDQGcFmaJgB (stock)",
+ "note": "ElevenLabs connector, 1 take per line, 2026-12-13 (Kendal: 'Yes, record them'). Models per character as in sources.json.",
+ "sessions": {
+  "L01": [
+   "KC",
+   "MPIBA1YM8frGvQ0tXqv2"
+  ],
+  "L02": [
+   "Caldie",
+   "EcpahAg1zkcft0XCAoeI"
+  ],
+  "L03": [
+   "Wayne",
+   "CaZ9tCIDqSzckIyjMrIW"
+  ],
+  "L04": [
+   "Terry",
+   "9ZY8p27WPSFrsPM7cmu0"
+  ],
+  "L05": [
+   "Wayne",
+   "xr0W7PmuYPbGRJQJ83yD"
+  ],
+  "L06a": [
+   "Mir",
+   "2r9rZ7lfb5SQWkUhbeas"
+  ],
+  "L06b": [
+   "Michael",
+   "COBq0boXVBcQKowYdYCo"
+  ],
+  "L07": [
+   "Wayne",
+   "D6jjN3hN2oUkI4SFfFJK"
+  ],
+  "L08": [
+   "Mrs. Claus",
+   "Vw2H5Mm8yicXvIon21G2"
+  ],
+  "L08b": [
+   "KC",
+   "MDT7ugF0PU0rRscg0RXS"
+  ],
+  "L09": [
+   "Wayne",
+   "WrT0yIvFMcHlqbp9UeFu"
+  ],
+  "L09b": [
+   "Caldie",
+   "FuQmmcMwuO0us1tuokkl"
+  ],
+  "L10": [
+   "Mr. M",
+   "R5E7KcCogT05Zvv3Ua6O"
+  ],
+  "L11": [
+   "KC",
+   "5Xz7caPuJkLEM43IqXV1"
+  ],
+  "L12": [
+   "KC",
+   "wJfrl5hFw9KewMmqUfKe"
+  ]
+ },
+ "replaced_v1": {
+  "L02": [
+   "Caldie",
+   "LIHZ88Seg9sgUByb73x7"
+  ],
+  "L03": [
+   "Wayne",
+   "KI9Qd0Mvwdb25QcbHUNz"
+  ],
+  "L05": [
+   "Wayne",
+   "YRYcOP0hx8BrYOFkPfhZ"
+  ],
+  "L06b": [
+   "Michael",
+   "B09JRdbQc6z0Yzmk3VZL"
+  ],
+  "L09": [
+   "Wayne",
+   "vWEZVxbLlqKBLUKcjuTg"
+  ]
+ },
+ "note_v2": "2026-12-13: re-recorded once (1 take each) after the v2.1 script lint flagged 'gang' > 2, 'Urkel' > 1 and the banned 'Yo Wayne, where's my' filler; old takes kept as adam/<ID>.mp3.v1."
+}

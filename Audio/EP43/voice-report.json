@@ -1,0 +1,190 @@
+{
+ "script": "ep43_never_wear_mrs_claus_ugly_sweaters_KC.md",
+ "lines": {
+  "L01": {
+   "who": "KC",
+   "file": "L01_KC_VO.wav",
+   "raw_hz": 121,
+   "pitch": 1.45,
+   "out_hz": 171,
+   "secs": 4.65
+  },
+  "L02": {
+   "who": "Caldie",
+   "file": "L02_Caldie.wav",
+   "raw_hz": 217,
+   "pitch": 1.22,
+   "out_hz": 264,
+   "secs": 5.75
+  },
+  "L02b": {
+   "who": "Wayne",
+   "file": "L02b_Wayne.wav",
+   "raw_hz": 176,
+   "pitch": 1.264,
+   "out_hz": 216,
+   "secs": 2.77
+  },
+  "L03": {
+   "who": "Michael",
+   "file": "L03_Michael.wav",
+   "raw_hz": 162,
+   "pitch": 1.295,
+   "out_hz": 211,
+   "secs": 1.51
+  },
+  "L03b": {
+   "who": "Wayne",
+   "file": "L03b_Wayne.wav",
+   "raw_hz": 217,
+   "pitch": 1.264,
+   "out_hz": 274,
+   "secs": 1.84
+  },
+  "L04": {
+   "who": "Mir",
+   "file": "L04_Mir.wav",
+   "raw_hz": 247,
+   "pitch": 1.0,
+   "out_hz": 245,
+   "secs": 2.77
+  },
+  "L04b": {
+   "who": "Michael",
+   "file": "L04b_Michael.wav",
+   "raw_hz": 211,
+   "pitch": 0.998,
+   "out_hz": 212,
+   "secs": 3.41
+  },
+  "L05": {
+   "who": "Mir",
+   "file": "L05_Mir.wav",
+   "raw_hz": 214,
+   "pitch": 1.101,
+   "out_hz": 235,
+   "secs": 2.41
+  },
+  "L05b": {
+   "who": "Caldie",
+   "file": "L05b_Caldie.wav",
+   "raw_hz": 226,
+   "pitch": 1.17,
+   "out_hz": 264,
+   "secs": 3.59
+  },
+  "L06": {
+   "who": "KC",
+   "file": "L06_KC.wav",
+   "raw_hz": 175,
+   "pitch": 1.45,
+   "out_hz": 229,
+   "secs": 1.25
+  },
+  "L06b": {
+   "who": "Wayne",
+   "file": "L06b_Wayne.wav",
+   "raw_hz": 132,
+   "pitch": 1.264,
+   "out_hz": 162,
+   "secs": 1.63
+  },
+  "L07": {
+   "who": "Yeti Wayne",
+   "file": "L07_YetiWayne.wav",
+   "raw_hz": 241,
+   "pitch": 0.8,
+   "out_hz": 198,
+   "secs": 2.64
+  },
+  "L07b": {
+   "who": "KC",
+   "file": "L07b_KC.wav",
+   "raw_hz": 170,
+   "pitch": 1.45,
+   "out_hz": 245,
+   "secs": 2.27
+  },
+  "L08": {
+   "who": "Michael",
+   "file": "L08_Michael.wav",
+   "raw_hz": 316,
+   "pitch": 0.85,
+   "out_hz": 271,
+   "secs": 2.07
+  },
+  "L08c": {
+   "who": "Mir",
+   "file": "L08c_Mir.wav",
+   "raw_hz": 273,
+   "pitch": 1.0,
+   "out_hz": 271,
+   "secs": 3.03
+  },
+  "L09": {
+   "who": "Terry",
+   "file": "L09_Terry.wav",
+   "raw_hz": 97,
+   "pitch": 2.0,
+   "out_hz": 152,
+   "secs": 0.87
+  },
+  "L09b": {
+   "who": "Yeti Wayne",
+   "file": "L09b_YetiWayne.wav",
+   "raw_hz": 181,
+   "pitch": 0.8,
+   "out_hz": 148,
+   "secs": 1.76
+  },
+  "L10": {
+   "who": "KC",
+   "file": "L10_KC.wav",
+   "raw_hz": 162,
+   "pitch": 1.45,
+   "out_hz": 233,
+   "secs": 1.99
+  },
+  "L10b": {
+   "who": "KC",
+   "file": "L10b_KC.wav",
+   "raw_hz": 197,
+   "pitch": 1.45,
+   "out_hz": 282,
+   "secs": 1.53
+  },
+  "L11": {
+   "who": "KC",
+   "file": "L11_KC.wav",
+   "raw_hz": 146,
+   "pitch": 1.45,
+   "out_hz": 212,
+   "secs": 3.63
+  },
+  "L11b": {
+   "who": "Wayne",
+   "file": "L11b_Wayne.wav",
+   "raw_hz": 171,
+   "pitch": 1.264,
+   "out_hz": 216,
+   "secs": 2.67
+  },
+  "L12": {
+   "who": "Mir",
+   "file": "L12_Mir.wav",
+   "raw_hz": 267,
+   "pitch": 1.0,
+   "out_hz": 264,
+   "secs": 4.17
+  },
+  "L12b": {
+   "who": "Terry",
+   "file": "L12b_Terry.wav",
+   "raw_hz": 140,
+   "pitch": 2.0,
+   "out_hz": 220,
+   "secs": 1.08
+  }
+ },
+ "total_secs": 59.29
+}

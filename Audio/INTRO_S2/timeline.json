@@ -1,0 +1,69 @@
+{
+ "episode": "INTRO_S2",
+ "fps": 30,
+ "end": 514,
+ "dialogue_gain": 1.0,
+ "beats": {},
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Mir",
+   "vo": false,
+   "text": "Season two, baby. New invention. Totally safe.",
+   "f0": 1,
+   "f1": 97,
+   "file": "L01_Mir.wav",
+   "start": 0.0
+  },
+  {
+   "id": "L02",
+   "speaker": "KC",
+   "vo": false,
+   "text": "Last season, you opened a portal in our door.",
+   "f0": 100,
+   "f1": 178,
+   "file": "L02_KC.wav",
+   "start": 3.3
+  },
+  {
+   "id": "L03",
+   "speaker": "Michael",
+   "vo": false,
+   "text": "And summoned ghosts with a megaphone.",
+   "f0": 179,
+   "f1": 239,
+   "file": "L03_Michael.wav",
+   "start": 5.933333333333334
+  },
+  {
+   "id": "L04",
+   "speaker": "Wayne",
+   "vo": false,
+   "text": "This season, tornado energy drinks, a ghost chef, a love chip gone wrong.",
+   "f0": 241,
+   "f1": 364,
+   "file": "L04_Wayne.wav",
+   "start": 8.0
+  },
+  {
+   "id": "L05",
+   "speaker": "Mir",
+   "vo": false,
+   "text": "Mostly safe.",
+   "f0": 367,
+   "f1": 393,
+   "file": "L05_Mir.wav",
+   "start": 12.2
+  },
+  {
+   "id": "L06",
+   "speaker": "KC",
+   "vo": false,
+   "text": "Season two. Let's just survive it.",
+   "f0": 394,
+   "f1": 514,
+   "file": "L06_KC.wav",
+   "start": 13.1
+  }
+ ]
+}

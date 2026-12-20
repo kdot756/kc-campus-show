@@ -10,7 +10,7 @@ from scipy.signal import resample_poly
 
 ROOT=Path(__file__).resolve().parents[1]
 AUD=ROOT/'Audio/EP36'
-LAB=ROOT.parent.parent/'_voice-lab'
+LAB=ROOT/'kit/voice-lab'
 sys.path.insert(0,str(LAB))
 voice=runpy.run_path(str(LAB/'voice-script.py'))
 align=voice['Aligner']()

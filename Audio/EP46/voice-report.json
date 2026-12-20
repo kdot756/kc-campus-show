@@ -1,0 +1,230 @@
+{
+ "script": "ep46_never_interrupt_thayahs_prayer_KC.md",
+ "lines": {
+  "L01": {
+   "who": "KC",
+   "file": "L01_KC.wav",
+   "raw_hz": 168,
+   "pitch": 1.45,
+   "out_hz": 238,
+   "secs": 4.47
+  },
+  "L01b": {
+   "who": "KC",
+   "file": "L01b_KC_VO.wav",
+   "raw_hz": 125,
+   "pitch": 1.45,
+   "out_hz": 176,
+   "secs": 3.54
+  },
+  "L02": {
+   "who": "Michael",
+   "file": "L02_Michael.wav",
+   "raw_hz": 147,
+   "pitch": 1.431,
+   "out_hz": 205,
+   "secs": 2.61
+  },
+  "L02b": {
+   "who": "Mir",
+   "file": "L02b_Mir.wav",
+   "raw_hz": 166,
+   "pitch": 1.421,
+   "out_hz": 233,
+   "secs": 3.43
+  },
+  "L03": {
+   "who": "KC",
+   "file": "L03_KC.wav",
+   "raw_hz": 175,
+   "pitch": 1.45,
+   "out_hz": 249,
+   "secs": 1.06
+  },
+  "L03b": {
+   "who": "Michael",
+   "file": "L03b_Michael.wav",
+   "raw_hz": 200,
+   "pitch": 1.05,
+   "out_hz": 212,
+   "secs": 1.97
+  },
+  "L04": {
+   "who": "Thayah",
+   "file": "L04_Thayah.wav",
+   "raw_hz": 273,
+   "pitch": 1.008,
+   "out_hz": 276,
+   "secs": 3.8
+  },
+  "L04b": {
+   "who": "KC",
+   "file": "L04b_KC.wav",
+   "raw_hz": 230,
+   "pitch": 1.45,
+   "out_hz": 329,
+   "secs": 0.65
+  },
+  "L04c": {
+   "who": "Mir",
+   "file": "L04c_Mir.wav",
+   "raw_hz": 102,
+   "pitch": 1.87,
+   "out_hz": 178,
+   "secs": 1.06
+  },
+  "L05": {
+   "who": "Thayah",
+   "file": "L05_Thayah.wav",
+   "raw_hz": 151,
+   "pitch": 1.822,
+   "out_hz": 273,
+   "secs": 2.9
+  },
+  "L05b": {
+   "who": "Thayah",
+   "file": "L05b_Thayah.wav",
+   "raw_hz": 198,
+   "pitch": 1.391,
+   "out_hz": 286,
+   "secs": 1.18
+  },
+  "L06": {
+   "who": "Michael",
+   "file": "L06_Michael.wav",
+   "raw_hz": 258,
+   "pitch": 0.85,
+   "out_hz": 217,
+   "secs": 1.57
+  },
+  "L06b": {
+   "who": "Thayah",
+   "file": "L06b_Thayah.wav",
+   "raw_hz": 140,
+   "pitch": 1.959,
+   "out_hz": 171,
+   "secs": 2.91
+  },
+  "L07": {
+   "who": "Mir",
+   "file": "L07_Mir.wav",
+   "raw_hz": 139,
+   "pitch": 1.696,
+   "out_hz": 233,
+   "secs": 1.64
+  },
+  "L07b": {
+   "who": "KC",
+   "file": "L07b_KC.wav",
+   "raw_hz": 261,
+   "pitch": 1.45,
+   "out_hz": 381,
+   "secs": 1.78
+  },
+  "L07c": {
+   "who": "Michael",
+   "file": "L07c_Michael.wav",
+   "raw_hz": 185,
+   "pitch": 1.137,
+   "out_hz": 207,
+   "secs": 1.57
+  },
+  "L08": {
+   "who": "Mir",
+   "file": "L08_Mir.wav",
+   "raw_hz": 176,
+   "pitch": 1.337,
+   "out_hz": 235,
+   "secs": 1.65
+  },
+  "L08b": {
+   "who": "Thayah",
+   "file": "L08b_Thayah.wav",
+   "raw_hz": 109,
+   "pitch": 2.1,
+   "out_hz": 180,
+   "secs": 1.49
+  },
+  "L09": {
+   "who": "Thayah",
+   "file": "L09_Thayah.wav",
+   "raw_hz": 211,
+   "pitch": 1.306,
+   "out_hz": 270,
+   "secs": 3.3
+  },
+  "L10": {
+   "who": "Michael",
+   "file": "L10_Michael.wav",
+   "raw_hz": 264,
+   "pitch": 0.85,
+   "out_hz": 226,
+   "secs": 2.23
+  },
+  "L10b": {
+   "who": "Mir",
+   "file": "L10b_Mir.wav",
+   "raw_hz": 267,
+   "pitch": 1.0,
+   "out_hz": 264,
+   "secs": 2.08
+  },
+  "L10c": {
+   "who": "KC",
+   "file": "L10c_KC.wav",
+   "raw_hz": 140,
+   "pitch": 1.45,
+   "out_hz": 205,
+   "secs": 1.71
+  },
+  "L11": {
+   "who": "KC",
+   "file": "L11_KC.wav",
+   "raw_hz": 158,
+   "pitch": 1.45,
+   "out_hz": 224,
+   "secs": 3.24
+  },
+  "L11b": {
+   "who": "Campus Officer",
+   "file": "L11b_CampusOfficer.wav",
+   "raw_hz": 176,
+   "pitch": 0.9,
+   "out_hz": 163,
+   "secs": 3.77
+  },
+  "L11c": {
+   "who": "Thayah",
+   "file": "L11c_Thayah.wav",
+   "raw_hz": 194,
+   "pitch": 1.421,
+   "out_hz": 264,
+   "secs": 1.68
+  },
+  "L12": {
+   "who": "Mir",
+   "file": "L12_Mir.wav",
+   "raw_hz": 155,
+   "pitch": 1.524,
+   "out_hz": 229,
+   "secs": 2.09
+  },
+  "L12b": {
+   "who": "Michael",
+   "file": "L12b_Michael.wav",
+   "raw_hz": 231,
+   "pitch": 0.91,
+   "out_hz": 212,
+   "secs": 3.06
+  },
+  "L13": {
+   "who": "Thayah",
+   "file": "L13_Thayah.wav",
+   "raw_hz": 153,
+   "pitch": 1.799,
+   "out_hz": 267,
+   "secs": 2.22
+  }
+ },
+ "total_secs": 64.66
+}

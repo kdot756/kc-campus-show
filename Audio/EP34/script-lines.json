@@ -16,6 +16,14 @@
     "zone": "Lounge"
   },
   {
+    "id": "L02b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bet! But it's pitch black out there. We'd need night vision!",
+    "action": "Michael pushes up his glasses, thinking out loud; Mir grins.",
+    "zone": "Lounge"
+  },
+  {
     "id": "L03",
     "speaker": "Mir",
     "vo": false,

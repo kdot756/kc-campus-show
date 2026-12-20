@@ -1,0 +1,186 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "My roommate brought home free ugly sweaters from the North Pole—and they turned my friends into whatever was stitched on the front!",
+    "action": "FRAME 0 POSTER: a ten-foot yeti in a Christmas sweater fills the dorm hallway, roaring. In front of it a reindeer Michael gallops at the camera, pulling a mail cart with KC and a snowman Mir hanging on.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L02",
+    "speaker": "Caldie",
+    "vo": false,
+    "text": "Ugly sweater party starts now, fellas! Ugliest sweater wins, and I do NOT lose!",
+    "action": "Tree lights, music, cookies on the table. Caldie spins in wearing a candy cane sweater.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L02b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I brought a whole bag, gang! Knitted them for Mrs. Claus myself!",
+    "action": "Wayne dumps a glowing red sack. Sweaters fly out and land on Michael and Mir.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L03",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro, mine's already got a loose thread.",
+    "action": "PLANT: close-up of a thread hanging off the sleeve of his reindeer sweater. He reaches for it.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L03b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Don't pull it! One pull and the whole thing's gone!",
+    "action": "Wayne slaps his hand away. PLANT: the same loose thread hangs from Wayne's own sleeve.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "You got the reindeer? That's perfect for you, Urkel!",
+    "action": "Mir points and laughs, wearing a snowman sweater.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L04b",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Says the snowman! Wait—why is my nose glowing?!",
+    "action": "POP: antlers burst out of his afro. His nose lights up red and flashes across the room.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L05",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "I can't feel my legs! I don't HAVE legs!",
+    "action": "POOF of snow: Mir is a snowman from the neck down, with stick arms and coal buttons.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L05b",
+    "speaker": "Caldie",
+    "vo": false,
+    "text": "I'm a whole candy cane! KC, don't put yours on!",
+    "action": "Caldie goes stiff and striped, tips over and hooks onto the curtain rod. KC throws his sweater across the room.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L06",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Wayne… what's on the front of yours?",
+    "action": "Music cuts. Everybody turns. Slow push-in on Wayne, mid-cookie, looking down at his sweater.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I.D.K. gang. Some kinda yeti?",
+    "action": "Re-hook. White fur bursts out of his collar. He grows until his head dents the ceiling. The floor shakes.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L07",
+    "speaker": "Yeti Wayne",
+    "vo": false,
+    "text": "WAYNE HUNGRY! WHERE COOKIES?!",
+    "action": "He flips the couch like a pancake and swallows the cookie plate whole. KC dives under the flying couch.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L07b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Everybody out! Grab Mir, the snow's melting!",
+    "action": "KC scoops up the snowman, unhooks Caldie with one foot, and shoves everyone out the door.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L08",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Get on the cart! Why am I so FAST?!",
+    "action": "The opening chase: Michael gallops, towing the mail cart. KC rides the back. The yeti smashes through the double doors.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L08c",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Slow down! My head's loose! My HEAD is loose!",
+    "action": "The cart hits a bump. Mir's snowman head pops off, still yelling. KC catches it one-handed and puts it back.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L09",
+    "speaker": "Terry",
+    "vo": false,
+    "text": "Nice fur, Wallie.",
+    "action": "Terry leans in his doorway with a drink as the yeti thunders past.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L09b",
+    "speaker": "Yeti Wayne",
+    "vo": false,
+    "text": "MY NAME IS WAYNE!",
+    "action": "The yeti skids to a stop and roars it in Terry's face. Terry's hat blows off. He does not blink.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L10",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Wayne's got a loose thread too! One pull and it's gone!",
+    "action": "The yeti's arm swings past in slow motion. Match cut to the loose thread from L03b.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L10b",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Hey, snowball! I ate the last cookie!",
+    "action": "KC jumps off the cart and stands alone in the hallway, waving the empty plate. The yeti charges.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Business one-oh-one—every bad deal's got a loose thread! Michael, RUN!",
+    "action": "Hush. KC slides between its legs, grabs the thread and hooks it on the cart. Michael bolts. The sweater unravels row by row and the yeti spins like a top, shrinking with every row. Hit-stop: Wayne lands on his butt in his orange tee.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L11b",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "Yo… why is it cold in here? And who ate my cookies?",
+    "action": "Yarn drifts down around him. One tuft of white fur is still on his head.",
+    "zone": "Hallway"
+  },
+  {
+    "id": "L12",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "I got my legs back! I'm never skipping leg day again! Nobody touch that bag!",
+    "action": "KC yanks the last threads. Antlers, snow and stripes pop off in three quick puffs. Mir hugs both knees.",
+    "zone": "Lounge"
+  },
+  {
+    "id": "L12b",
+    "speaker": "Terry",
+    "vo": false,
+    "text": "Free sweater. What's a T-Rex?",
+    "action": "TWIST: Terry walks in already wearing one. Everybody freezes. A huge toothy shadow rises over the squad, and they run at the camera in the same framing as the opening shot.",
+    "zone": "Lounge"
+  }
+]

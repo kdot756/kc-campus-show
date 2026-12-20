@@ -1,0 +1,150 @@
+{
+ "script": "ep39_never_regift_on_christmas_day_KC.md",
+ "lines": {
+  "L01": {
+   "who": "KC",
+   "file": "L01_KC_VO.wav",
+   "raw_hz": 133,
+   "pitch": 1.45,
+   "out_hz": 185,
+   "secs": 6.37
+  },
+  "L02": {
+   "who": "Mr. M",
+   "file": "L02_MrM.wav",
+   "raw_hz": 150,
+   "pitch": 1.24,
+   "out_hz": 186,
+   "secs": 7.96
+  },
+  "L03": {
+   "who": "Terry",
+   "file": "L03_Terry.wav",
+   "raw_hz": 138,
+   "pitch": 2.0,
+   "out_hz": 273,
+   "secs": 3.64
+  },
+  "L04": {
+   "who": "Wayne",
+   "file": "L04_Wayne.wav",
+   "raw_hz": 176,
+   "pitch": 1.264,
+   "out_hz": 224,
+   "secs": 3.24
+  },
+  "L04b": {
+   "who": "Michael",
+   "file": "L04b_Michael.wav",
+   "raw_hz": 221,
+   "pitch": 0.949,
+   "out_hz": 214,
+   "secs": 2.5
+  },
+  "L05": {
+   "who": "Mir",
+   "file": "L05_Mir.wav",
+   "raw_hz": 169,
+   "pitch": 1.396,
+   "out_hz": 231,
+   "secs": 5.94
+  },
+  "L05b": {
+   "who": "Wayne",
+   "file": "L05b_Wayne.wav",
+   "raw_hz": 151,
+   "pitch": 1.264,
+   "out_hz": 190,
+   "secs": 1.27
+  },
+  "L06": {
+   "who": "Mir",
+   "file": "L06_Mir.wav",
+   "raw_hz": 245,
+   "pitch": 1.0,
+   "out_hz": 255,
+   "secs": 2.26
+  },
+  "L06b": {
+   "who": "Michael",
+   "file": "L06b_Michael.wav",
+   "raw_hz": 188,
+   "pitch": 1.12,
+   "out_hz": 209,
+   "secs": 3.74
+  },
+  "L07": {
+   "who": "Terry",
+   "file": "L07_Terry.wav",
+   "raw_hz": 132,
+   "pitch": 2.0,
+   "out_hz": 253,
+   "secs": 2.27
+  },
+  "L08": {
+   "who": "Wayne",
+   "file": "L08_Wayne.wav",
+   "raw_hz": 131,
+   "pitch": 1.264,
+   "out_hz": 166,
+   "secs": 3.34
+  },
+  "L08b": {
+   "who": "Pip",
+   "file": "L08b_Pip.wav",
+   "raw_hz": 205,
+   "pitch": 1.511,
+   "out_hz": 308,
+   "secs": 5.38
+  },
+  "L09": {
+   "who": "Dean Vance",
+   "file": "L09_DeanVance_VO.wav",
+   "raw_hz": 186,
+   "pitch": 0.78,
+   "out_hz": 150,
+   "secs": 3.59
+  },
+  "L10": {
+   "who": "Mir",
+   "file": "L10_Mir.wav",
+   "raw_hz": 211,
+   "pitch": 1.116,
+   "out_hz": 238,
+   "secs": 2.19
+  },
+  "L10b": {
+   "who": "KC",
+   "file": "L10b_KC.wav",
+   "raw_hz": 184,
+   "pitch": 1.45,
+   "out_hz": 276,
+   "secs": 1.32
+  },
+  "L11": {
+   "who": "KC",
+   "file": "L11_KC.wav",
+   "raw_hz": 179,
+   "pitch": 1.45,
+   "out_hz": 264,
+   "secs": 3.2
+  },
+  "L12": {
+   "who": "KC",
+   "file": "L12_KC.wav",
+   "raw_hz": 168,
+   "pitch": 1.45,
+   "out_hz": 240,
+   "secs": 2.19
+  },
+  "L12b": {
+   "who": "Mr. M",
+   "file": "L12b_MrM.wav",
+   "raw_hz": 183,
+   "pitch": 1.015,
+   "out_hz": 186,
+   "secs": 2.79
+  }
+ },
+ "total_secs": 63.19
+}

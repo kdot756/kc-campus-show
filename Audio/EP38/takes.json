@@ -1,0 +1,88 @@
+{
+ "flow_id": "tz2sX9SeCpM2b3jF9bQD",
+ "voice": "Adam pNInz6obpgDQGcFmaJgB (stock)",
+ "note": "ElevenLabs connector, 1 take per line, 2026-12-13 (Kendal: 'Yes, record them'). Models per character as in sources.json.",
+ "sessions": {
+  "L01": [
+   "KC",
+   "b4JHtotbkV5jvtENXMtX"
+  ],
+  "L02": [
+   "Wayne",
+   "VW5gVMN5qL1vU7iqLSnM"
+  ],
+  "L03": [
+   "Santa",
+   "q9oU2Rn3aIV6LW7584sg"
+  ],
+  "L04a": [
+   "KC",
+   "ou04T1J693O7N3ly9gBU"
+  ],
+  "L04b": [
+   "Mir",
+   "si84XBe9zyz85PguR5Qu"
+  ],
+  "L05": [
+   "Michael",
+   "18kqXqtgZQ0ZX1INmHG8"
+  ],
+  "L06": [
+   "Santa",
+   "SWRuS8K3QQExkNQgOvy1"
+  ],
+  "L06a": [
+   "KC",
+   "5fw3o48UdMFoWeX9wJrC",
+   "retake b (first take CmVBeRvuBJQB0GRZ4Jbi = L06a_a.mp3 came out 345 Hz, too squeaky; take c ehbolgSnOMoZFaWRRKvN 366 Hz)"
+  ],
+  "L07": [
+   "Caldie",
+   "bRdFzrzZxZuNyVGw6HpZ"
+  ],
+  "L07a": [
+   "Mir",
+   "OzodN4jVsWUt0vlkFGXV"
+  ],
+  "L11": [
+   "Dean Vance",
+   "zzKeHDS8SEJUqnecvmKQ",
+   "2026-12-15 re-record: 'Why am I getting calls about a laser shootout at the North Pole?! You're all FIRED!' (Kendal: the fight is at the North Pole, not Dean's parking lot). Tempo 1.095 (was 1.15) so the locked line keeps frames 1137-1267. Old take IHVBBSem1aeHUU7LlbjM = adam/L11.mp3.v1."
+  ],
+  "L08a": [
+   "KC",
+   "glXEXPygXhfyUOB9tWHL"
+  ],
+  "L08b": [
+   "Michael",
+   "vmHqtfLv7IMPXMOJppQG"
+  ],
+  "L09": [
+   "Mrs. Claus",
+   "Hvf0li1w4xRRZ9LhvGnh"
+  ],
+  "L10a": [
+   "Wayne",
+   "iKFX2pB1RUkRf2Y75jKW"
+  ],
+  "L10b": [
+   "Terry",
+   "in0jfgWAJyZlUkNvl08U"
+  ],
+  "L12": [
+   "Wayne",
+   "wbdyHwjuOTLiT72NlsY3"
+  ]
+ },
+ "replaced_v1": {
+  "L02": [
+   "Wayne",
+   "1kEtAlcKL5AyrRAXkNZZ"
+  ],
+  "L12": [
+   "Wayne",
+   "ViJLPneh9N0Q7yX68ulB"
+  ]
+ },
+ "note_v2": "2026-12-13: re-recorded once (1 take each) after the v2.1 script lint flagged 'gang' > 2, 'Urkel' > 1 and the banned 'Yo Wayne, where's my' filler; old takes kept as adam/<ID>.mp3.v1."
+}

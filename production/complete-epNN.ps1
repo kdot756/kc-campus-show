@@ -7,7 +7,7 @@ param(
 $ErrorActionPreference='Stop'
 $Project=Split-Path $PSScriptRoot
 $Engine=Join-Path $PSScriptRoot 'blender'
-$VoicePython='/opt/kc/Youtube/_voice-lab/.venv/bin/python'
+$VoicePython=if ($env:OS -eq 'Windows_NT') { 'python' } else { '/opt/kc/Youtube/_voice-lab/.venv/bin/python' }
 $Settings=Get-Content -Raw -LiteralPath $Config | ConvertFrom-Json
 if ($Settings.episode -notmatch '^EP(\d+)$' -or [int]$Matches[1] -le 33) { throw 'This template is for future episodes EP34 onward only.' }
 $Episode=$Settings.episode

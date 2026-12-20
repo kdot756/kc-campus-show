@@ -1,0 +1,69 @@
+{
+ "episode": "INTRO_S3",
+ "fps": 30,
+ "end": 454,
+ "dialogue_gain": 1.0,
+ "beats": {},
+ "lines": [
+  {
+   "id": "L01",
+   "speaker": "Wayne",
+   "vo": false,
+   "text": "Season three, Nia's totally into me.",
+   "f0": 1,
+   "f1": 69,
+   "file": "L01_Wayne.wav",
+   "start": 0.0
+  },
+  {
+   "id": "L02",
+   "speaker": "Terry",
+   "vo": false,
+   "text": "Wayne, she's going to dinner with me Friday.",
+   "f0": 70,
+   "f1": 136,
+   "file": "L02_Terry.wav",
+   "start": 2.3
+  },
+  {
+   "id": "L03",
+   "speaker": "KC",
+   "vo": false,
+   "text": "Oop!",
+   "f0": 137,
+   "f1": 161,
+   "file": "L03_KC.wav",
+   "start": 4.533333333333333
+  },
+  {
+   "id": "L04",
+   "speaker": "KC",
+   "vo": true,
+   "text": "Meanwhile, Caldie went flame mode over Smash, Carol hired ninjas, and Michael got sucked into Fortnite.",
+   "f0": 163,
+   "f1": 309,
+   "file": "L04_KC_VO.wav",
+   "start": 5.4
+  },
+  {
+   "id": "L05",
+   "speaker": "Michael",
+   "vo": false,
+   "text": "We do not talk about Fortnite.",
+   "f0": 310,
+   "f1": 371,
+   "file": "L05_Michael.wav",
+   "start": 10.3
+  },
+  {
+   "id": "L06",
+   "speaker": "KC",
+   "vo": false,
+   "text": "Season three!",
+   "f0": 373,
+   "f1": 454,
+   "file": "L06_KC.wav",
+   "start": 12.4
+  }
+ ]
+}
