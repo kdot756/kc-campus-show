@@ -1,0 +1,142 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "GrvkIcGDtDkLm2eCWgB6",
+    "generation_id": "nbsGIYsJvV9b3bE5rhDW",
+    "seconds": 14.811429,
+    "sha256": "1c2dc21d45e9d6f82c1be7ab1702f8093046c1b78f867a6ea69a4c2604c76b5c",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "4zaq10147JlLYTxXjwEy",
+    "generation_id": "JcgapWI9fCNw7F624mBG",
+    "seconds": 20.035918,
+    "sha256": "4b42f02993e59944e116a23f9c568f3be95f32f5e0a10e38872d3e4320eaaee3",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "M1MfmAw9NnBXQMpngGTk",
+    "generation_id": "9axpXUwgp061ogGAMCf2",
+    "seconds": 7.079184,
+    "sha256": "220ac1114e35d31ba871ec5d2fe71702d8425f4f1191f2231d707a76c5aaaec8",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "WA53JXsFwjHDCvXKTqR4",
+    "generation_id": "Fcu3hFfFnZ2CAmsjbVf7",
+    "seconds": 56.267755,
+    "sha256": "6716bd58e6d3f7f5034b428daae1c42f52da1581c4a2c92a55537056f51a6f3f",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "J4BeXofLsajkbd2T5vIB",
+    "generation_id": "eMxDhBZrBV1t2TEBehw0",
+    "seconds": 24.659592,
+    "sha256": "d01b7a335d9d12b704de91c7464c30a686daf4a3f38c204c0d375ed1752a18c6",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Nia",
+    "file": "adam/Nia.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "I906EtR5i7ygoPgyQOKl",
+    "generation_id": "G8aaTnHpyhGmHehxy0uq",
+    "seconds": 10.840816,
+    "sha256": "8aef4cdbd6ca684c2b6de81011deae91f9b80372ad2232c5d091f6c071eee0c6",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "cJqakBRfgvO0KBQA4emq",
+    "generation_id": "Q03mcumPivb4Dkmzy7Xt",
+    "seconds": 14.811429,
+    "sha256": "a18129cddd391213c23131cd53cc11351363acd19db09c2d94069b25670c9f8b",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/DeanVance.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "BJYJNE9M2Kfmv4E5TnkF",
+    "generation_id": "jJODGv3TZpFdEyysMB8x",
+    "seconds": 6.922449,
+    "sha256": "e77e416a77195d785ec14b7eccffb359259dc7eccf8eeeee6e6be94ec54426cb",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "reaction",
+    "file": "adam/reaction_scream.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "hIZBpWj6J74vMHW48akj",
+    "generation_id": "afM2UfCf0CheJBjZ4xWX",
+    "sha256": "731c381d242d20d1f2af96b760012d2147409cc4853a13c618c20b9936c4540c",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "reaction",
+    "file": "adam/reaction_laugh.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "9auKOYQteDDsEKQjmLOn",
+    "generation_id": "V4bmJi7UH7PcjzaJSQfm",
+    "sha256": "46b99136d89cf9e734e825ff5ab7dbeb13cac84ad9950f0e6467d0275ff1a181",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "reaction",
+    "file": "adam/reaction_chuckle.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "PO9z0OVSSvvZb0HbqL32",
+    "generation_id": "G0FdFcDzlXAO1bFciZcZ",
+    "sha256": "205867df07cee0cf3ef44b4faef4ea0ca90b8a80732b59091829e196decfed74",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "reaction",
+    "file": "adam/reaction_groan.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "1MJg3UzEgNDgJWzf0piK",
+    "generation_id": "6RNtsT4QTBq6hoVc7IOi",
+    "sha256": "f7a17a55e6c3d868efb29af247170b4cdf70529dfccac22a994fadd2154d9027",
+    "provider": "ElevenLabs"
+  }
+]

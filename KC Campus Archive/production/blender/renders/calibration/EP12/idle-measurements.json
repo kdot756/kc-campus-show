@@ -1,0 +1,174 @@
+{
+  "runs": [
+    {
+      "actor": "KC",
+      "kind": "idle",
+      "f0": 133,
+      "f1": 193,
+      "length": 61,
+      "line_id": "L02",
+      "camera": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome"
+    },
+    {
+      "actor": "KC",
+      "kind": "idle",
+      "f0": 199,
+      "f1": 277,
+      "length": 79,
+      "line_id": "L02",
+      "camera": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome"
+    },
+    {
+      "actor": "KC",
+      "kind": "idle",
+      "f0": 805,
+      "f1": 861,
+      "length": 57,
+      "line_id": "L07",
+      "camera": "CAM_OTS_14 \u00b7 L07b \u00b7 Mir freezes"
+    },
+    {
+      "actor": "KC",
+      "kind": "idle",
+      "f0": 1038,
+      "f1": 1069,
+      "length": 32,
+      "line_id": "L09",
+      "camera": "CAM_OTS_18 \u00b7 L09 \u00b7 KC calls Mir out"
+    },
+    {
+      "actor": "KC",
+      "kind": "idle",
+      "f0": 1181,
+      "f1": 1212,
+      "length": 32,
+      "line_id": "L10",
+      "camera": "CAM_TRACK_20 \u00b7 L10 \u00b7 Mir backs up with the smoking remote"
+    },
+    {
+      "actor": "KC",
+      "kind": "idle",
+      "f0": 2064,
+      "f1": 2122,
+      "length": 59,
+      "line_id": "L18",
+      "camera": "CAM_OTS_36 \u00b7 L18 \u00b7 Dean checks his watch"
+    },
+    {
+      "actor": "Mir",
+      "kind": "idle",
+      "f0": 162,
+      "f1": 200,
+      "length": 39,
+      "line_id": "L02",
+      "camera": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome"
+    },
+    {
+      "actor": "Mir",
+      "kind": "idle",
+      "f0": 270,
+      "f1": 330,
+      "length": 61,
+      "line_id": "L03",
+      "camera": "CAM_OTS_05 \u00b7 L03 \u00b7 Throw the spare shovel"
+    },
+    {
+      "actor": "Mir",
+      "kind": "idle",
+      "f0": 364,
+      "f1": 449,
+      "length": 86,
+      "line_id": "L04",
+      "camera": "CAM_WIDE_06 \u00b7 L04 \u00b7 Mir shows off the heat drone"
+    },
+    {
+      "actor": "Mir",
+      "kind": "idle",
+      "f0": 805,
+      "f1": 861,
+      "length": 57,
+      "line_id": "L07",
+      "camera": "CAM_OTS_14 \u00b7 L07b \u00b7 Mir freezes"
+    },
+    {
+      "actor": "Mir",
+      "kind": "idle",
+      "f0": 1497,
+      "f1": 1546,
+      "length": 50,
+      "line_id": "L12",
+      "camera": "CAM_WIDE_25 \u00b7 L12b \u00b7 Wayne gestures at the snow-packed doors"
+    },
+    {
+      "actor": "Mir",
+      "kind": "idle",
+      "f0": 1956,
+      "f1": 2004,
+      "length": 49,
+      "line_id": "L17",
+      "camera": "CAM_WIDE_34 \u00b7 L17 \u00b7 Sunny steps and a clean catch"
+    },
+    {
+      "actor": "Mir",
+      "kind": "idle",
+      "f0": 2108,
+      "f1": 2163,
+      "length": 56,
+      "line_id": "L18",
+      "camera": "CAM_WIDE_37 \u00b7 L18b \u00b7 Dean heads into the lobby"
+    },
+    {
+      "actor": "Michael",
+      "kind": "idle",
+      "f0": 495,
+      "f1": 536,
+      "length": 42,
+      "line_id": "L05",
+      "camera": "CAM_ECU_08 \u00b7 L05 \u00b7 Michael clocks the violation"
+    },
+    {
+      "actor": "Michael",
+      "kind": "idle",
+      "f0": 574,
+      "f1": 642,
+      "length": 69,
+      "line_id": "L05",
+      "camera": "CAM_OTS_09 \u00b7 L05b \u00b7 The blue RA Code book"
+    },
+    {
+      "actor": "Wayne",
+      "kind": "idle",
+      "f0": 1454,
+      "f1": 1495,
+      "length": 42,
+      "line_id": "L12",
+      "camera": "CAM_OTS_24 \u00b7 L12 \u00b7 The 1974 Blizzard Dome"
+    }
+  ],
+  "thresholds": {
+    "still_frames": 30,
+    "arms_frames": 12,
+    "arm_raise_deg": 45,
+    "symmetry_deg": 15,
+    "facing_deg": 20
+  },
+  "issues": [
+    "idle: KC 133-193",
+    "idle: KC 199-277",
+    "idle: KC 805-861",
+    "idle: KC 1038-1069",
+    "idle: KC 1181-1212",
+    "idle: KC 2064-2122",
+    "idle: Mir 162-200",
+    "idle: Mir 270-330",
+    "idle: Mir 364-449",
+    "idle: Mir 805-861",
+    "idle: Mir 1497-1546",
+    "idle: Mir 1956-2004",
+    "idle: Mir 2108-2163",
+    "idle: Michael 495-536",
+    "idle: Michael 574-642",
+    "idle: Wayne 1454-1495"
+  ],
+  "passed": false
+}

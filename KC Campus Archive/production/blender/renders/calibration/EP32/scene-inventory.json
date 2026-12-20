@@ -1,0 +1,7226 @@
+[
+  {
+    "name": "Lobby floor",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby rear wall",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby ceiling",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby side wall",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby dado",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby side wall.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby dado.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rear dado",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Toy drive banner",
+    "type": "FONT",
+    "actor": null,
+    "text": "CAMPUS TOY DRIVE",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall plaque",
+    "type": "FONT",
+    "actor": null,
+    "text": "MILLER HALL  /  OAKRIDGE STATE",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fir trunk",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.021",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.022",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.023",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.024",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.025",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.026",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.027",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden tree topper",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrapped donation",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Gift ribbon",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrapped donation.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Gift ribbon.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrapped donation.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Gift ribbon.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrapped donation.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Gift ribbon.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrapped donation.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Gift ribbon.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrapped donation.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Gift ribbon.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Donation table top",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Donation table leg",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Donation table leg.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Donation table leg.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Donation table leg.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Toy bin base",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Toy bin side",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Toy bin side.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Toy bin end",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Toy bin end.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Toy bin label",
+    "type": "FONT",
+    "actor": null,
+    "text": "DONATIONS",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Door jamb",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Open entry door",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Door jamb.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Open entry door.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby soft warm key",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby ceiling fill",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Portal rim",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bell pickup warm face key",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snowy front lot",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Campus residence building",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Campus residence building.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm residence window.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fir trunk.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.028",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.029",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.030",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.031",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.032",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.033",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.034",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.035",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.036",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.037",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.038",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.039",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.040",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.041",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.042",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.043",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.044",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.045",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.046",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.047",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.048",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.049",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.050",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.051",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.052",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.053",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.054",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.055",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden tree topper.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fir trunk.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Layered Christmas fir.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.056",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.057",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.058",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.059",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.060",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.061",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.062",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.063",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.064",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.065",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.066",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.067",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.068",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.069",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.070",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.071",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.072",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.073",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.074",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.075",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.076",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.077",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.078",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.079",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.080",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.081",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.082",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm tree lights.083",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden tree topper.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall front brick wing",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller front blue window",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller front blue window.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall front brick wing.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller front blue window.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller front blue window.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entry lintel",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall exterior name",
+    "type": "FONT",
+    "actor": null,
+    "text": "MILLER HALL",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mr M navy sedan",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan body",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan cabin",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan windshield",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan tire",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan tire.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan tire.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan tire.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan headlight",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sedan headlight.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow lot warm key",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Root",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegR",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegRMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegL",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegLMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Torso",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_TorsoMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link0",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link1",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link2",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link3",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link4",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link5",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link6",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link7",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link8",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link9",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link10",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link11",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link12",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link13",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link14",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link15",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmR",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmRMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HandR",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmL",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmLMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HandL",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Head",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HeadMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_FaceEyes",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_FaceMouth",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HairCap",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HairBack",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Root",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegR",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegRMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegL",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegLMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Torso",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_TorsoMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmR",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmRMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HandR",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmL",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmLMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HandL",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Head",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HeadMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_FaceEyes",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_FaceMouth",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HairCap",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HairBack",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc0",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc1",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc2",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc3",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc4",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc5",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc6",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc7",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc8",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc9",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc10",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc11",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc12",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc13",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc14",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc15",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc16",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc17",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc18",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc19",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc20",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc21",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LocBun",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Root",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegR",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegRMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegL",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegLMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Torso",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_TorsoMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmR",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmRMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_HandR",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmL",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmLMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_HandL",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Head",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_HeadMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_FaceEyes",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_FaceMouth",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Afro",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff0",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff2",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff3",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff4",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff5",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff6",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff7",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff8",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff9",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff10",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff11",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlT-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlB-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlO-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlI-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlLens-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlArm-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlT1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlB1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlO1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlI1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlLens1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlArm1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlBridge",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Root",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegR",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegRMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegL",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegLMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Torso",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_TorsoMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Lan-1",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Lan1",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Badge",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmR",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmRMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HandR",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmL",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmLMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HandL",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Head",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HeadMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_FaceEyes",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_FaceMouth",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HairCap",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HairBack",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc0",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc1",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc2",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc3",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc4",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc5",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc6",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc7",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc8",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc9",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc10",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc11",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc12",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc13",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc14",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc15",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc16",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc17",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc18",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc19",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc20",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc21",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LocBun",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_Root",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_LegR",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_LegRMesh",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_LegL",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_LegLMesh",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_Torso",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_TorsoMesh",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_ArmR",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_ArmRMesh",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_HandR",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_ArmL",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_ArmLMesh",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_HandL",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_Head",
+    "type": "EMPTY",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_HeadMesh",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_FaceEyes",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie_FaceMouth",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided hair cap",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 00",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.001",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.002",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.003",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.004",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.005",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.006",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 01",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.007",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.008",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.009",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.010",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.011",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.012",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.013",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.001",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 02",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.002",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.002",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.014",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.015",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.016",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.017",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.018",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.019",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.020",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.002",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 03",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.003",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.003",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.021",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.022",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.023",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.024",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.025",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.026",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.027",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.003",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 04",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.004",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.004",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.028",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.029",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.030",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.031",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.032",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.033",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.034",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.004",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 05",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.005",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.005",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.035",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.036",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.037",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.038",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.039",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.040",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.041",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.005",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 06",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.006",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.006",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.042",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.043",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.044",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.045",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.046",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.047",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.048",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.006",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 07",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.007",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.007",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.049",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.050",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.051",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.052",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.053",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.054",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.055",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.007",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 08",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.008",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.008",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.056",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.057",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.058",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.059",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.060",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.061",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.062",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.008",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 09",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.009",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.009",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.063",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.064",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.065",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.066",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.067",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.068",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.069",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.009",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie braid swing 10",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Braided plait main.010",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fine plait highlight.010",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.070",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.071",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.072",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.073",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.074",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.075",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Raised braid knit.076",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Small cuff on braid.010",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Relaxed hoodie folded hood",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Anime cel pocket patch",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Illustration cell registration corner",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Illustration cell registration corner.001",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Illustration cell registration corner.002",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie animator hoodie print",
+    "type": "FONT",
+    "actor": null,
+    "text": "KEYFRAME",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Hoodie ivory drawstring",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Hoodie ivory drawstring.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Kangaroo pocket seam",
+    "type": "MESH",
+    "actor": "Caldie",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_Root",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LegR",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LegRMesh",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LegL",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LegLMesh",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_Torso",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_TorsoMesh",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_ArmR",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_ArmRMesh",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_HandR",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_ArmL",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_ArmLMesh",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_HandL",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_Head",
+    "type": "EMPTY",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_HeadMesh",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_FaceEyes",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_FaceMouth",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_HairCap",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_HairBack",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp0",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp1",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp2",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp3",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp4",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp5",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp6",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp7",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp8",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp9",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp10",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp11",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp12",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_LocUp13",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry_Headband",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_Root",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_LegR",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_LegRMesh",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_LegL",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_LegLMesh",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_Torso",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_TorsoMesh",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_ArmR",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_ArmRMesh",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_HandR",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_ArmL",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_ArmLMesh",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_HandL",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_Head",
+    "type": "EMPTY",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_HeadMesh",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_FaceEyes",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_FaceMouth",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_HairCap",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_HairBack",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_Temple-1",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrM_Temple1",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_Root",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_LegR",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_LegRMesh",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_LegL",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_LegLMesh",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_Torso",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_TorsoMesh",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_ArmR",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_ArmRMesh",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_HandR",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_ArmL",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_ArmLMesh",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_HandL",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_Head",
+    "type": "EMPTY",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_HeadMesh",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_FaceEyes",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_FaceMouth",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlT-1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlB-1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlO-1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlI-1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlLens-1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlArm-1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlT1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlB1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlO1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlI1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlLens1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlArm1",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "MrsClaus_GlBridge",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Silver hair cap",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Silver bun",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Coat fur hem",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Coat fur placket",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Coat belt front",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Coat buckle",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_Root",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_LegR",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_LegRMesh",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_LegL",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_LegLMesh",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_Torso",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_TorsoMesh",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_ArmR",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_ArmRMesh",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_HandR",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_ArmL",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_ArmLMesh",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_HandL",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_Head",
+    "type": "EMPTY",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_HeadMesh",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_FaceEyes",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_FaceMouth",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_HairCap",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentA_HairBack",
+    "type": "MESH",
+    "actor": "StudentA",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Root",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_LegR",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_LegRMesh",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_LegL",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_LegLMesh",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Torso",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_TorsoMesh",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_ArmR",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_ArmRMesh",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_HandR",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_ArmL",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_ArmLMesh",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_HandL",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Head",
+    "type": "EMPTY",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_HeadMesh",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_FaceEyes",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_FaceMouth",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_HairCap",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_HairBack",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft0",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft1",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft2",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft3",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft4",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft5",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft6",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft7",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Tuft8",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "StudentB_Fringe",
+    "type": "MESH",
+    "actor": "StudentB",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne stolen peppermint",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne stolen peppermint hook",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne stolen peppermint red stripe",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne stolen peppermint red stripe.001",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne stolen peppermint red stripe.002",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne stolen peppermint red stripe.003",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne photo phone",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne photo phone case",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne photo phone screen",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne pocketed phone",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne pocketed phone case",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne pocketed phone screen",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden Wish Bell",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden Wish Bell body",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden Wish Bell lip",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden Wish Bell handle",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Golden Wish Bell clapper",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir scanner",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir scanner case",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir scanner screen",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael RA Code",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael RA Code pages",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael RA Code cover",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael RA Code cover.001",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law 800 pages",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law 800 pages pages",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law 800 pages cover",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law 800 pages cover.001",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mr M coffee",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mr M coffee cup",
+    "type": "MESH",
+    "actor": "MrM",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mrs Claus peppermint staff",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mrs Claus peppermint staff crook",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mrs Claus peppermint staff stripe",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mrs Claus peppermint staff stripe.001",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mrs Claus peppermint staff stripe.002",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mrs Claus peppermint staff stripe.003",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mrs Claus peppermint staff stripe.004",
+    "type": "MESH",
+    "actor": "MrsClaus",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry tape",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Terry tape roll",
+    "type": "MESH",
+    "actor": "Terry",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie missing candy bag",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie missing candy bag peppermint bag",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie missing candy bag candy in bag",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie missing candy bag candy in bag.001",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Caldie missing candy bag candy in bag.002",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mr M car keys",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mr M car keys ring",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mr M car keys key shaft",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mr M car keys key tooth",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC received car keys",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC received car keys ring",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC received car keys key shaft",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC received car keys key tooth",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Flying car keys",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Flying car keys ring",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Flying car keys key shaft",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Flying car keys key tooth",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_01 \u00b7 L01 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_02 \u00b7 L01 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_03 \u00b7 L01 3",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_04 \u00b7 L02 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_05 \u00b7 L02 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_06 \u00b7 L03 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_07 \u00b7 L03 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_08 \u00b7 L04 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_09 \u00b7 L04 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_10 \u00b7 L05 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_11 \u00b7 L05 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_12 \u00b7 L06a 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_13 \u00b7 L06a 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_14 \u00b7 L06b 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_15 \u00b7 L07 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_16 \u00b7 L08 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_17 \u00b7 L08 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_18 \u00b7 L09 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_19 \u00b7 L09 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_20 \u00b7 L10 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_21 \u00b7 L10 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_22 \u00b7 L10 3",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_23 \u00b7 L11 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_24 \u00b7 L11 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_25 \u00b7 L12 1",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_26 \u00b7 L12 2",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_0_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 0_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_1_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 1_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_2_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 2_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_3_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 3_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_4_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 4_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_5_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 5_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_6_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 6_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_7_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 7_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_8_0",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 8_0",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_9_1",
+    "type": "FONT",
+    "actor": null,
+    "text": "WISH BELL  /  RING 1",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 9_1",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_10_1",
+    "type": "FONT",
+    "actor": null,
+    "text": "WISH BELL  /  RING 1",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 10_1",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_11_1",
+    "type": "FONT",
+    "actor": null,
+    "text": "WISH BELL  /  RING 1",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 11_1",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_12_1",
+    "type": "FONT",
+    "actor": null,
+    "text": "WISH BELL  /  RING 1",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 12_1",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_13_1",
+    "type": "FONT",
+    "actor": null,
+    "text": "WISH BELL  /  RING 1",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 13_1",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_14_1",
+    "type": "FONT",
+    "actor": null,
+    "text": "WISH BELL  /  RING 1",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 14_1",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_15_2",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 15_2",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_16_2",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 16_2",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_17_2",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 17_2",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_18_2",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 18_2",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_19_2",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 19_2",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_20_2",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 20_2",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_21_2",
+    "type": "FONT",
+    "actor": null,
+    "text": "BLIZZARD PORTAL OPEN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 21_2",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_22_3",
+    "type": "FONT",
+    "actor": null,
+    "text": "NORTH POLE EXPRESS",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 22_3",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_23_3",
+    "type": "FONT",
+    "actor": null,
+    "text": "NORTH POLE EXPRESS",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 23_3",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_24_4",
+    "type": "FONT",
+    "actor": null,
+    "text": "COOKIE DEBT  $200",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 24_4",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "STAKES_LABEL_25_4",
+    "type": "FONT",
+    "actor": null,
+    "text": "COOKIE DEBT  $200",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stakes backing 25_4",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "North Pole portal ring",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.021",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.022",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.023",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.024",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.025",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.026",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.027",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.028",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.029",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.030",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.031",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.032",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.033",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.034",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.035",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.036",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.037",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.038",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.039",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.040",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.041",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.042",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.043",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.044",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.045",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.046",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Candy cane portal segment.047",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.021",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.022",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.023",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.024",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.025",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.026",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.027",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.028",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.029",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.030",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.031",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.032",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.033",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.034",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.035",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.036",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.037",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.038",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.039",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.040",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.041",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.042",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.043",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.044",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.045",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.046",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.047",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.048",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.049",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.050",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.051",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.052",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.053",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.054",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.055",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.056",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.057",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.058",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.059",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.060",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.061",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.062",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.063",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.064",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.065",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.066",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.067",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.068",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.069",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.070",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.071",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.072",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.073",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.074",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.075",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.076",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.077",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.078",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.079",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.080",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.081",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.082",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.083",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blizzard snow.084",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  }
+]

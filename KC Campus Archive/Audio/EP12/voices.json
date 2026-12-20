@@ -1,0 +1,50 @@
+{
+  "service": "ElevenLabs",
+  "voice": "Adam",
+  "voiceID": "pNInz6obpgDQGcFmaJgB",
+  "flow": "VSpRYNjeMwEc8D37ZJEA",
+  "takes": [
+    {
+      "who": "KC",
+      "file": "adam/KC.mp3",
+      "id": "89q5oFpMmGug7Z9DQ7tg",
+      "session": "FptIjtzf5cCXtBzVy7OO",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "who": "Mir",
+      "file": "adam/Mir.mp3",
+      "id": "b5RDMqPAq5HhuXF9swT8",
+      "session": "UdkV9puNf47RmHIS8DOQ",
+      "model": "eleven_v3"
+    },
+    {
+      "who": "Michael",
+      "file": "adam/Michael.mp3",
+      "id": "M2gSHywWwcP31kJ2gRsm",
+      "session": "4vA85auwCcau0Q6hzrLh",
+      "model": "eleven_v3"
+    },
+    {
+      "who": "Chloe",
+      "file": "adam/Chloe.mp3",
+      "id": "fyTNZVAtIciKQUbTQVqK",
+      "session": "KTSKweANOFrAylcnsfrx",
+      "model": "eleven_v3"
+    },
+    {
+      "who": "Wayne",
+      "file": "adam/Wayne.mp3",
+      "id": "jpcYRqzGFHmXwNUF7Obj",
+      "session": "F9Fv3lVWTxnH49FrkUnh",
+      "model": "eleven_multilingual_v2"
+    },
+    {
+      "who": "Dean Vance",
+      "file": "adam/Dean.mp3",
+      "id": "cHYDpye7zXwkEyVRq3T6",
+      "session": "saYjzo0ShiUDzynK6VOa",
+      "model": "eleven_v3"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "fps": 30,
+  "duration": 81.73333333333333,
+  "lines": [
+    {
+      "id": "L01",
+      "file": "L01_KC_VO.wav",
+      "start": 0.1,
+      "end": 4.4834
+    },
+    {
+      "id": "L02",
+      "file": "L02_KC_VO.wav",
+      "start": 5.2434,
+      "end": 10.1005
+    },
+    {
+      "id": "L03",
+      "file": "L03_Terry.wav",
+      "start": 10.2405,
+      "end": 13.8618
+    },
+    {
+      "id": "L04",
+      "file": "L04_Michael.wav",
+      "start": 13.9618,
+      "end": 19.3658
+    },
+    {
+      "id": "L05",
+      "file": "L05_Mir.wav",
+      "start": 19.5058,
+      "end": 23.1496
+    },
+    {
+      "id": "L06",
+      "file": "L06_Michael.wav",
+      "start": 23.2696,
+      "end": 27.0555
+    },
+    {
+      "id": "L07",
+      "file": "L07_KC_VO.wav",
+      "start": 29.4329,
+      "end": 32.0866
+    },
+    {
+      "id": "L08",
+      "file": "L08_Terry.wav",
+      "start": 32.2666,
+      "end": 34.7789
+    },
+    {
+      "id": "L09",
+      "file": "L09_KC_VO.wav",
+      "start": 38.2389,
+      "end": 41.95
+    },
+    {
+      "id": "L10",
+      "file": "L10_Wayne.wav",
+      "start": 42.43,
+      "end": 46.1151
+    },
+    {
+      "id": "L11",
+      "file": "L11_MrM.wav",
+      "start": 46.7551,
+      "end": 54.4253
+    },
+    {
+      "id": "L12",
+      "file": "L12_DeanVance.wav",
+      "start": 55.1553,
+      "end": 59.4112
+    },
+    {
+      "id": "L13",
+      "file": "L13_Mir.wav",
+      "start": 61.2526,
+      "end": 63.1946
+    },
+    {
+      "id": "L14",
+      "file": "L14_KC.wav",
+      "start": 63.3746,
+      "end": 66.5628
+    },
+    {
+      "id": "L15",
+      "file": "L15_KC_VO.wav",
+      "start": 69.9152,
+      "end": 72.8487
+    },
+    {
+      "id": "L16",
+      "file": "L16_DeanVance.wav",
+      "start": 73.2787,
+      "end": 76.7451
+    },
+    {
+      "id": "L17",
+      "file": "L17_KC_VO.wav",
+      "start": 77.4051,
+      "end": 80.6833
+    }
+  ],
+  "beats": {
+    "freeze": 3.475218,
+    "rewind": 4.583399999999999,
+    "buzz_one": 7.380524,
+    "buzz_two": 9.031938,
+    "buzz_three": 12.558132,
+    "usb": 22.347964,
+    "wave": 27.1755,
+    "hall_cut": 27.8555,
+    "tags": 29.5929,
+    "countdown": 34.7789,
+    "trip": 37.7789,
+    "red": 40.614004,
+    "wayne_walk": 42.13,
+    "wayne_out": 46.6951,
+    "mug": 49.286266,
+    "mrm_out": 55.0653,
+    "dean_in": 55.025299999999994,
+    "return_room": 59.6712,
+    "eyes_shut": 65.542576,
+    "march": 66.6128,
+    "slip": 67.5628,
+    "unplug": 68.1828,
+    "dean_door": 73.1287,
+    "dean_out": 77.32509999999999,
+    "owes": 79.634276
+  }
+}

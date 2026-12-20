@@ -1,0 +1,30 @@
+CAM_WIDE_01 · L01 1 mean display luma 0.767
+CAM_TRACK_02 · L01 2 mean display luma 0.762
+CAM_WIDE_03 · L01 3 mean display luma 0.765
+CAM_ECU_04 · L02 1 mean display luma 0.674
+CAM_TRACK_05 · L02 2 mean display luma 0.744
+CAM_ECU_06 · L03 1 mean display luma 0.679
+CAM_TRACK_07 · L03 2 mean display luma 0.730
+CAM_ECU_08 · L04 1 mean display luma 0.651
+CAM_TRACK_09 · L04 2 mean display luma 0.725
+CAM_ECU_10 · L05 1 mean display luma 0.673
+CAM_TRACK_11 · L05 2 mean display luma 0.530
+CAM_ECU_12 · L06a 1 mean display luma 0.682
+CAM_TRACK_13 · L06a 2 mean display luma 0.791
+CAM_ECU_14 · L06b 1 mean display luma 0.526
+CAM_OTS_15 · L07 1 mean display luma 0.733
+CAM_WIDE_16 · L08 1 mean display luma 0.762
+CAM_TRACK_17 · L08 2 mean display luma 0.762
+CAM_WIDE_18 · L09 1 mean display luma 0.778
+CAM_TRACK_19 · L09 2 mean display luma 0.794
+CAM_ECU_20 · L10 1 mean display luma 0.595
+CAM_TRACK_21 · L10 2 mean display luma 0.700
+CAM_ECU_22 · L10 3 mean display luma 0.585
+CAM_OTS_23 · L11 1 mean display luma 0.551
+CAM_TRACK_24 · L11 2 mean display luma 0.543
+CAM_WIDE_25 · L12 1 mean display luma 0.617
+CAM_TRACK_26 · L12 2 mean display luma 0.632
+ECU face shots 8
+Stakes states 4
+Frame 1 spectacle requires visual review.
+PASS

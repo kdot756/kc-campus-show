@@ -1,0 +1,192 @@
+{
+  "passed": true,
+  "errors": [],
+  "events": {},
+  "frames": 2037,
+  "shots": 36,
+  "sound_strips": 16,
+  "peak_visible_cast": 5,
+  "closest_root_clearance": 0.522,
+  "mir_freeze_worst": 0.0,
+  "ninja_start": {
+    "Ninja 1": [
+      -2.63,
+      1.84,
+      2.94
+    ],
+    "Ninja 2": [
+      0.05,
+      3.03,
+      2.94
+    ],
+    "Ninja 3": [
+      2.75,
+      2.65,
+      2.94
+    ]
+  },
+  "note_rest_z_range": [
+    0.534,
+    0.534
+  ],
+  "contacts": {
+    "note": [
+      {
+        "action": "held from entry",
+        "f": 136,
+        "target": "Brianna_HandR",
+        "constraint": "Brianna_HandR",
+        "grip_error": 0.06
+      },
+      {
+        "action": "release",
+        "f": 156,
+        "target": "Brianna_HandR",
+        "constraint": "Brianna_HandR"
+      },
+      {
+        "action": "KC picks up the pink slip",
+        "f": 193,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR",
+        "grip_error": 0.11041
+      },
+      {
+        "action": "release",
+        "f": 223,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR"
+      },
+      {
+        "action": "held from entry",
+        "f": 231,
+        "target": "Brianna_HandL",
+        "constraint": "Brianna_HandL",
+        "grip_error": 0.0469
+      },
+      {
+        "action": "release",
+        "f": 251,
+        "target": "Brianna_HandL",
+        "constraint": "Brianna_HandL"
+      },
+      {
+        "action": "KC holds the receipt out",
+        "f": 1356,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR.001",
+        "grip_error": 0.09983
+      },
+      {
+        "action": "release",
+        "f": 1412,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR.001"
+      },
+      {
+        "action": "Carol reads the same slip",
+        "f": 1423,
+        "target": "Carol_HandL",
+        "constraint": "Carol_HandL",
+        "grip_error": 0.05665
+      }
+    ],
+    "phone": [
+      {
+        "action": "held from entry",
+        "f": 255,
+        "target": "Carol_HandR",
+        "constraint": "Carol_HandR",
+        "grip_error": 0.04123
+      }
+    ],
+    "book": [
+      {
+        "action": "held from entry",
+        "f": 1,
+        "target": "KC_HandL",
+        "constraint": "KC_HandL",
+        "grip_error": 0.04899
+      }
+    ],
+    "bat": [
+      {
+        "action": "held from entry",
+        "f": 1,
+        "target": "Michael_HandR",
+        "constraint": "Michael_HandR",
+        "grip_error": 0.08246
+      }
+    ],
+    "football": [
+      {
+        "action": "held from entry",
+        "f": 374,
+        "target": "Terry_HandR",
+        "constraint": "Terry_HandR",
+        "grip_error": 0.06
+      }
+    ],
+    "chips": [
+      {
+        "action": "held from entry",
+        "f": 533,
+        "target": "Wayne_HandL",
+        "constraint": "Wayne_HandL",
+        "grip_error": 0.04123
+      },
+      {
+        "action": "release",
+        "f": 603,
+        "target": "Wayne_HandL",
+        "constraint": "Wayne_HandL"
+      }
+    ],
+    "gadget": [
+      {
+        "action": "held from entry",
+        "f": 136,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR",
+        "grip_error": 0.04093
+      },
+      {
+        "action": "release",
+        "f": 1104,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR"
+      }
+    ],
+    "sword1": [
+      {
+        "action": "held from entry",
+        "f": 1,
+        "target": "Ninja 1_HandR",
+        "constraint": "Ninja 1_HandR",
+        "grip_error": 0.15133
+      }
+    ],
+    "sword2": [
+      {
+        "action": "held from entry",
+        "f": 1,
+        "target": "Ninja 2_HandR",
+        "constraint": "Ninja 2_HandR",
+        "grip_error": 0.15133
+      }
+    ],
+    "sword3": [
+      {
+        "action": "held from entry",
+        "f": 1,
+        "target": "Ninja 3_HandR",
+        "constraint": "Ninja 3_HandR",
+        "grip_error": 0.15133
+      }
+    ]
+  },
+  "scene_sha256": "bcf3552a3e5305a1fb44ff4c97c2453ca3f3eb60b17ade622d8c084cd802f487",
+  "script_sha256": "09660f2ff082e8cfe4f5345cf6a81d19250562d4052bba3959213de1d193ea46",
+  "timeline_sha256": "7ea0c97cfd17a8a1f67893fc4d96e0307736d7f06a81cd4022b3aeb5ad9b7d76",
+  "checks": "All frames: cast limit, root spacing, hand-to-torso, lamppost and hedge clearance, camera, ninja/sword visibility, slip rest and handoffs."
+}

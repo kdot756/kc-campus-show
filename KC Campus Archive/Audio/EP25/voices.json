@@ -1,0 +1,62 @@
+[
+  {
+    "actor": "KC",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_multilingual_v2",
+    "generation_id": "agd5jwxSENa4moVTmBYc",
+    "model_credits": 517.9481999999999,
+    "file": "adam/KC.mp3",
+    "source_duration_s": 33.62249433106576
+  },
+  {
+    "actor": "Mir",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_v3",
+    "generation_id": "osZTXRN8lcPsSyVAHbiZ",
+    "model_credits": 307.9692,
+    "file": "adam/Mir.mp3",
+    "source_duration_s": 21.28
+  },
+  {
+    "actor": "Michael",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_v3",
+    "generation_id": "DyLSiayn9EYvLLD5mUxI",
+    "model_credits": 228.9771,
+    "file": "adam/Michael.mp3",
+    "source_duration_s": 14
+  },
+  {
+    "actor": "Wayne",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_multilingual_v2",
+    "generation_id": "wBszIjggnAThOob54nUc",
+    "model_credits": 245.97539999999998,
+    "file": "adam/Wayne.mp3",
+    "source_duration_s": 18.622403628117915
+  },
+  {
+    "actor": "Terry",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_multilingual_v2",
+    "generation_id": "49HfS0Ef1tHjawGhaL0M",
+    "model_credits": 66.9933,
+    "file": "adam/Terry.mp3",
+    "source_duration_s": 3.947392290249433
+  },
+  {
+    "actor": "Ms. Gable",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_v3",
+    "generation_id": "KP8tNAqFqULKL4Dx5g1B",
+    "model_credits": 104.98949999999999,
+    "file": "adam/MsGable.mp3",
+    "source_duration_s": 5.84
+  }
+]

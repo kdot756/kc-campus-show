@@ -1,0 +1,71 @@
+[
+  {
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "model": "eleven_multilingual_v2",
+    "text": "Never pick up a dropped piece of paper for another girl when your girlfriend is watching. Unless you're ready to fight ninjas. Carol, babe, wait! That wasn't my number—call off the ninjas! Enough! Carol, read the paper she dropped! Read it!",
+    "prompt": "Never pick up a dropped piece of paper for another girl when your girlfriend is watching. Unless you're ready to fight ninjas.\nCarol, babe, wait! That wasn't my number—call off the ninjas!\nEnough! Carol, read the paper she dropped! Read it!"
+  },
+  {
+    "target_hz": 270,
+    "maximum_pitch": 2,
+    "tempo": 1.19,
+    "who": "Brianna",
+    "file": "adam/Brianna.mp3",
+    "model": "eleven_v3",
+    "text": "Oops, my bad! Thanks for picking that up, KC!",
+    "prompt": "[cheerful] Oops, my bad! Thanks for picking that up, KC!"
+  },
+  {
+    "target_hz": 270,
+    "maximum_pitch": 2,
+    "tempo": 1.19,
+    "who": "Carol",
+    "file": "adam/Carol.mp3",
+    "model": "eleven_v3",
+    "text": "Handing out your phone number in broad daylight, KC?! Oh, it's like that?! Wait… \"Receipt for Carol's Chocolate Braid Silk Bonnet and Anniversary Dinner\"?! Brianna was dropping off my surprise order?! My bad, babe! Ninjas, stand down! Put it on my tab!",
+    "prompt": "[furious] Handing out your phone number in broad daylight, KC?! Oh, it's like that?!\n[shocked] Wait… \"Receipt for Carol's Chocolate Braid Silk Bonnet and Anniversary Dinner\"?! Brianna was dropping off my surprise order?!\n[sheepish] My bad, babe! Ninjas, stand down! Put it on my tab!"
+  },
+  {
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "model": "eleven_multilingual_v2",
+    "text": "Yo, crazy weather today—ion really care, I'm heading to the lab— Yo, why was I tied to a tree with jump ropes? Tell Wallie his chips are in the hedge, ion really care.",
+    "prompt": "Yo, crazy weather today—ion really care, I'm heading to the lab—\nYo, why was I tied to a tree with jump ropes? Tell Wallie his chips are in the hedge, ion really care."
+  },
+  {
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "model": "eleven_multilingual_v2",
+    "text": "I've seen this before, gang! Nineteen ninety-two Shinobi— My name is Wayne, gang… and my spine hurts, gang.",
+    "prompt": "I've seen this before, gang! Nineteen ninety-two Shinobi—\nMy name is Wayne, gang… and my spine hurts, gang."
+  },
+  {
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "model": "eleven_v3",
+    "text": "Hiring assassins on campus violates seventeen university bylaws, Carol! Stop calling me Erkle, bro! My name is Michael! And you built a bath bomb—trash engineer!",
+    "prompt": "[shouting] Hiring assassins on campus violates seventeen university bylaws, Carol!\n[furious] Stop calling me Erkle, bro! My name is Michael! And you built a bath bomb—trash engineer!"
+  },
+  {
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "model": "eleven_v3",
+    "text": "Step back, Erkle! Watch a real engineer clear the room! Smoke flashbang built from an empty soup can, an old D S battery, copper wire, and Reynolds Wrap!",
+    "prompt": "[cocky] Step back, Erkle! Watch a real engineer clear the room!\n[confident] Smoke flashbang built from an empty soup can, an old D S battery, copper wire, and Reynolds Wrap!"
+  }
+]

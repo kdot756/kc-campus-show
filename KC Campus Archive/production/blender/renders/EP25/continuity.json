@@ -1,0 +1,159 @@
+{
+  "passed": true,
+  "scene_sha256": "ba10ca453a3c415264fb397a0465d371a400badea2c7a6eebbd8d07c2de00d06",
+  "picture_frames": 2306,
+  "checked_timeline_frames": 2306,
+  "shot_count": 17,
+  "sound_strips": 17,
+  "max_cast": 5,
+  "minimum_cast_center_separation": 0.9619,
+  "closest_cast_centers": [
+    1496,
+    "KC",
+    "Michael"
+  ],
+  "book_core_contact_m": 0.0703,
+  "hoodie_binder_contact_m": 0.0,
+  "picture_samples": [
+    {
+      "frame": 73,
+      "shot": "A Cold-open chase",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael",
+        "Mir"
+      ]
+    },
+    {
+      "frame": 294,
+      "shot": "B Lounge couch and pretzels",
+      "face_centers_in_picture": [
+        "Mir",
+        "Wayne",
+        "Terry"
+      ]
+    },
+    {
+      "frame": 500,
+      "shot": "C KC starts the flashback",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 652,
+      "shot": "D Checking the east corridor",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael",
+        "Mir"
+      ]
+    },
+    {
+      "frame": 826,
+      "shot": "D Portrait follows KC",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1067,
+      "shot": "E Mir presents the scanner",
+      "face_centers_in_picture": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1249,
+      "shot": "E The chest erupts",
+      "face_centers_in_picture": [
+        "Michael",
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1323,
+      "shot": "F Towel down the hall",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael",
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1436,
+      "shot": "G Michael bats away the hoodie",
+      "face_centers_in_picture": [
+        "Michael",
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1580,
+      "shot": "H Ms. Gable walks through oak",
+      "face_centers_in_picture": [
+        "Michael",
+        "Ms. Gable"
+      ]
+    },
+    {
+      "frame": 1704,
+      "shot": "I KC spots the ghost",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1792,
+      "shot": "J Business Law makes contact",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1904,
+      "shot": "K Reverse the scanner",
+      "face_centers_in_picture": [
+        "KC",
+        "Mir"
+      ]
+    },
+    {
+      "frame": 2011,
+      "shot": "L Back to present day",
+      "face_centers_in_picture": [
+        "Wayne",
+        "Terry"
+      ]
+    },
+    {
+      "frame": 2142,
+      "shot": "M Wayne remembers Blackwood",
+      "face_centers_in_picture": [
+        "Wayne",
+        "Terry"
+      ]
+    },
+    {
+      "frame": 2251,
+      "shot": "M Wayne exits through the open door",
+      "face_centers_in_picture": [
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 2289,
+      "shot": "M The crew cracks up",
+      "face_centers_in_picture": [
+        "KC",
+        "Mir",
+        "Terry"
+      ]
+    }
+  ],
+  "findings": []
+}

@@ -1,0 +1,9106 @@
+[
+  {
+    "name": "Oakridge sloping lawns",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Front plaza concrete pavers",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "East-west campus pathway",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall raised stone base",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Broad entrance steps",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Limestone nosing",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Broad entrance steps.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Limestone nosing.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Broad entrance steps.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Limestone nosing.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Broad entrance steps.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Limestone nosing.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow-stair handrail",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Red-brick entrance wing",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller side wall",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Entrance portal pale pilaster",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast-iron lamppost base",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast-iron post",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern frosted glass",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern lower cap",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern pagoda cap",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrought iron campus bench",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench seat slat",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench seat slat.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench seat slat.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench back slat",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench back slat.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench rear upright",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench rear upright.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stair rail baluster.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow-stair handrail.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Red-brick entrance wing.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller side wall.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Entrance portal pale pilaster.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.021",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.022",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.023",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.024",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.025",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.026",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.027",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.028",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.029",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.030",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.031",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.032",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.033",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep limestone window surround.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dawn blue glazing.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.034",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Double-hung window vertical.035",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Window meeting rail.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Projecting stone sill.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side stone sash.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side blue glazing.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast-iron lamppost base.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast-iron post.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern frosted glass.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern lower cap.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern pagoda cap.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lantern corner rib.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wrought iron campus bench.001",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench seat slat.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench seat slat.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench seat slat.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench back slat.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench back slat.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench rear upright.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench foot.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Bench rear upright.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall rear brick wall",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Upper portal solid brick",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm limestone fascia",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm limestone stringcourse",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller slab parapet",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller roof flashing",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Roofline sign carved limestone",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stone lintel lettering",
+    "type": "FONT",
+    "actor": null,
+    "text": "MILLER HALL",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller State University lintel subhead",
+    "type": "FONT",
+    "actor": null,
+    "text": "OAKRIDGE STATE  \u2022  RESIDENCE LIFE",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "1974 brass plaque",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Historic plaque title",
+    "type": "FONT",
+    "actor": null,
+    "text": "MILLER HALL",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Historic plaque year",
+    "type": "FONT",
+    "actor": null,
+    "text": "BUILT 1974 OVER",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Historic plaque laboratory",
+    "type": "FONT",
+    "actor": null,
+    "text": "SUB-LEVEL LAB 4",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast brass plaque rivet",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast brass plaque rivet.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast brass plaque rivet.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cast brass plaque rivet.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door left",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door stile",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door stile.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door rail",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door rail.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door rail.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door glass",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door push bar",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door right",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door stile.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door stile.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door rail.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door rail.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door rail.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door glass.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door push bar.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door fixed jamb",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door fixed jamb.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller Hall entrance door fixed lintel",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City avenue lane dashes.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neighboring Oakridge brick and stone hall",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City parapet",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neighboring Oakridge brick and stone hall.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City parapet.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Corner storefront painted fascia",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Oakridge storefront lettering",
+    "type": "FONT",
+    "actor": null,
+    "text": "CORNER MART",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neighboring Oakridge brick and stone hall.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City parapet.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.021",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.022",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.023",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.021",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.022",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.023",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.024",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.025",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.026",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.024",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.025",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.026",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Corner storefront painted fascia.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Oakridge storefront lettering.001",
+    "type": "FONT",
+    "actor": null,
+    "text": "OAKRIDGE PRINT",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neighboring Oakridge brick and stone hall.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City parapet.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.027",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.028",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.029",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.027",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.028",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.029",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.030",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.031",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.032",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.030",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.031",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.032",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neighboring Oakridge brick and stone hall.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City parapet.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.033",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.034",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.035",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.033",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.034",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.035",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.036",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.037",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.038",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.036",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.037",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.038",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.039",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.040",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.041",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.039",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.040",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.041",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neighboring Oakridge brick and stone hall.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "City parapet.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.042",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.043",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.044",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.042",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.043",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.044",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.045",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.046",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.047",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.045",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.046",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.047",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.048",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.049",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Sidewalk-facing window.050",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.048",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.049",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Avenue-facing window.050",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Evergreen trunk",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Evergreen trunk.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Evergreen trunk.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Evergreen trunk.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Evergreen trunk.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Evergreen trunk.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Evergreen trunk.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tiered evergreen.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Distant city profile.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby door frosting",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby door frosting.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller lobby terrazzo floor",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller lobby plaster ceiling",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Interior side plaster",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side sage wall band",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Entrance wall warm return",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wall return wainscot",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Interior side plaster.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Side sage wall band.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Entrance wall warm return.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wall return wainscot.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby plaster corridor wall",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby plaster corridor wall.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby plaster corridor wall.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby corridor lintel plaster",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Upper doorway wall return",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "RA desk wood cheek",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "RA desk wood cheek.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "RA check-in desk solid counter",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "RA check-in desk front board",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Counter fluted timber face.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Check-in brass counter plaque",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Check-in desk sign",
+    "type": "FONT",
+    "actor": null,
+    "text": "RESIDENCE CHECK-IN",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby oak bulletin board field",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Pinned dorm notice",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Pinned dorm notice.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Pinned dorm notice.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Pinned dorm notice.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dorm notice printed rows.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Recessed lobby welcome mat",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby entrance mat lettering",
+    "type": "FONT",
+    "actor": null,
+    "text": "OAKRIDGE STATE",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Welcome mat warm border",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Welcome mat warm border.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stairwell door hinge",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blue stairwell fire door",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fire door lever",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Fire door vision pane",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stairwell pale jamb",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stairwell pale jamb.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stairwell sign panel",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Stairwell Sub-Level 4 signage",
+    "type": "FONT",
+    "actor": null,
+    "text": "STAIRS / SUB-LEVEL 4",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Old hall thermostat",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thermostat dark digital panel",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Below freezing thermostat display",
+    "type": "FONT",
+    "actor": null,
+    "text": "\u221208\u00b0F",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm hall square ceiling fixture",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm ceiling fill",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm hall square ceiling fixture.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm ceiling fill.001",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm hall square ceiling fixture.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm ceiling fill.002",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm hall square ceiling fixture.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Warm ceiling fill.003",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow reflected entry light",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby warm face fill",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frost on evergreen tips.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep all-over snow on the campus lawn",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep all-over snow on the campus lawn.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep all-over snow on the campus lawn.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Deep all-over snow on the campus lawn.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.016",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.017",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.018",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.019",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.020",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.021",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.022",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.023",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.024",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.025",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.026",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.027",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.028",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.029",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.030",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.031",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.032",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.033",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.034",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.035",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.036",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.037",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.038",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft scalloped snowbank.039",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow drift stair edge.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.010",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.011",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.012",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.013",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.014",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Blown snow by welcome mat.015",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Miller fresh snowy roof",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Winter sunrise sun",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Open blue snow bounce",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Low winter sunrise fill on the stairs",
+    "type": "LIGHT",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Root",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegR",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegRMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegL",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_LegLMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Torso",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_TorsoMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link0",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link1",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link2",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link3",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link4",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link5",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link6",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link7",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link8",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link9",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link10",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link11",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link12",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link13",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link14",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Link15",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmR",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmRMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HandR",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmL",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_ArmLMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HandL",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_Head",
+    "type": "EMPTY",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HeadMesh",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_FaceEyes",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_FaceMouth",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HairCap",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC_HairBack",
+    "type": "MESH",
+    "actor": "KC",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC \u00b7 R6 animation rig",
+    "type": "ARMATURE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Root",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegR",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegRMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegL",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LegLMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Torso",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_TorsoMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmR",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmRMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HandR",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmL",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_ArmLMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HandL",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Head",
+    "type": "EMPTY",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HeadMesh",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_FaceEyes",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_FaceMouth",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HairCap",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_HairBack",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc0",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc1",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc2",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc3",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc4",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc5",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc6",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc7",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc8",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc9",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc10",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc11",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc12",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc13",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc14",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc15",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc16",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc17",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc18",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc19",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc20",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_Loc21",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir_LocBun",
+    "type": "MESH",
+    "actor": "Mir",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir \u00b7 R6 animation rig",
+    "type": "ARMATURE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Root",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegR",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegRMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegL",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_LegLMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Torso",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_TorsoMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmR",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmRMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_HandR",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmL",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_ArmLMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_HandL",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Head",
+    "type": "EMPTY",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_HeadMesh",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_FaceEyes",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_FaceMouth",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_Afro",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff0",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff2",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff3",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff4",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff5",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff6",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff7",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff8",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff9",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff10",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_AfroPuff11",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlT-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlB-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlO-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlI-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlLens-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlArm-1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlT1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlB1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlO1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlI1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlLens1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlArm1",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael_GlBridge",
+    "type": "MESH",
+    "actor": "Michael",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael \u00b7 R6 animation rig",
+    "type": "ARMATURE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Root",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegR",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegRMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegL",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LegLMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Torso",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_TorsoMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Lan-1",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Lan1",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Badge",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmR",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmRMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HandR",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmL",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_ArmLMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HandL",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Head",
+    "type": "EMPTY",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HeadMesh",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_FaceEyes",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_FaceMouth",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HairCap",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_HairBack",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc0",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc1",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc2",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc3",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc4",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc5",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc6",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc7",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc8",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc9",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc10",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc11",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc12",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc13",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc14",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc15",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc16",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc17",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc18",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc19",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc20",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_Loc21",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne_LocBun",
+    "type": "MESH",
+    "actor": "Wayne",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Red flip-flop toe and sole",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Open-toed red sandal strap",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Open-toed red sandal strap.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Red flip-flop toe and sole.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Open-toed red sandal strap.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Open-toed red sandal strap.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne \u00b7 R6 animation rig",
+    "type": "ARMATURE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_Root",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_LegR",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_LegRMesh",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_LegL",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_LegLMesh",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_Torso",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_TorsoMesh",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_ArmR",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_ArmRMesh",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_HandR",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_ArmL",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_ArmLMesh",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_HandL",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_Head",
+    "type": "EMPTY",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_HeadMesh",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_FaceEyes",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_FaceMouth",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_SlickCap",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_SlickBack",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_Streak",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_Tie",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_TieKnot",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlT-1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlB-1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlO-1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlI-1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlLens-1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlArm-1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlT1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlB1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlO1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlI1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlLens1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlArm1",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean_GlBridge",
+    "type": "MESH",
+    "actor": "Dean",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dean \u00b7 R6 animation rig",
+    "type": "ARMATURE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_Root",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_LegR",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_LegRMesh",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_LegL",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_LegLMesh",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_Torso",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_TorsoMesh",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_ArmR",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_ArmRMesh",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_HandR",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_ArmL",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_ArmLMesh",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_HandL",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_Head",
+    "type": "EMPTY",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_HeadMesh",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_FaceEyes",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_FaceMouth",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_HairCap",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe_HairBack",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe raised crown braid",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.001",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.002",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.003",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.004",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe raised crown braid.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.005",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.006",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.007",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.008",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.009",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe raised crown braid.002",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.010",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.011",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.012",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.013",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.014",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe raised crown braid.003",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.015",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.016",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.017",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.018",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.019",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe raised crown braid.004",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.020",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.021",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.022",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.023",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.024",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe raised crown braid.005",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.025",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.026",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.027",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.028",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe crown braid bead.029",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.001",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.002",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.003",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.004",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.005",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.006",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.007",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.008",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.009",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.010",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.011",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.012",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.013",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.014",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.015",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.016",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.017",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.018",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.019",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.020",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.021",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.022",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.023",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.024",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.025",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.026",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.027",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.028",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.029",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.030",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe hanging half-up braid.031",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe ponytail tie",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe white earmuff band",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White headphone arch",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe right earcup hinge",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Headphone soft ear cushion",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Headphone white shell",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft white winter earmuff",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe left earcup hinge",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Headphone soft ear cushion.001",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Headphone white shell.001",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Soft white winter earmuff.001",
+    "type": "MESH",
+    "actor": "Chloe",
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe \u00b7 R6 animation rig",
+    "type": "ARMATURE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir thermal drone remote",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Meteorology remote body",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Remote stamped control panel",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Remote temperature display",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Remote rubber control thumb stick",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Remote rubber control thumb stick.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Remote glowing push button",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Remote high gain antenna",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wayne's hot mug",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Ceramic mug",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mug hot coffee surface",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mug rounded lip",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mug ceramic handle",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Steaming coffee curl",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Steaming coffee curl.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Chloe's frozen iced latte",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Tapered glazed transparent frozen cup",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Frozen-solid iced latte block",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Translucent white plastic iced drink lid",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Green straw sticking out of frozen drink",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Latte rim icicle",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Latte rim icicle.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Latte rim icicle.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Latte rim icicle.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Latte rim icicle.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Watch band under suit cuff",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Director's wristwatch",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Wristwatch dial",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Watch hand",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC's blue snow shovel",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Aluminum shovel shaft",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel blade scooped face",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel leading wear edge",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow shovel D grip side",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow shovel D grip side.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow shovel hand grip",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Spare orange snow shovel",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Aluminum shovel shaft.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel blade scooped face.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel leading wear edge.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.008",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Shovel molded blade rib.009",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow shovel D grip side.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow shovel D grip side.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Snow shovel hand grip.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC's blue snow shovel grip",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Spare orange snow shovel grip",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "KC's blue snow shovel grip.001",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Meteorology club heat drone",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Yellow thermal drone fuselage",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Drone graphite underbody",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Drone receiver housing",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Receiver red diagnostic",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Receiver red diagnostic.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Receiver red diagnostic.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thermal drone case lettering",
+    "type": "FONT",
+    "actor": null,
+    "text": "MET / 74",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neon blue thermal coil",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neon blue thermal coil.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neon blue thermal coil.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neon blue thermal coil.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neon blue thermal coil.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Neon blue thermal coil.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Drone graphite outrigger",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Weather drone motor",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinning pivot",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinner cap",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Drone graphite outrigger.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Weather drone motor.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinning pivot.001",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinner cap.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Drone graphite outrigger.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Weather drone motor.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinning pivot.002",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinner cap.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade.005",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Drone graphite outrigger.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Weather drone motor.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinning pivot.003",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor spinner cap.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade.006",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Rotor blade.007",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Meteorology club heat drone grip",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Receiver lightning arcs",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "High voltage thermal arc",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thin white core",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "High voltage thermal arc.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thin white core.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "High voltage thermal arc.002",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thin white core.002",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "High voltage thermal arc.003",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thin white core.003",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "High voltage thermal arc.004",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thin white core.004",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "High voltage thermal arc.005",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Thin white core.005",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cold open drone speed lines",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.002",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.003",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.004",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.005",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.006",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Launching drone speed lines",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.007",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.008",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.009",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.010",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.011",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.012",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.013",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook page block",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook cover",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook cover.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook spine",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook bound paper edge",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook bound paper edge.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook bound paper edge.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook bound paper edge.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook cover title",
+    "type": "FONT",
+    "actor": null,
+    "text": "BUSINESS LAW",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook foil rule",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook foil rule.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book page block",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book cover",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book cover.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book spine",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book bound paper edge",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book bound paper edge.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book bound paper edge.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book bound paper edge.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book cover title",
+    "type": "FONT",
+    "actor": null,
+    "text": "RA CODE",
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book foil rule",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Michael's blue RA Code book foil rule.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook grip",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Business Law \u00b7 maroon textbook grip.001",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Book world-locked speed-line tracker",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Maroon textbook white flight trails",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.014",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.015",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.016",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.017",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.018",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.019",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.020",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "SnowGlobeDome",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Translucent hemisphere \u00b7 0.85 transmission",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Impact ring on dome base",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Curved dome highlight",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Curved dome highlight.001",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Exterior blizzard band",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cold rotating little faceted snow crystals",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Exterior blizzard band.001",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cold rotating little faceted snow crystals.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Exterior blizzard band.002",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Cold rotating little faceted snow crystals.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby snow drift",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby drifting snow granules",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby snow drift.001",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Lobby drifting snow granules.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Ceiling trim icicle breaking",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Icicle long blue cut crystal",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Icicle highlight chip",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Spare shovel landing powder burst",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Heavy dome contact snow plume",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Heavy dome contact snow plume.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Heavy dome contact snow plume.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Heavy dome contact snow plume.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Heavy dome contact snow plume.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dry frost knocked loose from the desk",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Falling icicle little chips",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Broken receiver sparks",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Dome disintegrating luminous pixels",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir's cold-open sprint lines",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.021",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.022",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.023",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.024",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.025",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.026",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "White stylized motion trail.027",
+    "type": "CURVE",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Remote overheating smoke",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Curl of blue-gray remote smoke",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Curl of blue-gray remote smoke.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Curl of blue-gray remote smoke.002",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Curl of blue-gray remote smoke.003",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Curl of blue-gray remote smoke.004",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Mir panic sweat face accent",
+    "type": "EMPTY",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Little sweat drop",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Little sweat drop.001",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_01 \u00b7 L01 \u00b7 Buried stairs reveal the dome",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_02 \u00b7 L01b \u00b7 Mir runs from the receiver",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_04 \u00b7 L02b \u00b7 KC and the shovel handle",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_05 \u00b7 L03 \u00b7 Throw the spare shovel",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_06 \u00b7 L04 \u00b7 Mir shows off the heat drone",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_07 \u00b7 L04b \u00b7 Button press and lift-off",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_08 \u00b7 L05 \u00b7 Michael clocks the violation",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_09 \u00b7 L05b \u00b7 The blue RA Code book",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_10 \u00b7 L06 \u00b7 Mir points at the sky",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_11 \u00b7 L06b \u00b7 Receiver locks onto the old grid",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_12 \u00b7 Impact \u00b7 Dome hits Miller Hall",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_13 \u00b7 L07 \u00b7 Chloe interrupts Mir",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_14 \u00b7 L07b \u00b7 Mir freezes",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_15 \u00b7 L07c \u00b7 A frozen latte in her hand",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_16 \u00b7 L08 \u00b7 Robotic salute and panic sweat",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_17 \u00b7 L08b \u00b7 Chloe clears the frame",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_18 \u00b7 L09 \u00b7 KC calls Mir out",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_19 \u00b7 L09b \u00b7 KC hits the check-in desk",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_20 \u00b7 L10 \u00b7 Mir backs up with the smoking remote",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_21 \u00b7 L10b \u00b7 Smoldering controller and Mir's reaction",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_22 \u00b7 L10c \u00b7 Fogged doors stop Mir",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_23 \u00b7 L11 \u00b7 Wayne enters in flip-flops",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_24 \u00b7 L12 \u00b7 The 1974 Blizzard Dome",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_25 \u00b7 L12b \u00b7 Wayne gestures at the snow-packed doors",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_26 \u00b7 L13 \u00b7 KC cuts the lore",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_27 \u00b7 L13b \u00b7 Icicle breaks above KC",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_28 \u00b7 L14 \u00b7 The bowling ball solution",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_29 \u00b7 L14b \u00b7 Wayne sips his coffee",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_30 \u00b7 L15 \u00b7 Dean Vance from the corridor",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_31 \u00b7 L15b \u00b7 You boys are fired",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_32 \u00b7 L16 \u00b7 Business Law through the doors",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_33 \u00b7 Climax \u00b7 Textbook hits the receiver",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_34 \u00b7 L17 \u00b7 Sunny steps and a clean catch",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_TRACK_35 \u00b7 L17b \u00b7 KC catches Mir's reaction",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_OTS_36 \u00b7 L18 \u00b7 Dean checks his watch",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_WIDE_37 \u00b7 L18b \u00b7 Dean heads into the lobby",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_ECU_38 \u00b7 L19 \u00b7 The shovel comes back",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black",
+    "type": "CAMERA",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  },
+  {
+    "name": "Acoustic cut to black",
+    "type": "MESH",
+    "actor": null,
+    "text": null,
+    "qa_set": null,
+    "qa_role": null
+  }
+]

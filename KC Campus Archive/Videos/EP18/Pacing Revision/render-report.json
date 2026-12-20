@@ -1,0 +1,144 @@
+{
+  "output": "KC-Campus-Show-EP18-No-Yelling-on-Game-Night-Pacing-Revision.mp4",
+  "seconds": 90.166667,
+  "originalSeconds": 135.0,
+  "frames": 2705,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "pictureCodec": "H.264",
+  "audioCodec": "AAC stereo 48 kHz",
+  "sourceSize": [
+    842,
+    1497
+  ],
+  "bytes": 62340103,
+  "sha256": "126c3be3fcf85351f79e0673a7d4e93d36765877ce27ceefa638d3c9b9ebc293",
+  "fileDecode": "passed",
+  "sourceScriptSha256": "89e71036df2da74274f69c3bdc66824cbb72a9c3d4b27600d1cf6051b4cb61fd",
+  "editableBlendSha256": "b134e407015d5bc365d716b7f00136254317ff70bba065a973988f6579a69ef8",
+  "longestSpeechGapSeconds": 5.233,
+  "previousLongestSpeechGapSeconds": 14.567,
+  "longestQuietRunSeconds": 0.0,
+  "previousLongestQuietRunSeconds": 0.933,
+  "quietRunThresholdDBFS": -50,
+  "rerenderedPictureFrames": 1015,
+  "shotSegments": 58,
+  "voiceLines": 15,
+  "decodedDialogueOffsets": [
+    {
+      "line": "L01",
+      "offsetMillis": 0.0,
+      "similarity": 0.9991
+    },
+    {
+      "line": "L02",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    },
+    {
+      "line": "L03",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L04",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    },
+    {
+      "line": "L05",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    },
+    {
+      "line": "L06",
+      "offsetMillis": 0.0,
+      "similarity": 0.9994
+    },
+    {
+      "line": "L07",
+      "offsetMillis": 0.0,
+      "similarity": 0.9991
+    },
+    {
+      "line": "L08",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L09",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    },
+    {
+      "line": "L10",
+      "offsetMillis": 0.0,
+      "similarity": 0.9989
+    },
+    {
+      "line": "L11",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L12",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L13",
+      "offsetMillis": 0.0,
+      "similarity": 0.9987
+    },
+    {
+      "line": "L14",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    },
+    {
+      "line": "L15",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    }
+  ],
+  "captionGroups": 72,
+  "captionWords": 166,
+  "minimumCaptionSeconds": 0.467,
+  "captionStyle": "Static warm-white Corbel Bold with dark outline",
+  "sourceVoices": "Original 15 locked ElevenLabs takes",
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.0,
+  "appliedGainDB": 4.25,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.48,
+  "visualReadbackFrames": {
+    "Cold open": 33,
+    "Sound bridge": 185,
+    "Dorm reset": 197,
+    "Door knock": 521,
+    "Charger": 771,
+    "First drink": 938,
+    "Second drink": 987,
+    "Mir's round": 1286,
+    "Caldie rematch": 1714,
+    "Flames rise": 1767,
+    "Cushion passes": 1973,
+    "Smack, after removing the rays": 2170,
+    "Caldie wins": 2361,
+    "Furniture settles": 2407,
+    "Clear doorway": 2567,
+    "Wayne's punchline": 2643,
+    "Last reaction": 2696,
+    "Main cover": 2700
+  },
+  "audioReview": "Checked by waveform, alignment and level measurement",
+  "editorialChanges": [
+    "Trimmed entrances, drinks, gameplay waits and the final reaction.",
+    "Held one opening angle and removed rewind graphics and the impact rays.",
+    "Reduced flame emission and movement, eased the lighting changes, and held the final scoreboard angle.",
+    "Rebuilt the score as a continuous bed and kept room tone underneath the win reaction."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "episode": "EP22",
+  "revision": "Pacing and clipping throughout",
+  "source_scene_sha256": "133497b617b7a72acf3cd3d69e5f355fb3a9f0591e11c9f67ac6fd9f30fdefac",
+  "blend_sha256": "4c93c6154feee256f107f1bbe2dc6d871def506050e94f80116f3ccdc4ad088d",
+  "video_sha256": "9903842b9e0ab4e4e604b8b54f8ec013bed6a71eef173a36da68509a70428a38",
+  "seconds": 71.0,
+  "frames": 2130,
+  "picture_frames": 2122,
+  "cover_frames": 8,
+  "source_size": [
+    1080,
+    1920
+  ],
+  "delivered_size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "samples": 16,
+  "engine": "EEVEE / OpenGL",
+  "loudness_lufs": -13.9,
+  "true_peak_dbtp": -1.8,
+  "cover_readback_error": 2.5113091563786005,
+  "removed_seconds": 3.1666666666666665,
+  "preserved_dialogue_lines": 15,
+  "preserved_rematch_seconds": 6,
+  "caption_font": "Rockwell Bold",
+  "highlight": "#FFAEBD"
+}

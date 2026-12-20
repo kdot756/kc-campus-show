@@ -1,0 +1,1491 @@
+{
+  "fps": 30,
+  "rate": 48000,
+  "end": 2155,
+  "program_frames": 2154,
+  "cover_frames": 8,
+  "frame_convention": "1-based, f1 exclusive",
+  "lines": [
+    {
+      "id": "L01",
+      "actor": "KC",
+      "line": "People think Miller Hall is crazy. They clearly never worked our first night as R As in Haunted Blackwood Hall.",
+      "vo": true,
+      "set": 2,
+      "group": "A",
+      "f0": 1,
+      "f1": 135,
+      "start_frame": 1,
+      "end_frame": 134,
+      "gap_before_frames": 0,
+      "file": "locked/L01_KC_VO.wav",
+      "start": 0.0,
+      "stop": 4.466666666666667,
+      "first_voiced_frame": 1,
+      "last_voiced_frame": 133,
+      "voiced_ranges": [
+        [
+          1,
+          6
+        ],
+        [
+          8,
+          38
+        ],
+        [
+          52,
+          53
+        ],
+        [
+          55,
+          71
+        ],
+        [
+          73,
+          76
+        ],
+        [
+          78,
+          120
+        ],
+        [
+          122,
+          133
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          39,
+          51
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": []
+    },
+    {
+      "id": "L02",
+      "actor": "Wayne",
+      "line": "Man, duty rounds in Miller Hall are rough tonight, gang.",
+      "vo": false,
+      "set": 1,
+      "group": "B",
+      "f0": 137,
+      "f1": 218,
+      "start_frame": 137,
+      "end_frame": 217,
+      "gap_before_frames": 2,
+      "file": "locked/L02_Wayne.wav",
+      "start": 4.533333333333333,
+      "stop": 7.233333333333333,
+      "first_voiced_frame": 137,
+      "last_voiced_frame": 217,
+      "voiced_ranges": [
+        [
+          137,
+          147
+        ],
+        [
+          157,
+          198
+        ],
+        [
+          200,
+          206
+        ],
+        [
+          208,
+          217
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          148,
+          156
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          137,
+          147
+        ],
+        [
+          157,
+          198
+        ],
+        [
+          200,
+          206
+        ],
+        [
+          208,
+          216
+        ]
+      ]
+    },
+    {
+      "id": "L02a",
+      "actor": "Mir",
+      "line": "Yo Wayne, where's my bag of pretzels?!",
+      "vo": false,
+      "set": 1,
+      "group": "B",
+      "f0": 220,
+      "f1": 272,
+      "start_frame": 220,
+      "end_frame": 271,
+      "gap_before_frames": 2,
+      "file": "locked/L02a_Mir.wav",
+      "start": 7.3,
+      "stop": 9.033333333333333,
+      "first_voiced_frame": 220,
+      "last_voiced_frame": 270,
+      "voiced_ranges": [
+        [
+          220,
+          253
+        ],
+        [
+          255,
+          270
+        ]
+      ],
+      "internal_pauses_over_4_frames": [],
+      "mouth_and_talk_nod_ranges": [
+        [
+          220,
+          253
+        ],
+        [
+          255,
+          269
+        ]
+      ]
+    },
+    {
+      "id": "L02c",
+      "actor": "Terry",
+      "line": "And relax, Wallie—we're just checking hallways.",
+      "vo": false,
+      "set": 1,
+      "group": "B",
+      "f0": 274,
+      "f1": 350,
+      "start_frame": 274,
+      "end_frame": 349,
+      "gap_before_frames": 2,
+      "file": "locked/L02c_Terry.wav",
+      "start": 9.1,
+      "stop": 11.633333333333333,
+      "first_voiced_frame": 274,
+      "last_voiced_frame": 348,
+      "voiced_ranges": [
+        [
+          274,
+          288
+        ],
+        [
+          290,
+          302
+        ],
+        [
+          311,
+          325
+        ],
+        [
+          327,
+          348
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          303,
+          310
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          274,
+          288
+        ],
+        [
+          290,
+          302
+        ],
+        [
+          311,
+          325
+        ],
+        [
+          327,
+          347
+        ]
+      ]
+    },
+    {
+      "id": "L02b",
+      "actor": "Wayne",
+      "line": "I D K gang. And my name is Wayne, gang!",
+      "vo": false,
+      "set": 1,
+      "group": "B",
+      "f0": 352,
+      "f1": 427,
+      "start_frame": 352,
+      "end_frame": 426,
+      "gap_before_frames": 2,
+      "file": "locked/L02b_Wayne.wav",
+      "start": 11.7,
+      "stop": 14.2,
+      "first_voiced_frame": 352,
+      "last_voiced_frame": 425,
+      "voiced_ranges": [
+        [
+          352,
+          377
+        ],
+        [
+          390,
+          425
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          378,
+          389
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          352,
+          377
+        ],
+        [
+          390,
+          424
+        ]
+      ]
+    },
+    {
+      "id": "L03",
+      "actor": "KC",
+      "line": "Rough? Bro, you don't even know about our freshman shift in Blackwood Hall.",
+      "vo": false,
+      "set": 1,
+      "group": "C",
+      "f0": 429,
+      "f1": 529,
+      "start_frame": 429,
+      "end_frame": 528,
+      "gap_before_frames": 2,
+      "file": "locked/L03_KC.wav",
+      "start": 14.266666666666667,
+      "stop": 17.6,
+      "first_voiced_frame": 429,
+      "last_voiced_frame": 527,
+      "voiced_ranges": [
+        [
+          429,
+          436
+        ],
+        [
+          458,
+          490
+        ],
+        [
+          492,
+          527
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          437,
+          457
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          429,
+          436
+        ],
+        [
+          458,
+          490
+        ],
+        [
+          492,
+          526
+        ]
+      ]
+    },
+    {
+      "id": "L04",
+      "actor": "Michael",
+      "line": "Look at these rotting floorboards and zero ventilation! Working in this moldy wooden firetrap violates forty-two health codes!",
+      "vo": false,
+      "set": 2,
+      "group": "D",
+      "f0": 531,
+      "f1": 722,
+      "start_frame": 531,
+      "end_frame": 721,
+      "gap_before_frames": 2,
+      "file": "locked/L04_Michael.wav",
+      "start": 17.666666666666668,
+      "stop": 24.033333333333335,
+      "first_voiced_frame": 531,
+      "last_voiced_frame": 720,
+      "voiced_ranges": [
+        [
+          531,
+          605
+        ],
+        [
+          619,
+          654
+        ],
+        [
+          656,
+          663
+        ],
+        [
+          665,
+          683
+        ],
+        [
+          685,
+          686
+        ],
+        [
+          688,
+          694
+        ],
+        [
+          696,
+          706
+        ],
+        [
+          708,
+          716
+        ],
+        [
+          718,
+          720
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          606,
+          618
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          531,
+          605
+        ],
+        [
+          619,
+          654
+        ],
+        [
+          656,
+          663
+        ],
+        [
+          665,
+          683
+        ],
+        [
+          685,
+          686
+        ],
+        [
+          688,
+          694
+        ],
+        [
+          696,
+          706
+        ],
+        [
+          708,
+          716
+        ],
+        [
+          718,
+          719
+        ]
+      ]
+    },
+    {
+      "id": "L05",
+      "actor": "KC",
+      "line": "Bro, forget the health codes—did that portrait's eyes just follow me?! Let's quit right now!",
+      "vo": false,
+      "set": 2,
+      "group": "D",
+      "f0": 724,
+      "f1": 871,
+      "start_frame": 724,
+      "end_frame": 870,
+      "gap_before_frames": 2,
+      "file": "locked/L05_KC.wav",
+      "start": 24.1,
+      "stop": 29.0,
+      "first_voiced_frame": 724,
+      "last_voiced_frame": 869,
+      "voiced_ranges": [
+        [
+          724,
+          733
+        ],
+        [
+          745,
+          750
+        ],
+        [
+          752,
+          760
+        ],
+        [
+          762,
+          769
+        ],
+        [
+          771,
+          772
+        ],
+        [
+          787,
+          793
+        ],
+        [
+          795,
+          819
+        ],
+        [
+          821,
+          834
+        ],
+        [
+          842,
+          847
+        ],
+        [
+          849,
+          853
+        ],
+        [
+          855,
+          869
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          734,
+          744
+        ],
+        [
+          773,
+          786
+        ],
+        [
+          835,
+          841
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          724,
+          733
+        ],
+        [
+          745,
+          750
+        ],
+        [
+          752,
+          760
+        ],
+        [
+          762,
+          769
+        ],
+        [
+          771,
+          772
+        ],
+        [
+          787,
+          793
+        ],
+        [
+          795,
+          819
+        ],
+        [
+          821,
+          834
+        ],
+        [
+          842,
+          847
+        ],
+        [
+          849,
+          853
+        ],
+        [
+          855,
+          868
+        ]
+      ]
+    },
+    {
+      "id": "L06",
+      "actor": "Mir",
+      "line": "Relax, Urkel! Ghosts aren't scientifically real—my E M F meter, built from a clock radio, an old D S battery, copper wire, and Reynolds Wrap, proves it's just static electricity!",
+      "vo": false,
+      "set": 2,
+      "group": "E",
+      "f0": 873,
+      "f1": 1204,
+      "start_frame": 873,
+      "end_frame": 1203,
+      "gap_before_frames": 2,
+      "file": "locked/L06_Mir.wav",
+      "start": 29.066666666666666,
+      "stop": 40.1,
+      "first_voiced_frame": 873,
+      "last_voiced_frame": 1202,
+      "voiced_ranges": [
+        [
+          873,
+          888
+        ],
+        [
+          890,
+          900
+        ],
+        [
+          909,
+          919
+        ],
+        [
+          921,
+          959
+        ],
+        [
+          968,
+          974
+        ],
+        [
+          976,
+          990
+        ],
+        [
+          992,
+          996
+        ],
+        [
+          998,
+          1010
+        ],
+        [
+          1017,
+          1022
+        ],
+        [
+          1024,
+          1029
+        ],
+        [
+          1031,
+          1036
+        ],
+        [
+          1038,
+          1095
+        ],
+        [
+          1102,
+          1106
+        ],
+        [
+          1108,
+          1142
+        ],
+        [
+          1151,
+          1175
+        ],
+        [
+          1177,
+          1189
+        ],
+        [
+          1191,
+          1202
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          901,
+          908
+        ],
+        [
+          960,
+          967
+        ],
+        [
+          1011,
+          1016
+        ],
+        [
+          1096,
+          1101
+        ],
+        [
+          1143,
+          1150
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          873,
+          888
+        ],
+        [
+          890,
+          900
+        ],
+        [
+          909,
+          919
+        ],
+        [
+          921,
+          959
+        ],
+        [
+          968,
+          974
+        ],
+        [
+          976,
+          990
+        ],
+        [
+          992,
+          996
+        ],
+        [
+          998,
+          1010
+        ],
+        [
+          1017,
+          1022
+        ],
+        [
+          1024,
+          1029
+        ],
+        [
+          1031,
+          1036
+        ],
+        [
+          1038,
+          1095
+        ],
+        [
+          1102,
+          1106
+        ],
+        [
+          1108,
+          1142
+        ],
+        [
+          1151,
+          1175
+        ],
+        [
+          1177,
+          1189
+        ],
+        [
+          1191,
+          1201
+        ]
+      ]
+    },
+    {
+      "id": "L07",
+      "actor": "KC",
+      "line": "Static electricity doesn't wear size-twelve gym socks, Mir! Run!",
+      "vo": false,
+      "set": 2,
+      "group": "F",
+      "f0": 1205,
+      "f1": 1304,
+      "start_frame": 1205,
+      "end_frame": 1303,
+      "gap_before_frames": 1,
+      "file": "locked/L07_KC.wav",
+      "start": 40.13333333333333,
+      "stop": 43.43333333333333,
+      "first_voiced_frame": 1206,
+      "last_voiced_frame": 1302,
+      "voiced_ranges": [
+        [
+          1206,
+          1207
+        ],
+        [
+          1209,
+          1220
+        ],
+        [
+          1222,
+          1273
+        ],
+        [
+          1275,
+          1284
+        ],
+        [
+          1291,
+          1302
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          1285,
+          1290
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          1206,
+          1207
+        ],
+        [
+          1209,
+          1220
+        ],
+        [
+          1222,
+          1273
+        ],
+        [
+          1275,
+          1284
+        ],
+        [
+          1291,
+          1301
+        ]
+      ]
+    },
+    {
+      "id": "L08",
+      "actor": "Michael",
+      "line": "Stop calling me Urkel, bro! And I am NOT dying in an uninspected wooden building!",
+      "vo": false,
+      "set": 2,
+      "group": "G",
+      "f0": 1306,
+      "f1": 1423,
+      "start_frame": 1306,
+      "end_frame": 1422,
+      "gap_before_frames": 2,
+      "file": "locked/L08_Michael.wav",
+      "start": 43.5,
+      "stop": 47.4,
+      "first_voiced_frame": 1306,
+      "last_voiced_frame": 1421,
+      "voiced_ranges": [
+        [
+          1306,
+          1311
+        ],
+        [
+          1313,
+          1327
+        ],
+        [
+          1329,
+          1339
+        ],
+        [
+          1348,
+          1365
+        ],
+        [
+          1368,
+          1393
+        ],
+        [
+          1395,
+          1397
+        ],
+        [
+          1399,
+          1421
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          1340,
+          1347
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          1306,
+          1311
+        ],
+        [
+          1313,
+          1327
+        ],
+        [
+          1329,
+          1339
+        ],
+        [
+          1348,
+          1365
+        ],
+        [
+          1368,
+          1393
+        ],
+        [
+          1395,
+          1397
+        ],
+        [
+          1399,
+          1420
+        ]
+      ]
+    },
+    {
+      "id": "L09",
+      "actor": "Ms. Gable",
+      "line": "Evening, boys! Lovely breeze in the east wing tonight, isn't it? Keep up the wonderful work!",
+      "vo": false,
+      "set": 2,
+      "group": "H",
+      "f0": 1425,
+      "f1": 1571,
+      "start_frame": 1425,
+      "end_frame": 1570,
+      "gap_before_frames": 2,
+      "file": "locked/L09_MsGable.wav",
+      "start": 47.46666666666667,
+      "stop": 52.333333333333336,
+      "first_voiced_frame": 1425,
+      "last_voiced_frame": 1570,
+      "voiced_ranges": [
+        [
+          1425,
+          1451
+        ],
+        [
+          1461,
+          1519
+        ],
+        [
+          1532,
+          1536
+        ],
+        [
+          1538,
+          1541
+        ],
+        [
+          1544,
+          1566
+        ],
+        [
+          1569,
+          1570
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          1452,
+          1460
+        ],
+        [
+          1520,
+          1531
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          1425,
+          1451
+        ],
+        [
+          1461,
+          1519
+        ],
+        [
+          1532,
+          1536
+        ],
+        [
+          1538,
+          1541
+        ],
+        [
+          1544,
+          1566
+        ],
+        [
+          1569,
+          1569
+        ]
+      ]
+    },
+    {
+      "id": "L10",
+      "actor": "KC",
+      "line": "She just walked through a wall! Our C D is a ghost!",
+      "vo": false,
+      "set": 2,
+      "group": "I",
+      "f0": 1573,
+      "f1": 1651,
+      "start_frame": 1573,
+      "end_frame": 1650,
+      "gap_before_frames": 2,
+      "file": "locked/L10_KC.wav",
+      "start": 52.4,
+      "stop": 55.0,
+      "first_voiced_frame": 1573,
+      "last_voiced_frame": 1649,
+      "voiced_ranges": [
+        [
+          1573,
+          1586
+        ],
+        [
+          1590,
+          1607
+        ],
+        [
+          1617,
+          1649
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          1608,
+          1616
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          1573,
+          1586
+        ],
+        [
+          1590,
+          1607
+        ],
+        [
+          1617,
+          1648
+        ]
+      ]
+    },
+    {
+      "id": "L10a",
+      "actor": "KC",
+      "line": "Move! Business one-oh-one—eviction notice!",
+      "vo": false,
+      "set": 2,
+      "group": "J",
+      "f0": 1653,
+      "f1": 1729,
+      "start_frame": 1653,
+      "end_frame": 1728,
+      "gap_before_frames": 2,
+      "file": "locked/L10a_KC.wav",
+      "start": 55.06666666666667,
+      "stop": 57.6,
+      "first_voiced_frame": 1653,
+      "last_voiced_frame": 1726,
+      "voiced_ranges": [
+        [
+          1653,
+          1662
+        ],
+        [
+          1670,
+          1699
+        ],
+        [
+          1704,
+          1710
+        ],
+        [
+          1712,
+          1726
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          1663,
+          1669
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          1653,
+          1662
+        ],
+        [
+          1670,
+          1699
+        ],
+        [
+          1704,
+          1710
+        ],
+        [
+          1712,
+          1725
+        ]
+      ]
+    },
+    {
+      "id": "L11",
+      "actor": "Mir",
+      "line": "Reverse the polarity! Suck the ectoplasm into the copper coil!",
+      "vo": false,
+      "set": 2,
+      "group": "K",
+      "f0": 1730,
+      "f1": 1821,
+      "start_frame": 1730,
+      "end_frame": 1820,
+      "gap_before_frames": 1,
+      "file": "locked/L11_Mir.wav",
+      "start": 57.63333333333333,
+      "stop": 60.666666666666664,
+      "first_voiced_frame": 1730,
+      "last_voiced_frame": 1819,
+      "voiced_ranges": [
+        [
+          1730,
+          1738
+        ],
+        [
+          1740,
+          1756
+        ],
+        [
+          1766,
+          1770
+        ],
+        [
+          1773,
+          1778
+        ],
+        [
+          1780,
+          1783
+        ],
+        [
+          1785,
+          1799
+        ],
+        [
+          1801,
+          1819
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          1757,
+          1765
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          1730,
+          1738
+        ],
+        [
+          1740,
+          1756
+        ],
+        [
+          1766,
+          1770
+        ],
+        [
+          1773,
+          1778
+        ],
+        [
+          1780,
+          1783
+        ],
+        [
+          1785,
+          1799
+        ],
+        [
+          1801,
+          1818
+        ]
+      ]
+    },
+    {
+      "id": "L12",
+      "actor": "KC",
+      "line": "We transferred to Miller Hall the very next morning and never looked back.",
+      "vo": true,
+      "set": 1,
+      "group": "L",
+      "f0": 1821,
+      "f1": 1906,
+      "start_frame": 1821,
+      "end_frame": 1905,
+      "gap_before_frames": 0,
+      "file": "locked/L12_KC_VO.wav",
+      "start": 60.666666666666664,
+      "stop": 63.5,
+      "first_voiced_frame": 1823,
+      "last_voiced_frame": 1902,
+      "voiced_ranges": [
+        [
+          1823,
+          1902
+        ]
+      ],
+      "internal_pauses_over_4_frames": [],
+      "mouth_and_talk_nod_ranges": []
+    },
+    {
+      "id": "L13",
+      "actor": "Wayne",
+      "line": "I've seen this before, gang! Blackwood Hall burned down in nineteen sixty-eight! You know what… I'll finish my rounds, gang.",
+      "vo": false,
+      "set": 1,
+      "group": "M",
+      "f0": 1906,
+      "f1": 2081,
+      "start_frame": 1906,
+      "end_frame": 2080,
+      "gap_before_frames": 0,
+      "file": "locked/L13_Wayne.wav",
+      "start": 63.5,
+      "stop": 69.33333333333333,
+      "first_voiced_frame": 1906,
+      "last_voiced_frame": 2080,
+      "voiced_ranges": [
+        [
+          1906,
+          1918
+        ],
+        [
+          1920,
+          1921
+        ],
+        [
+          1923,
+          1937
+        ],
+        [
+          1954,
+          1958
+        ],
+        [
+          1960,
+          2008
+        ],
+        [
+          2010,
+          2010
+        ],
+        [
+          2020,
+          2030
+        ],
+        [
+          2045,
+          2048
+        ],
+        [
+          2050,
+          2080
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          1938,
+          1953
+        ],
+        [
+          2011,
+          2019
+        ],
+        [
+          2031,
+          2044
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          1906,
+          1918
+        ],
+        [
+          1920,
+          1921
+        ],
+        [
+          1923,
+          1937
+        ],
+        [
+          1954,
+          1958
+        ],
+        [
+          1960,
+          2008
+        ],
+        [
+          2010,
+          2010
+        ],
+        [
+          2020,
+          2030
+        ],
+        [
+          2045,
+          2048
+        ],
+        [
+          2050,
+          2079
+        ]
+      ]
+    },
+    {
+      "id": "L13a",
+      "actor": "Terry",
+      "line": "You got it, Wallie.",
+      "vo": false,
+      "set": 1,
+      "group": "M",
+      "f0": 2083,
+      "f1": 2112,
+      "start_frame": 2083,
+      "end_frame": 2111,
+      "gap_before_frames": 2,
+      "file": "locked/L13a_Terry.wav",
+      "start": 69.4,
+      "stop": 70.36666666666666,
+      "first_voiced_frame": 2083,
+      "last_voiced_frame": 2111,
+      "voiced_ranges": [
+        [
+          2083,
+          2111
+        ]
+      ],
+      "internal_pauses_over_4_frames": [],
+      "mouth_and_talk_nod_ranges": [
+        [
+          2083,
+          2110
+        ]
+      ]
+    },
+    {
+      "id": "L13b",
+      "actor": "Wayne",
+      "line": "Gang, my name is Wayne!",
+      "vo": false,
+      "set": 1,
+      "group": "M",
+      "f0": 2114,
+      "f1": 2155,
+      "start_frame": 2114,
+      "end_frame": 2154,
+      "gap_before_frames": 2,
+      "file": "locked/L13b_Wayne.wav",
+      "start": 70.43333333333334,
+      "stop": 71.8,
+      "first_voiced_frame": 2115,
+      "last_voiced_frame": 2154,
+      "voiced_ranges": [
+        [
+          2115,
+          2124
+        ],
+        [
+          2132,
+          2154
+        ]
+      ],
+      "internal_pauses_over_4_frames": [
+        [
+          2125,
+          2131
+        ]
+      ],
+      "mouth_and_talk_nod_ranges": [
+        [
+          2115,
+          2124
+        ],
+        [
+          2132,
+          2153
+        ]
+      ]
+    }
+  ],
+  "shots": [
+    {
+      "group": "A",
+      "line_ids": [
+        "L01"
+      ],
+      "first_frame": 1,
+      "end_frame": 136
+    },
+    {
+      "group": "B",
+      "line_ids": [
+        "L02",
+        "L02a",
+        "L02c",
+        "L02b"
+      ],
+      "first_frame": 137,
+      "end_frame": 428
+    },
+    {
+      "group": "C",
+      "line_ids": [
+        "L03"
+      ],
+      "first_frame": 429,
+      "end_frame": 530
+    },
+    {
+      "group": "D",
+      "line_ids": [
+        "L04",
+        "L05"
+      ],
+      "first_frame": 531,
+      "end_frame": 872
+    },
+    {
+      "group": "E",
+      "line_ids": [
+        "L06"
+      ],
+      "first_frame": 873,
+      "end_frame": 1204
+    },
+    {
+      "group": "F",
+      "line_ids": [
+        "L07"
+      ],
+      "first_frame": 1205,
+      "end_frame": 1305
+    },
+    {
+      "group": "G",
+      "line_ids": [
+        "L08"
+      ],
+      "first_frame": 1306,
+      "end_frame": 1424
+    },
+    {
+      "group": "H",
+      "line_ids": [
+        "L09"
+      ],
+      "first_frame": 1425,
+      "end_frame": 1572
+    },
+    {
+      "group": "I",
+      "line_ids": [
+        "L10"
+      ],
+      "first_frame": 1573,
+      "end_frame": 1652
+    },
+    {
+      "group": "J",
+      "line_ids": [
+        "L10a"
+      ],
+      "first_frame": 1653,
+      "end_frame": 1729
+    },
+    {
+      "group": "K",
+      "line_ids": [
+        "L11"
+      ],
+      "first_frame": 1730,
+      "end_frame": 1820
+    },
+    {
+      "group": "L",
+      "line_ids": [
+        "L12"
+      ],
+      "first_frame": 1821,
+      "end_frame": 1905
+    },
+    {
+      "group": "M",
+      "line_ids": [
+        "L13",
+        "L13a",
+        "L13b"
+      ],
+      "first_frame": 1906,
+      "end_frame": 2154
+    }
+  ],
+  "beats": {
+    "rewind": 127,
+    "lounge": 137,
+    "flashback": 531,
+    "scanner": 1084,
+    "chest_burst": 1190,
+    "hoodie_release": 1345,
+    "hoodie_book_contact": 1357,
+    "gable_wall": 1528,
+    "core_windup": 1664,
+    "core_impact": 1707,
+    "scanner_reverse": 1754,
+    "vortex": 1780,
+    "clothes_land": 1814,
+    "present": 1821,
+    "pretzel_release": 2052,
+    "final_button": 2114
+  }
+}

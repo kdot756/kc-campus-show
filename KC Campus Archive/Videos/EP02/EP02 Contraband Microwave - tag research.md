@@ -1,0 +1,159 @@
+# EP02 Contraband Microwave - tag research
+
+Queries: roblox story, cursed microwave, pizza rolls monster, time loop roblox story, college dorm roblox story, roblox story funny
+Ranking Shorts read: 29
+
+## Autocomplete
+- cursed microwave
+- time travel roblox story
+- roblox time loop
+- pizza rolls madden
+- roblox story sus
+- roblox story animation
+- roblox story funny
+- roblox story funny moments
+- roblox story funny berry avenue
+- roblox story funny shorts
+- roblox story super funny
+- roblox story
+- roblox storytime
+- roblox story enemies to lovers
+- roblox story berry avenue
+- roblox story gay
+- roblox story bl
+- roblox story but the main character has a brain
+- roblox story games
+- roblox story asmr
+- roblox story animation full movie
+- roblox story abusive dad
+- roblox story army
+- roblox story all parts
+- roblox story animation gay
+- roblox story aura
+- roblox story asmr slime
+- roblox story appropriate
+- roblox story slime
+- roblox story scary
+- roblox story step brother
+- roblox story shorts
+- roblox story sad
+- roblox story song
+- roblox story singing
+- roblox story sleepover
+- roblox story slime background
+- roblox story movie
+- roblox story mica
+- roblox story mafia
+- roblox story mlm
+- roblox story mode
+- roblox story mafia boss
+- roblox story music
+- roblox story music video
+- roblox story makeup
+- roblox story making out
+- microwave society cursed places
+- microwave society cursed minecraft
+- crazy microwave possessed
+- pizza rolls totino's
+- pizza rolls be like
+- pizza hut monster
+- pizza rolls vr
+- pizza rolls pizza rolls
+- roblox time loop story
+- roblox story college dorm
+- roblox story funny roasts
+- roblox story funny brookhaven
+- roblox story funny gc
+
+## Tags used by ranking Shorts (count)
+- roblox (2)
+- viral (2)
+- trending (2)
+- panasonic (1)
+- nn-sd780s (1)
+- wrong (1)
+- ge (1)
+- microwave (1)
+- broken (1)
+- #trynottolaugh #funnyvideo (1)
+- microwave theory (1)
+- asmr (1)
+- man screaming meme (1)
+- twisted (1)
+- twisted food (1)
+- giant big mac pizza roll (1)
+- big mac pizza recipe (1)
+- pizza roll recipe (1)
+- twisted pizza recipe (1)
+- party roll recipe (1)
+- hamburger recipe tasty (1)
+- pizza recipe tasty (1)
+- party appetizers recipes (1)
+- big mac pizza (1)
+- pizza recipe (1)
+- delicious pizza recipe (1)
+- big mac recipe (1)
+- dinner dishes (1)
+- pizza ideas (1)
+- food porn (1)
+- cheesy recipes (1)
+- cook with (1)
+- food (1)
+- appetizer recipe (1)
+- delicious (1)
+- cooking (1)
+- cook (1)
+- cheese (1)
+- how to (1)
+- how to make (1)
+- guide (1)
+- step by step (1)
+- recipe (1)
+- recipes (1)
+- party food (1)
+- pizza roll (1)
+- foodie (1)
+- friendcapsule (1)
+- pizza (cuisine) (1)
+- pizza rolls (1)
+
+## Hashtags (used by, measured reach)
+- #shorts (7, 1.9B)
+- #trending (5, 790M)
+- #roblox (5, 86M)
+- #robloxedit (4, 11M)
+- #robloxtrend (3, 1.1M)
+- #robloxanimation (2, 526K)
+- #animation (2, 32M)
+- #trend (2, 63M)
+- #robloxshorts (2, 5.7M)
+- #brookhaven (2, 1.6M)
+- #trends (2, 2.9M)
+- #tiktok (2, 68M)
+- #gachatrend (2, 1M)
+- #viral (2, 939M)
+- #robloxmemes (2, 2.1M)
+- #windette (1, 388)
+- #clips (1, 9.1M)
+- #endless (1, 103K)
+- #loop (1, 812K)
+- #insertbruh (1, 655)
+- #fyp (1, 214M)
+- #fypage (1, 8.7M)
+- #moonanimator (1, 54K)
+- #ocs (1, 243K)
+- #edits (1, 8.3M)
+
+## Top videos
+- 150653152 views: ROBLOX death sound origin (PJB)
+- 17149647 views: [This video is Endless] (InsertBruh)
+- 13975825 views: When you go to McDonald's (meme) ROBLOX (Olympus Stuff)
+- 10482345 views: When 5 YEAR OLDS Get Hurt…😷😂 - (meme) Roblox #Shorts (Olympus Stuff)
+- 6387731 views: Gubby Babysitting | Roblox Animation (YG38)
+- 6288708 views: BANG BANG BANG [roblox animation] (saltnyako)
+- 3245955 views: Roblox hacker stories be like-😰😭🤪 (•Lavenderblossom•)
+- 2947892 views: ROBLOX STEAL AN EGG🥚 RETOLD | ANIMATION (ToonAnimations)
+- 2272521 views: " Six little egg..🖤💔 " // ⭐️ Animation ⭐️ // Aphmau💜 (•Little Mind XD•)
+- 1723564 views: Very loud microwave exploding (Fuggle)
+- 456978 views: gulp gulp  gulp roblox story (wth roblox story)
+- 136006 views: My uncle is obsessed with my cat. #redditstoriestts #minecraftparkour #redditreadings (RedditStorySaga2024)

@@ -1,0 +1,20 @@
+{
+  "output": "KC-Campus-Show-EP08-The-Cursed-Dorm-Group-Chat.mp4",
+  "seconds": 82.0,
+  "frames": 2460,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.3,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.2,
+  "captionFont": "Segoe UI Black",
+  "captionColor": "#FF8068",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "1614bed7cfbb5ae0e4853ed80bfa99b0988f8a012315ec366fe4fd829eac609a",
+  "sourceCleanup": "Spatial denoising before captions"
+}

@@ -1,0 +1,24 @@
+{
+  "output": "KC-Campus-Show-EP13-The-Sub-Level-Laundry-Portal.mp4",
+  "seconds": 77.2,
+  "frames": 2316,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.1,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.4,
+  "captionFont": "Gadugi Bold",
+  "captionColor": "#FFA879",
+  "captionSize": 82,
+  "sourceFps": 30,
+  "sha256": "087f4e7e124e279d57fa5987ae97bc91458c1ad4543a8a079ffd1d52cd224e8e",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  }
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "model": "eleven_multilingual_v2",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "text": "Never play Smash Bros with Caldie after energy drinks. Unless you want her going full Burna Mode in your dorm lounge. Game night is locked in. Energy drinks on deck, Smash Bros loaded up. Grab your Switch and pull up! Grab an energy drink off the table too. Caldie's an animator, super laid-back—and completely cracked at Smash. She wiped everybody in ten minutes. Shut up, Mir! Bro… I have to lose on purpose. This hurts my soul.",
+    "prompt": "Never play Smash Bros with Caldie after energy drinks. Unless you want her going full Burna Mode in your dorm lounge.\nGame night is locked in. Energy drinks on deck, Smash Bros loaded up.\nGrab your Switch and pull up! Grab an energy drink off the table too.\nCaldie's an animator, super laid-back—and completely cracked at Smash. She wiped everybody in ten minutes.\nShut up, Mir! Bro… I have to lose on purpose. This hurts my soul."
+  },
+  {
+    "model": "eleven_v3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "text": "Yo Wayne, where's my bag of sour gummy worms?! I bought them for game night! Dude, our lives are on the line, just give up please! I'm NOT dying over Smash Bros!",
+    "prompt": "[annoyed] Yo Wayne, where's my bag of sour gummy worms?! I bought them for game night!\n[panicked] Dude, our lives are on the line, just give up please! I'm NOT dying over Smash Bros!"
+  },
+  {
+    "model": "eleven_multilingual_v2",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "text": "IDK gang. Pass a controller, gang. Hey, who ate my gummy worms during Burna Mode, gang?",
+    "prompt": "I. D. K., gang. Pass a controller, gang.\nHey, who ate my gummy worms during Burna Mode, gang?"
+  },
+  {
+    "who": "Caldie",
+    "file": "adam/Caldie.mp3",
+    "model": "eleven_v3",
+    "target_hz": 265,
+    "minimum_pitch": 0.9,
+    "maximum_pitch": 2.02,
+    "tempo": 1.1,
+    "text": "Yo KC, you got a charger I can borrow? Wait—y'all playing Smash?! Easy work. Who's next—KC? Lucky edge-guard. Run it back. Run. It. Back. GGs, boys. Thanks for the charger, KC.",
+    "prompt": "[casual] Yo K. C., you got a charger I can borrow? Wait—y'all playing Smash?!\n[confident] Easy work. Who's next—K. C.?\n[frustrated] Lucky edge-guard. Run it back.\n[angry] Run. It. Back.\n[relaxed] G. G.'s, boys. Thanks for the charger, K. C.."
+  },
+  {
+    "model": "eleven_v3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "text": "Honestly bro, you should destroy this room and them—they suck!",
+    "prompt": "[excited] Honestly bro, you should destroy this room and them—they suck!"
+  }
+]

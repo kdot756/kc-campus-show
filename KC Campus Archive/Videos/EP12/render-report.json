@@ -1,0 +1,24 @@
+{
+  "output": "KC-Campus-Show-EP12-The-Snow-Day.mp4",
+  "seconds": 74.9,
+  "frames": 2247,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.9,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.47,
+  "captionFont": "Leelawadee UI Bold",
+  "captionColor": "#C7B9FF",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "5bda86537b1efd55618dc2448622542b53ba0ecf79ab03721f53fcd1a1e9f44d",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  }
+}

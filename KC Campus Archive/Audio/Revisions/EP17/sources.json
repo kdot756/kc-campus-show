@@ -1,0 +1,59 @@
+[
+    {
+        "model":  "eleven_multilingual_v2",
+        "pitch":  1.45,
+        "tempo":  1.3255,
+        "who":  "KC",
+        "file":  "adam/KC.mp3",
+        "text":  "Never accept a free game controller from a stranger at night. Unless you\u0027re ready to play baseball for your soul. Bro, this controller is lagging! Stop talking! I walked campus alone at night to cool off. Worst decision of my life. Run it back, Michael! Right now! Quit yelling and stay on base! Bottom of the ninth—my turn! Walk-off grand slam. We popped right back onto our dorm carpet.",
+        "prompt":  "Never accept a free game controller from a stranger at night. Unless you\u0027re ready to play baseball for your soul.\nBro, this controller is lagging! Stop talking!\nI walked campus alone at night to cool off. Worst decision of my life.\nRun it back, Michael! Right now!\nQuit yelling and stay on base! Bottom of the ninth—my turn!\nWalk-off grand slam. We popped right back onto our dorm carpet."
+    },
+    {
+        "model":  "eleven_v3",
+        "target_hz":  205,
+        "maximum_pitch":  1.82,
+        "tempo":  1.28,
+        "who":  "Michael",
+        "file":  "adam/Michael.mp3",
+        "text":  "Strike three again! Twelve to nothing! Bro, you\u0027re swinging at dirt! Zero baseball I.Q., negative aura! Even Wayne knows you\u0027re trash! Swing the bat, bro! KC! Where are we?! This violates forty-seven laws of physics! You tried to cheat over a video game?! We almost died!",
+        "prompt":  "[playfully] Strike three again! Twelve to nothing! Bro, you\u0027re swinging at dirt! Zero baseball I. Q. Negative aura!\n[teasing] Even Wayne knows you\u0027re trash! Swing the bat, bro!\n[concerned] K. C.! Where are we?! This violates forty-seven laws of physics!\n[frustrated] You tried to cheat over a video game?! We almost died!"
+    },
+    {
+        "model":  "eleven_v3",
+        "target_hz":  236,
+        "maximum_pitch":  1.87,
+        "tempo":  1.25,
+        "who":  "Mir",
+        "file":  "adam/Mir.mp3",
+        "text":  "Yo Wayne, where\u0027s my bag of Hot Cheetos?! I just opened it! Hey! Watch the hairline, bro! That missed my dreads by an inch! What kind of Bluetooth signal is this?! My phone has zero bars in another dimension! This makes zero scientific sense! Wait—we were just in a shadow dimension! How does the math work?! My brain is melting!",
+        "prompt":  "[annoyed] Yo Wayne, where\u0027s my bag of Hot Cheetos?! I just opened it!\n[startled] Hey! Watch the hairline, bro! That missed my dreads by an inch!\n[exasperated] What kind of Bluetooth signal is this?! My phone has zero bars in another dimension! This makes zero scientific sense!\n[confused] Wait—we were just in a shadow dimension! How does the math work?! My brain is melting!"
+    },
+    {
+        "model":  "eleven_multilingual_v2",
+        "target_hz":  158,
+        "minimum_pitch":  0.85,
+        "tempo":  1.36,
+        "who":  "Wayne",
+        "file":  "adam/Wayne.mp3",
+        "text":  "I.D.K. gang. Hold that L, KC.",
+        "prompt":  "I. D. K., gang. Hold that L, K. C."
+    },
+    {
+        "who":  "Shadow Figure",
+        "model":  "eleven_v3",
+        "pitch":  0.82,
+        "tempo":  1.04,
+        "file":  "adam/ShadowFigure.mp3",
+        "text":  "So you want to beat him in the game, huh? I have a controller you can use that will help you.",
+        "prompt":  "[whispering] So you want to beat him in the game, huh? I have a controller you can use that will help you."
+    },
+    {
+        "who":  "Shadow Pitcher",
+        "model":  "eleven_v3",
+        "pitch":  0.72,
+        "tempo":  1.05,
+        "file":  "adam/ShadowPitcher.mp3",
+        "text":  "Win the ninth inning… or stay trapped in the Shadow League forever!",
+        "prompt":  "[stern] Win the ninth inning. Or stay trapped in the Shadow League forever!"
+    }
+]

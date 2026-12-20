@@ -1,0 +1,26 @@
+{
+  "task": "Fix EP22 pacing and clipping throughout",
+  "status": "Complete: rendered, encoded, visually reviewed and packaged",
+  "worker_session": null,
+  "scene": "production/blender/ep22_fixed.blend",
+  "scene_sha256": "4c93c6154feee256f107f1bbe2dc6d871def506050e94f80116f3ccdc4ad088d",
+  "native_frames": "production/blender/frames_ep22_fix_e3935616d0e2",
+  "frames": 2122,
+  "cover_frames": 8,
+  "runtime_seconds": 71,
+  "completed_prefix": 2122,
+  "supervisor": "production/complete-ep22-fix.ps1",
+  "finisher": "production/finish-ep22-fix.py",
+  "final_output_folder": "Videos/EP22/Extended Cut - Final Blocking/Pacing and Clipping Fix",
+  "checks": [
+    "geometry-audit.json: all 2122 frames / step1 / all contact dictionaries empty",
+    "camera-framing-audit.json: no empty shots, no camera inside bodies",
+    "timing-audio-check.json: all 15 dialogue segments sample-preserved; 92 caption groups minimum .46666s",
+    "scene-check.json: audio packed, one active stereo mix, original15voice strips muted",
+    "Native prefix1-280: dimensions/decode/blank/luma checks passed"
+  ],
+  "remaining": [],
+  "pending_picture_corrections": "pending-picture-corrections.json",
+  "output_video": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\Videos\\EP22\\Extended Cut - Final Blocking\\Pacing and Clipping Fix\\KC-Campus-Show-EP22-Carols-Ninja-Ambush-Pacing-and-Clipping-Fix.mp4",
+  "output_blend": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\Videos\\EP22\\Extended Cut - Final Blocking\\Pacing and Clipping Fix\\EP22 Carol's Ninja Ambush - Pacing and Clipping Fix.blend"
+}

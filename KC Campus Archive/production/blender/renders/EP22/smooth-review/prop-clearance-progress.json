@@ -1,0 +1,32 @@
+[
+  {
+    "pass_index": 0,
+    "contact_frames": 15,
+    "max_correction": 0.2266324907541275
+  },
+  {
+    "pass_index": 1,
+    "contact_frames": 3,
+    "max_correction": 0.19757308065891266
+  },
+  {
+    "pass_index": 2,
+    "contact_frames": 3,
+    "max_correction": 0.21846213936805725
+  },
+  {
+    "pass_index": 3,
+    "contact_frames": 2,
+    "max_correction": 0.21666653454303741
+  },
+  {
+    "pass_index": 4,
+    "contact_frames": 2,
+    "max_correction": 0.19875921308994293
+  },
+  {
+    "pass_index": 5,
+    "contact_frames": 2,
+    "max_correction": 0.20458240807056427
+  }
+]

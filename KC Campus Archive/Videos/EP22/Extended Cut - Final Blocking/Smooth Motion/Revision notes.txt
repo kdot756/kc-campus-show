@@ -1,0 +1,6 @@
+EP22 smooth motion revision
+Original extended-cut files preserved in the parent folder.
+Removed 95 frames of idle gaps, preserving all dialogue and the full six-second rematch.
+Smoothed character turns, gait, pose transitions, hand grips and camera movement; rechecked body and prop clearance.
+Native 1080x1920, 30 fps, original voices, caption style and covers.
+No publishing performed.

@@ -1,0 +1,107 @@
+{
+  "opened": true,
+  "source": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\Videos\\EP32\\Mrs Claus Kidnapped My Roommate.blend",
+  "source_sha256": "999dffb408c5c726d3ea1307d35d2a902cf93ad78de977a0a544cbf548068f9a",
+  "source_unchanged": true,
+  "sounds": [
+    {
+      "name": "EP32-bed.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\EP32-bed.wav"
+    },
+    {
+      "name": "L01_KC_VO.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L01_KC_VO.wav"
+    },
+    {
+      "name": "L02_Caldie.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L02_Caldie.wav"
+    },
+    {
+      "name": "L03_Wayne.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L03_Wayne.wav"
+    },
+    {
+      "name": "L04_Terry.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L04_Terry.wav"
+    },
+    {
+      "name": "L05_Wayne.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L05_Wayne.wav"
+    },
+    {
+      "name": "L06a_Mir.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L06a_Mir.wav"
+    },
+    {
+      "name": "L06b_Michael.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L06b_Michael.wav"
+    },
+    {
+      "name": "L07_Wayne.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L07_Wayne.wav"
+    },
+    {
+      "name": "L08_MrsClaus.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L08_MrsClaus.wav"
+    },
+    {
+      "name": "L09_Wayne.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L09_Wayne.wav"
+    },
+    {
+      "name": "L10_MrM.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L10_MrM.wav"
+    },
+    {
+      "name": "L11_KC.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L11_KC.wav"
+    },
+    {
+      "name": "L12_KC_VO.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP32\\locked\\L12_KC_VO.wav"
+    }
+  ],
+  "audio_sample_rate": 48000,
+  "frames": [
+    "mid-000-f0030.png",
+    "mid-001-f0088.png",
+    "mid-002-f0147.png",
+    "mid-003-f0211.png",
+    "mid-004-f0281.png",
+    "mid-005-f0353.png",
+    "mid-006-f0428.png",
+    "mid-007-f0494.png",
+    "mid-008-f0552.png",
+    "mid-009-f0613.png",
+    "mid-010-f0678.png",
+    "mid-011-f0733.png",
+    "mid-012-f0779.png",
+    "mid-013-f0840.png",
+    "mid-014-f0909.png",
+    "mid-015-f0968.png",
+    "mid-016-f1025.png",
+    "mid-017-f1076.png",
+    "mid-018-f1123.png",
+    "mid-019-f1174.png",
+    "mid-020-f1231.png",
+    "mid-021-f1287.png",
+    "mid-022-f1347.png",
+    "mid-023-f1411.png",
+    "mid-024-f1476.png",
+    "mid-025-f1543.png"
+  ]
+}

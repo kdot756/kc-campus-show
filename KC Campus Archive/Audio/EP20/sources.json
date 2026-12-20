@@ -1,0 +1,72 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "model": "eleven_multilingual_v2",
+    "text": "Never stab your boy in the back over a girl. Especially when Mir brings a homemade lie detector outside. Bro, just take the L and apologize later. You crossed the line. It feeds on cap! Business one-oh-one—liquidate the lie, Wayne!",
+    "pitch": 1.45,
+    "tempo": 1.3255
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "model": "eleven_v3",
+    "text": "Give that back, bro! That's a polygraph truth-wave emitter built from a smoke detector, an old D.S. battery, copper wire, and Reynolds Wrap—not mind control! Step back, Erkle! That thing is heading straight for the patio! Yo Wayne, where's my plate of loaded nachos?! I literally just set them down!",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "model": "eleven_v3",
+    "text": "Stop calling me Erkle, bro! My name is Michael! And you built a monster out of kitchen foil—trash engineer!",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "model": "eleven_multilingual_v2",
+    "text": "First off, my name is Wayne, gang! Second—wild coincidence, I was just telling Nia how loyal you are, gang! I.D.K. gang. Look, Nia, he's got five girls texting him right now—dude doesn't even care about school, gang! Nah gang, she's just trying to make me jealous! Watch—Mir's mind-control chip will make her come right back, gang! Nia is still going, gang! She's definitely in love with me, gang! I've seen this before, gang! Back in nineteen eighty-six, Sub-Level Lab Four built a lie-detector prototype that grew twenty feet tall until somebody pinned it with cold hard facts—yo, watch out, Terry! Okay, fine, gang! Nia doesn't want me, she never texted me, Terry only talks about you all week, and I drank her iced coffee! Gang, my name is Wayne… and yeah, we good, bro. I.D.K. gang. Hey, check out this girl from chem class—she definitely wants me. She's going, gang.",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "model": "eleven_multilingual_v2",
+    "text": "Is this really how you feel, Wallie? Man, I thought we were boys, Wilt. Trying to sabotage my date behind my back like that is wild. Ion really care about the cap, Nia—you already know I've been in the lab all week finishing my astrophysics model. Preciate you clearing the air, Wesley. Honestly, ion really care anymore—we good, bro.",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25
+  },
+  {
+    "who": "Nia",
+    "file": "adam/Nia.mp3",
+    "model": "eleven_v3",
+    "text": "Wayne, is that my iced macchiato off the patio table? And I have literally never spoken a word to you in my life. Come on, Terry, let's check in inside first. Bye, Wayne.",
+    "target_hz": 270,
+    "maximum_pitch": 2.0,
+    "tempo": 1.19
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "model": "eleven_multilingual_v2",
+    "text": "Afternoon, boys. Now see, what do y'all have go—never mind, I don't even want to know. Back when I did my bid upstate, folks lied in the yard all day and never turned the grass red. Clean it up before Vance sees.",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/DeanVance.mp3",
+    "model": "eleven_v3",
+    "text": "Why is there red confetti and a smoking smoke detector on my quad?! You're fired! You're all FIRED!",
+    "pitch": 0.78,
+    "tempo": 1.15
+  }
+]

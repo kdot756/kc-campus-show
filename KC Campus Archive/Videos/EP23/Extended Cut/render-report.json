@@ -1,0 +1,109 @@
+{
+  "episode": "EP23",
+  "program_frames": 2388,
+  "runtime_seconds": 79.867,
+  "cover_frames": 8,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "insert_source_resolution": [
+    1080,
+    1920
+  ],
+  "insert_frames": 144,
+  "insert_first_frame": 1687,
+  "loudness_lufs": -14.2,
+  "true_peak_dbtp": -1.5,
+  "cover_readback_error": 2.928654835390947,
+  "animation_baseline_sha256": "a0962d2b99dd4f0521ab5427de5ebb229722cb19583fe2b999e4acc15be0c5d4",
+  "video_sha256": "6c7a58ba455540713b5ca22d8d6d7cd5d454b39beecb4b38670367e8381dc130",
+  "blend_sha256": "0b847c058f7f33420bb73151a15652cea1741ac5a7185a955a07f2fa53ad9b08",
+  "caption_groups": 88,
+  "shortest_caption_seconds": 0.466,
+  "video_codec": "H.264",
+  "audio_codec": "AAC stereo 48 kHz",
+  "video_crf": 17,
+  "upscaled": false,
+  "baseline_blend_sha256": "45d4af593c661e8482d57e00b4df11c4d9c290d76aeaae6da0fde96e11046b42",
+  "caption_font": "Rockwell Bold",
+  "caption_highlight": "#7DEBFF",
+  "review": {
+    "scene_sha256": "0b847c058f7f33420bb73151a15652cea1741ac5a7185a955a07f2fa53ad9b08",
+    "program_frames": 2388,
+    "insert_frames": 144,
+    "max_active_cast": 4,
+    "shared_coverage_frames": 121,
+    "min_actor_distance": 1.668,
+    "packed_audio": 17,
+    "overlaps": {},
+    "discontinuities": [],
+    "line_frames": {
+      "L01": [
+        1,
+        144
+      ],
+      "L02": [
+        167,
+        306
+      ],
+      "L03": [
+        318,
+        422
+      ],
+      "L04": [
+        431,
+        558
+      ],
+      "L05": [
+        570,
+        660
+      ],
+      "L06": [
+        672,
+        777
+      ],
+      "L07": [
+        870,
+        933
+      ],
+      "L08": [
+        943,
+        1133
+      ],
+      "L09": [
+        1220,
+        1292
+      ],
+      "L10": [
+        1304,
+        1411
+      ],
+      "L11": [
+        1421,
+        1567
+      ],
+      "L12": [
+        1588,
+        1685
+      ],
+      "L13": [
+        1857,
+        1914
+      ],
+      "L14": [
+        2016,
+        2106
+      ],
+      "L15": [
+        2119,
+        2185
+      ],
+      "L16": [
+        2195,
+        2348
+      ]
+    }
+  }
+}

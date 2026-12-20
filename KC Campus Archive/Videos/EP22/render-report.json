@@ -1,0 +1,33 @@
+{
+  "output": "KC-Campus-Show-EP22-Carols-Ninja-Ambush.mp4",
+  "runtime_seconds": 68.167,
+  "picture_frames": 2037,
+  "cover_frames": 8,
+  "frames": 2045,
+  "fps": 30,
+  "source_size": [
+    1080,
+    1920
+  ],
+  "delivery_size": [
+    1080,
+    1920
+  ],
+  "upscaled": false,
+  "loudness_lufs": -13.9,
+  "true_peak_dbtp": -1.6,
+  "cover_readback_error": 2.502,
+  "caption_font": "Rockwell Bold",
+  "highlight": "#FFAEBD",
+  "caption_groups": 92,
+  "shortest_caption_seconds": 0.466,
+  "sha256": "92908641620ffb44e5389b98217334cded2aca5727ea15c7205382ea2eaab4ce",
+  "blend_sha256": "bcf3552a3e5305a1fb44ff4c97c2453ca3f3eb60b17ade622d8c084cd802f487",
+  "checked_cast": 5,
+  "engine": "EEVEE",
+  "samples": 16,
+  "video_codec": "H.264",
+  "audio_codec": "48 kHz stereo AAC",
+  "episode": "EP22",
+  "title": "Carol's Ninja Ambush"
+}

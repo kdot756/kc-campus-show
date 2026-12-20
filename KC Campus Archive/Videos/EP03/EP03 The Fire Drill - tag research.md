@@ -1,0 +1,159 @@
+# EP03 The Fire Drill - tag research
+
+Queries: roblox story, fire drill, roblox boss fight, fire alarm prank roblox, college dorm roblox story, roblox story funny
+Ranking Shorts read: 21
+
+## Autocomplete
+- fire alarms in roblox
+- roblox story sus
+- roblox story animation
+- fire drill sound
+- fire drill at school
+- fire drill melanie martinez
+- fire drill alarm
+- fire drill sound alarm
+- roblox boss fight
+- roblox boss fight music
+- roblox boss fight music id
+- roblox boss fighting stages ost
+- fire alarm test roblox
+- roblox story funny
+- roblox story funny moments
+- roblox story funny berry avenue
+- roblox story funny shorts
+- roblox story super funny
+- roblox story
+- roblox storytime
+- roblox story enemies to lovers
+- roblox story berry avenue
+- roblox story gay
+- roblox story bl
+- roblox story but the main character has a brain
+- roblox story games
+- roblox story asmr
+- roblox story animation full movie
+- roblox story abusive dad
+- roblox story army
+- roblox story all parts
+- roblox story animation gay
+- roblox story aura
+- roblox story asmr slime
+- roblox story appropriate
+- roblox story slime
+- roblox story scary
+- roblox story shorts
+- roblox story sus bed gulp gulp gulp
+- roblox story sad
+- roblox story step brother
+- roblox story song
+- roblox story singing
+- roblox story sleepover
+- roblox story movie
+- roblox story mica
+- roblox story mafia
+- roblox story mlm
+- roblox story music
+- roblox story mode
+- roblox story mafia boss
+- roblox story music video
+- roblox story makeup
+- roblox story making out
+- fire drill
+- fire drill for kindergarten at school
+- fire drill the office
+- fire drill for preschool
+- fire drill veeze
+- fire drill alarm sound
+
+## Tags used by ranking Shorts (count)
+- fire (3)
+- drill (2)
+- school (2)
+- emergency (2)
+- pulling (1)
+- t-bar (1)
+- simplex (1)
+- truealert (1)
+- code (1)
+- 12 (1)
+- annuncatior (1)
+- how (1)
+- to (1)
+- preform (1)
+- alarm (1)
+- pull (1)
+- station (1)
+- alert (1)
+- horn (1)
+- strobe (1)
+- bell (1)
+- speaker (1)
+- evac (1)
+- voice (1)
+- building (1)
+- life (1)
+- safety (1)
+- communication (1)
+- system (1)
+- test (1)
+- control (1)
+- panel (1)
+- facp (1)
+- smoke (1)
+- detector (1)
+- exit (1)
+- signal (1)
+- sign (1)
+- s.e.r. (1)
+- sprinkler (1)
+- flow (1)
+- reset (1)
+- the office (1)
+- the office full episodes (1)
+- rainn wilson (1)
+- john krasinski (1)
+- steve carell (1)
+- michael scott (1)
+- the office fire drill (1)
+- jim and dwight pranks (1)
+
+## Hashtags (used by, measured reach)
+- #shorts (4, 1.9B)
+- #roblox (3, 86M)
+- #viral (2, 939M)
+- #roleplay (2, 2.7M)
+- #robloxmemes (2, 2.1M)
+- #13 (1, None)
+- #theoffice (1, 109K)
+- #usa (1, 23M)
+- #peacocktv (1, 18K)
+- #firedrillsafety (1, 100)
+- #emergencypreparedness (1, 113K)
+- #workplacesafety (1, 112K)
+- #howtofiredrill (1, None)
+- #safetyfirst (1, 736K)
+- #firedrillguide (1, None)
+- #firesafetytips (1, 5K)
+- #safetytraining (1, 48K)
+- #firedrillplanning (1, None)
+- #firedrillsteps (1, None)
+- #trailer (1, 2.6M)
+- #simulator (1, 2M)
+- #robloxgaming (1, 760K)
+- #raysmod (1, 1.2K)
+- #firealarm (1, 28K)
+- #aesthetic (1, 14M)
+
+## Top videos
+- 26486263 views: How teachers expect us to exit a school during a fire (Jack Pop)
+- 13977078 views: When you go to McDonald's (meme) ROBLOX (Olympus Stuff)
+- 9378263 views: Dummy Pulls Fire Alarms with BRUSH (OnlyIfYouKnw)
+- 8885789 views: I ain’t your momma meme 🤪 || Roblox trend! #Shorts​ (Olympus Stuff)
+- 5470759 views: School Fire Drill #13 | Simplex! (S.E.R. Safety)
+- 1797522 views: Fire Drill (Erin Marcks)
+- 926628 views: Riddle Elementary School Fire Drill [10-08-15] (Rochester Sentinel)
+- 667588 views: The First Fire Drill - The Office US (The Office)
+- 122280 views: [Still up to date lol] How to obliterate Phillip the everlasting boss fight | Roblox Pizza Game (Delvano Elvin)
+- 57843 views: How to Conduct a Fire Drill and Save Lives (TRADESAFE)
+- 22661 views: POV: When You Accidentally pull the fire alarm. (REACHED 17K VIEWS) (Cody Studio Manage Roblox)
+- 22555 views: Roblox Fire Alarm Testing At School (EuroMatrixKung)

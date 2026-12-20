@@ -1,0 +1,68 @@
+[
+  {
+    "who": "KC",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_multilingual_v2",
+    "file": "adam/KC.mp3",
+    "flow_id": "vlbsb0XLcnZ1LVNRw2Ii",
+    "session_id": "OhyIornZkRtlcML0DcVY",
+    "generation_id": "ae37fUgI8K6ME2XrecqK",
+    "duration_secs": 19.272562358276645
+  },
+  {
+    "who": "Coach",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_v3",
+    "file": "adam/Coach.mp3",
+    "flow_id": "mNjkQ8Z6gjY48ATqQwFl",
+    "session_id": "NUsYEDSs0t4QWTuoFTGG",
+    "generation_id": "gmCj70uJgFL6Fpn0cycj",
+    "duration_secs": 17.04
+  },
+  {
+    "who": "Mir",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_v3",
+    "file": "adam/Mir.mp3",
+    "flow_id": "oRXzpTzWyAZHJEbmy69z",
+    "session_id": "EEVOuyZGtQCBKk5FWpOI",
+    "generation_id": "KZgpAnemQA3qRTaydt69",
+    "duration_secs": 30.96
+  },
+  {
+    "who": "Wayne",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_multilingual_v2",
+    "file": "adam/Wayne.mp3",
+    "flow_id": "JSBTIUhVMnNKZBFroRHJ",
+    "session_id": "wunr0w88yWCfmHRmfvfF",
+    "generation_id": "wPJKLOegKMbk6aMaipg2",
+    "duration_secs": 2.5541950113378684
+  },
+  {
+    "who": "Michael",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_v3",
+    "file": "adam/Michael.mp3",
+    "flow_id": "jnie9t5Rack1Ktpr3Q5G",
+    "session_id": "u4Ck4hQcMqAGXC2Zau2h",
+    "generation_id": "JESbm9es86kbwwE2eRKQ",
+    "duration_secs": 32.16
+  },
+  {
+    "who": "Terry",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model": "eleven_multilingual_v2",
+    "file": "adam/Terry.mp3",
+    "flow_id": "y3jKNLqihhDgSqKT0B4x",
+    "session_id": "r5wZ0lY1l0Ul87rKF6pa",
+    "generation_id": "zh0DvPnjUlQ7yQRoTc3h",
+    "duration_secs": 6.501587301587302
+  }
+]

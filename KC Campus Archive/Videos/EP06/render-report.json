@@ -1,0 +1,20 @@
+{
+  "output": "KC-Campus-Show-EP06-The-Mandatory-Hall-Meeting.mp4",
+  "seconds": 69.967,
+  "frames": 2099,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.2,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.29,
+  "captionFont": "Franklin Gothic Demi Cond",
+  "captionColor": "#C69CFF",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "9c8fbe1b034ffa55dd18e8859db95c48a748bb6dbc0e2669a58788faa3f535e9",
+  "sourceCleanup": "Spatial denoising before captions with a stronger pass in the office"
+}

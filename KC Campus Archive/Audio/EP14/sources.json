@@ -1,0 +1,69 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "Mir snuck into the campus dining hall at three A.M. with a dorm waffle iron. We ended up cooking for our lives against a nineteen-seventy-four ghost chef. Yo, Wayne—where's my honey bun? I literally left it on the counter before rounds. Let's just make two waffles and dip before Mr. M wakes up. Three A.M. inside the Oakridge State dining hall. Mir plugged his waffle iron straight into the main kitchen breaker. Say less. Business one-oh-one—give the customer what they actually want.",
+    "model": "eleven_multilingual_v2",
+    "prompt": "Mir snuck into the campus dining hall at three A.M. with a dorm waffle iron. We ended up cooking for our lives against a nineteen-seventy-four ghost chef.\nYo, Wayne—where's my honey bun? I literally left it on the counter before rounds.\nLet's just make two waffles and dip before Mr. M wakes up.\nThree A.M. inside the Oakridge State dining hall. Mir plugged his waffle iron straight into the main kitchen breaker.\nSay less. Business one-oh-one—give the customer what they actually want."
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "text": "I.D.K. gang. Plus the dining hall is closed, so we're all starving, gang. I've seen this before, gang. Seventy-four midnight shift. Chef Barnaby only passes food with real secret-menu seasoning, gang.",
+    "prompt": "I.D.K. gang. Plus the dining hall is closed, so we're all starving, gang.\nI've seen this before, gang. Seventy-four midnight shift. Chef Barnaby only passes food with real secret-menu seasoning, gang.",
+    "model": "eleven_multilingual_v2"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Speak for yourself, Erkle! Watch a genius eat for free! I supercharged this dorm waffle iron using a microwave transformer, two copper pennies, and a broken Xbox power brick! Cooks a Belgian waffle in point-four seconds! My heating coils! This ghost just shorted out my Xbox power brick!",
+    "prompt": "[playfully] Speak for yourself, Erkle! Watch a genius eat for free!\n[excited] I supercharged this dorm waffle iron using a microwave transformer, two copper pennies, and a broken Xbox power brick! Cooks a Belgian waffle in point-four seconds!\n[frustrated] My heating coils! This ghost just shorted out my Xbox power brick!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Stop calling me Erkle, bro! And breaking into the dining hall after hours is literally trespassing and petty theft! Bro summoned a ghost chef from nineteen-seventy-four with two pennies. Trash engineer.",
+    "prompt": "[annoyed] Stop calling me Erkle, bro! And breaking into the dining hall after hours is literally trespassing and petty theft!\n[sarcastic] Bro summoned a ghost chef from nineteen-seventy-four with two pennies. Trash engineer."
+  },
+  {
+    "who": "Chef Barnaby",
+    "file": "adam/Barnaby.mp3",
+    "pitch": 0.9,
+    "tempo": 1.1,
+    "model": "eleven_v3",
+    "text": "Who dares wake Chef Barnaby of Sub-Level Lab Four?! Beat me in a waffle cook-off, or stay trapped in my kitchen forever! Cinnamon sugar… just like nineteen-seventy-four. Order up!",
+    "prompt": "[booming] Who dares wake Chef Barnaby of Sub-Level Lab Four?! Beat me in a waffle cook-off, or stay trapped in my kitchen forever!\n[delighted] Cinnamon sugar… just like nineteen-seventy-four. Order up!"
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "model": "eleven_multilingual_v2",
+    "text": "Morning, fellas. Now see, back when I did my bid upstate, kitchen duty was way quieter than this—y'all opening a breakfast spot? Never mind, I don't even want to know.",
+    "prompt": "Morning, fellas. Now see, back when I did my bid upstate, kitchen duty was way quieter than this—y'all opening a breakfast spot? Never mind, I don't even want to know."
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why does my dining hall smell like burnt electronics at three A.M.?! You're fired! You're all FIRED!",
+    "prompt": "[shouting] Why does my dining hall smell like burnt electronics at three A.M.?! You're fired! You're all FIRED!"
+  }
+]

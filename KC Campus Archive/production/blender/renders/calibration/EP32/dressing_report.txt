@@ -1,0 +1,36 @@
+{
+  "set_counts": [],
+  "extras": [],
+  "assets": [],
+  "issues": [
+    "Missing set dressing metadata",
+    "Shot missing valid set_id CAM_WIDE_01 \u00b7 L01 1",
+    "Shot missing valid set_id CAM_TRACK_02 \u00b7 L01 2",
+    "Shot missing valid set_id CAM_WIDE_03 \u00b7 L01 3",
+    "Shot missing valid set_id CAM_ECU_04 \u00b7 L02 1",
+    "Shot missing valid set_id CAM_TRACK_05 \u00b7 L02 2",
+    "Shot missing valid set_id CAM_ECU_06 \u00b7 L03 1",
+    "Shot missing valid set_id CAM_TRACK_07 \u00b7 L03 2",
+    "Shot missing valid set_id CAM_ECU_08 \u00b7 L04 1",
+    "Shot missing valid set_id CAM_TRACK_09 \u00b7 L04 2",
+    "Shot missing valid set_id CAM_ECU_10 \u00b7 L05 1",
+    "Shot missing valid set_id CAM_TRACK_11 \u00b7 L05 2",
+    "Shot missing valid set_id CAM_ECU_12 \u00b7 L06a 1",
+    "Shot missing valid set_id CAM_TRACK_13 \u00b7 L06a 2",
+    "Shot missing valid set_id CAM_ECU_14 \u00b7 L06b 1",
+    "Shot missing valid set_id CAM_OTS_15 \u00b7 L07 1",
+    "Shot missing valid set_id CAM_WIDE_16 \u00b7 L08 1",
+    "Shot missing valid set_id CAM_TRACK_17 \u00b7 L08 2",
+    "Shot missing valid set_id CAM_WIDE_18 \u00b7 L09 1",
+    "Shot missing valid set_id CAM_TRACK_19 \u00b7 L09 2",
+    "Shot missing valid set_id CAM_ECU_20 \u00b7 L10 1",
+    "Shot missing valid set_id CAM_TRACK_21 \u00b7 L10 2",
+    "Shot missing valid set_id CAM_ECU_22 \u00b7 L10 3",
+    "Shot missing valid set_id CAM_OTS_23 \u00b7 L11 1",
+    "Shot missing valid set_id CAM_TRACK_24 \u00b7 L11 2",
+    "Shot missing valid set_id CAM_WIDE_25 \u00b7 L12 1",
+    "Shot missing valid set_id CAM_TRACK_26 \u00b7 L12 2"
+  ],
+  "passed": false
+}
+FAIL: 27 issue(s)

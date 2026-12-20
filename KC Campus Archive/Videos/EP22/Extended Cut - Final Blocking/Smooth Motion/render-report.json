@@ -1,0 +1,30 @@
+{
+  "episode": "EP22",
+  "revision": "Smooth character and camera motion",
+  "source_scene_sha256": "133497b617b7a72acf3cd3d69e5f355fb3a9f0591e11c9f67ac6fd9f30fdefac",
+  "blend_sha256": "44ea503e3b268494f63b89dc98b987c04a24ed99aa79ce3ca220800ed9707e65",
+  "video_sha256": "c5d9ef39e912a6f8da96520602219d492de6beb0e6a0eed19a1917591e39036b",
+  "seconds": 71.0,
+  "frames": 2130,
+  "picture_frames": 2122,
+  "cover_frames": 8,
+  "source_size": [
+    1080,
+    1920
+  ],
+  "delivered_size": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "samples": 16,
+  "engine": "EEVEE / OpenGL",
+  "loudness_lufs": -13.9,
+  "true_peak_dbtp": -1.8,
+  "cover_readback_error": 2.5113091563786005,
+  "removed_seconds": 3.1666666666666665,
+  "preserved_dialogue_lines": 15,
+  "preserved_rematch_seconds": 6,
+  "caption_font": "Rockwell Bold",
+  "highlight": "#FFAEBD"
+}

@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "errors": [],
+  "events": {},
+  "frames": 2288,
+  "shots": 50,
+  "sound_strips": 17,
+  "audited_door_frames": 57,
+  "peak_visible_cast": 5,
+  "closest_root_clearance": 0.8127,
+  "doors": {
+    "phone_transfer_1141": 1,
+    "phone_transfer_1172": 1,
+    "exit_y": 5.24,
+    "milk_pick_open_degrees": 97.0
+  },
+  "contacts": {
+    "cup": [
+      {
+        "action": "Mir takes the red cup from the snack table",
+        "f": 533,
+        "target": "Mir_HandL",
+        "constraint": "Mir_HandL",
+        "grip_error": 0.08672
+      }
+    ],
+    "bottle": [
+      {
+        "action": "Mir takes the grape bottle",
+        "f": 1329,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR",
+        "grip_error": 0.34941
+      },
+      {
+        "action": "release",
+        "f": 1432,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR"
+      }
+    ],
+    "wings": [
+      {
+        "action": "held from entry",
+        "f": 145,
+        "target": "Wayne_HandR",
+        "constraint": "Wayne_HandR",
+        "grip_error": 0.05155
+      },
+      {
+        "action": "release",
+        "f": 1264,
+        "target": "Wayne_HandR",
+        "constraint": "Wayne_HandR"
+      }
+    ],
+    "milk": [
+      {
+        "action": "Michael takes the milk from the open fridge",
+        "f": 1705,
+        "target": "Michael_HandR",
+        "constraint": "Michael_HandR",
+        "grip_error": 0.24037
+      }
+    ],
+    "wayne_phone": [
+      {
+        "action": "held from entry",
+        "f": 145,
+        "target": "Wayne_HandL",
+        "constraint": "Wayne_HandL",
+        "grip_error": 0.07407
+      }
+    ],
+    "zoe_phone": [
+      {
+        "action": "held from entry",
+        "f": 798,
+        "target": "Zoe_HandL",
+        "constraint": "Zoe_HandL",
+        "grip_error": 0.06038
+      },
+      {
+        "action": "release",
+        "f": 1141,
+        "target": "Zoe_HandL",
+        "constraint": "Zoe_HandL"
+      },
+      {
+        "action": "Zoe transfers the phone to Mir",
+        "f": 1141,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR",
+        "grip_error": 0.13035
+      },
+      {
+        "action": "release",
+        "f": 1172,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR"
+      },
+      {
+        "action": "Mir returns the phone to Zoe",
+        "f": 1172,
+        "target": "Zoe_HandL",
+        "constraint": "Zoe_HandL.001",
+        "grip_error": 0.16202
+      }
+    ]
+  },
+  "scene_sha256": "0e8625614b17b533d360c1b055c8ef00d887312fe00a25610781c7197664430d",
+  "script_sha256": "4bfb28dca5de722cd549e005927d1c03fd0ce688ce46d16b65424154679ddc64",
+  "timeline_sha256": "691284e2696f86fcc3af25ab7eb2d9947c8fbfe76563c33f7e877dda26ef3ccf",
+  "checks": "All-frame proximity for heads, torsos, hands, selected solid geometry and camera. Physical handoff switch and door angles."
+}

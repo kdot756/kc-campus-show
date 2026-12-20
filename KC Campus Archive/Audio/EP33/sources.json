@@ -1,0 +1,91 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "My best friend told Santa our roommate had superior rizz—and triggered a full-scale North Pole laser shootout! My bad, Santa—total accident! Let Meer explain! Down! Behind the car! Bro, he just vaporized the hood ornament! Mir, slide under that conveyor! Michael, quit counting violations and jump! Caldie, we need cover! Cover me! Business one-oh-one—a wish under duress is void! Mir, boost me! Michael, take the window! I'll block the lasers with my textbook. Ring that bell before he reloads!",
+    "prompt": "My best friend told Santa our roommate had superior rizz—and triggered a full-scale North Pole laser shootout!\nMy bad, Santa—total accident! Let Meer explain!\nDown! Behind the car! Bro, he just vaporized the hood ornament! Mir, slide under that conveyor! Michael, quit counting violations and jump! Caldie, we need cover!\nCover me! Business one-oh-one—a wish under duress is void! Mir, boost me! Michael, take the window! I'll block the lasers with my textbook. Ring that bell before he reloads!"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "Open the window, gang! She's making me knit ugly sweaters! Save me, gang! I.D.K. gang. Thanks for the save! Gang, the cookies were worth it.",
+    "prompt": "Open the window, gang! She's making me knit ugly sweaters! Save me, gang!\nI.D.K. gang. Thanks for the save!\nGang, the cookies were worth it."
+  },
+  {
+    "who": "Santa Claus",
+    "file": "adam/SantaClaus.mp3",
+    "pitch": 0.91,
+    "tempo": 1.22,
+    "model": "eleven_v3",
+    "text": "Ho-ho-nooo… she locked me out of my own workshop for a guy in an orange tee! Nobody steals Mrs. Claus! Open fire, boys!",
+    "prompt": "Ho-ho-nooo… she locked me out of my own workshop for a guy in an orange tee!\nNobody steals Mrs. Claus! Open fire, boys!"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Basically, Santa, she ditched you because Wayne has superior rizz, Erkle! Duck, Erkle! Caldie, take the blasters! KC, I got your boost! Use the snowbank as a ramp! Go, go! I'll keep Santa looking this way!",
+    "prompt": "Basically, Santa, she ditched you because Wayne has superior rizz, Erkle!\nDuck, Erkle! Caldie, take the blasters! KC, I got your boost! Use the snowbank as a ramp! Go, go! I'll keep Santa looking this way!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 210,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Bro, why would you phrase it like that?! You just put us on the permanent naughty list! Down! He's coming back armed! Got the bell! I officially reverse Wayne's wish!",
+    "prompt": "Bro, why would you phrase it like that?! You just put us on the permanent naughty list! Down! He's coming back armed!\nGot the bell! I officially reverse Wayne's wish!",
+    "minimum_pitch": 0.85
+  },
+  {
+    "who": "Caldie",
+    "file": "adam/Caldie.mp3",
+    "model": "eleven_v3",
+    "target_hz": 265,
+    "minimum_pitch": 0.9,
+    "maximum_pitch": 2.02,
+    "tempo": 1.1,
+    "text": "Hey! You singed my purple hoodie! Burna Mode—ACTIVATED! Catch this! And this!",
+    "prompt": "Hey! You singed my purple hoodie! Burna Mode—ACTIVATED! Catch this! And this!"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/DeanVance.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why are there reindeer tracks and laser burns in my parking lot?! You're fired! You're all FIRED!",
+    "prompt": "Why are there reindeer tracks and laser burns in my parking lot?! You're fired! You're all FIRED!"
+  },
+  {
+    "who": "Mrs. Claus",
+    "file": "adam/MrsClaus.mp3",
+    "target_hz": 285,
+    "maximum_pitch": 2.1,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Oh, my! Santa, darling, what was I doing?! And who ate all my gingerbread cookies?!",
+    "prompt": "Oh, my! Santa, darling, what was I doing?! And who ate all my gingerbread cookies?!"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 300,
+    "maximum_pitch": 2.3,
+    "tempo": 1.25,
+    "model": "eleven_multilingual_v2",
+    "text": "Good hustle, Wilt. Let's bounce before he checks his cookie jar, ion really care.",
+    "prompt": "Good hustle, Wilt. Let's bounce before he checks his cookie jar, ion really care."
+  }
+]

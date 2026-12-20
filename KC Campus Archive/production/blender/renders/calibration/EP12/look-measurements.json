@@ -1,0 +1,738 @@
+{
+  "samples": [
+    {
+      "f0": 1,
+      "f1": 67,
+      "camera": "CAM_WIDE_01 \u00b7 L01 \u00b7 Buried stairs reveal the dome",
+      "frame": 33,
+      "metrics": {
+        "contrast": 0.13765706706865768,
+        "saturation": 0.28556999495996993,
+        "near_white": 0.0175438850308642,
+        "mean_luma": 0.5935713969382787
+      }
+    },
+    {
+      "f0": 67,
+      "f1": 132,
+      "camera": "CAM_TRACK_02 \u00b7 L01b \u00b7 Mir runs from the receiver",
+      "frame": 99,
+      "metrics": {
+        "contrast": 0.17760093131080076,
+        "saturation": 0.25481374431191356,
+        "near_white": 0.023557581018518518,
+        "mean_luma": 0.59725472313171
+      }
+    },
+    {
+      "f0": 132,
+      "f1": 201,
+      "camera": "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome",
+      "frame": 166,
+      "metrics": {
+        "contrast": 0.21322478327865688,
+        "saturation": 0.17628425707673,
+        "near_white": 0.010656346450617284,
+        "mean_luma": 0.6040739001152108
+      }
+    },
+    {
+      "f0": 201,
+      "f1": 270,
+      "camera": "CAM_ECU_04 \u00b7 L02b \u00b7 KC and the shovel handle",
+      "frame": 235,
+      "metrics": {
+        "contrast": 0.21522410840202646,
+        "saturation": 0.30735918753256103,
+        "near_white": 0.0001572145061728395,
+        "mean_luma": 0.30495602646746134
+      }
+    },
+    {
+      "f0": 270,
+      "f1": 345,
+      "camera": "CAM_OTS_05 \u00b7 L03 \u00b7 Throw the spare shovel",
+      "frame": 307,
+      "metrics": {
+        "contrast": 0.21960337236178532,
+        "saturation": 0.18151230821096653,
+        "near_white": 0.014290123456790123,
+        "mean_luma": 0.591457815946611
+      }
+    },
+    {
+      "f0": 345,
+      "f1": 420,
+      "camera": "CAM_WIDE_06 \u00b7 L04 \u00b7 Mir shows off the heat drone",
+      "frame": 382,
+      "metrics": {
+        "contrast": 0.21331675925655136,
+        "saturation": 0.24247001051906072,
+        "near_white": 0.009304108796296296,
+        "mean_luma": 0.5800725925946743
+      }
+    },
+    {
+      "f0": 420,
+      "f1": 495,
+      "camera": "CAM_TRACK_07 \u00b7 L04b \u00b7 Button press and lift-off",
+      "frame": 457,
+      "metrics": {
+        "contrast": 0.21315576350267246,
+        "saturation": 0.22169972427133083,
+        "near_white": 0.014225501543209876,
+        "mean_luma": 0.6166185082548172
+      }
+    },
+    {
+      "f0": 495,
+      "f1": 569,
+      "camera": "CAM_ECU_08 \u00b7 L05 \u00b7 Michael clocks the violation",
+      "frame": 531,
+      "metrics": {
+        "contrast": 0.17842345551060923,
+        "saturation": 0.3695261701906476,
+        "near_white": 0.0,
+        "mean_luma": 0.2639413615217079
+      }
+    },
+    {
+      "f0": 569,
+      "f1": 643,
+      "camera": "CAM_OTS_09 \u00b7 L05b \u00b7 The blue RA Code book",
+      "frame": 605,
+      "metrics": {
+        "contrast": 0.2390762627080986,
+        "saturation": 0.31362823249695504,
+        "near_white": 0.046082658179012345,
+        "mean_luma": 0.4879903118514361
+      }
+    },
+    {
+      "f0": 643,
+      "f1": 688,
+      "camera": "CAM_WIDE_10 \u00b7 L06 \u00b7 Mir points at the sky",
+      "frame": 665,
+      "metrics": {
+        "contrast": 0.20429195079033532,
+        "saturation": 0.2887784350148809,
+        "near_white": 0.012934510030864198,
+        "mean_luma": 0.5692360681473422
+      }
+    },
+    {
+      "f0": 688,
+      "f1": 733,
+      "camera": "CAM_TRACK_11 \u00b7 L06b \u00b7 Receiver locks onto the old grid",
+      "frame": 710,
+      "metrics": {
+        "contrast": 0.15276196528306943,
+        "saturation": 0.5513598830111585,
+        "near_white": 0.010834780092592592,
+        "mean_luma": 0.4155424569274533
+      }
+    },
+    {
+      "f0": 733,
+      "f1": 748,
+      "camera": "CAM_WIDE_12 \u00b7 Impact \u00b7 Dome hits Miller Hall",
+      "frame": 740,
+      "metrics": {
+        "contrast": 0.1463440285132045,
+        "saturation": 0.333718927706852,
+        "near_white": 0.009068769290123457,
+        "mean_luma": 0.5690662488093329
+      }
+    },
+    {
+      "f0": 748,
+      "f1": 805,
+      "camera": "CAM_ECU_13 \u00b7 L07 \u00b7 Chloe interrupts Mir",
+      "frame": 776,
+      "metrics": {
+        "contrast": 0.16133517246556126,
+        "saturation": 0.15693610054568213,
+        "near_white": 0.025493344907407407,
+        "mean_luma": 0.5783655231120541
+      }
+    },
+    {
+      "f0": 805,
+      "f1": 862,
+      "camera": "CAM_OTS_14 \u00b7 L07b \u00b7 Mir freezes",
+      "frame": 833,
+      "metrics": {
+        "contrast": 0.1936497939140636,
+        "saturation": 0.22167190024031558,
+        "near_white": 0.10463782793209876,
+        "mean_luma": 0.642748270341416
+      }
+    },
+    {
+      "f0": 862,
+      "f1": 919,
+      "camera": "CAM_TRACK_15 \u00b7 L07c \u00b7 A frozen latte in her hand",
+      "frame": 890,
+      "metrics": {
+        "contrast": 0.18324487351014204,
+        "saturation": 0.20317895210316406,
+        "near_white": 0.07231240354938272,
+        "mean_luma": 0.5928222340664854
+      }
+    },
+    {
+      "f0": 919,
+      "f1": 979,
+      "camera": "CAM_ECU_16 \u00b7 L08 \u00b7 Robotic salute and panic sweat",
+      "frame": 948,
+      "metrics": {
+        "contrast": 0.1781449999252845,
+        "saturation": 0.24423967795870333,
+        "near_white": 0.05143614969135803,
+        "mean_luma": 0.6873270478590303
+      }
+    },
+    {
+      "f0": 979,
+      "f1": 1038,
+      "camera": "CAM_TRACK_17 \u00b7 L08b \u00b7 Chloe clears the frame",
+      "frame": 1008,
+      "metrics": {
+        "contrast": 0.14647236957960538,
+        "saturation": 0.12458093091408252,
+        "near_white": 0.08850694444444444,
+        "mean_luma": 0.6369748368499544
+      }
+    },
+    {
+      "f0": 1038,
+      "f1": 1110,
+      "camera": "CAM_OTS_18 \u00b7 L09 \u00b7 KC calls Mir out",
+      "frame": 1073,
+      "metrics": {
+        "contrast": 0.24580336884081305,
+        "saturation": 0.15340347633822332,
+        "near_white": 0.20619454089506173,
+        "mean_luma": 0.6256732131717417
+      }
+    },
+    {
+      "f0": 1110,
+      "f1": 1181,
+      "camera": "CAM_WIDE_19 \u00b7 L09b \u00b7 KC hits the check-in desk",
+      "frame": 1145,
+      "metrics": {
+        "contrast": 0.16141551139579416,
+        "saturation": 0.25817879111164893,
+        "near_white": 0.00032118055555555556,
+        "mean_luma": 0.4573331776101813
+      }
+    },
+    {
+      "f0": 1181,
+      "f1": 1235,
+      "camera": "CAM_TRACK_20 \u00b7 L10 \u00b7 Mir backs up with the smoking remote",
+      "frame": 1207,
+      "metrics": {
+        "contrast": 0.2239408216308036,
+        "saturation": 0.2208702463938848,
+        "near_white": 0.19693962191358025,
+        "mean_luma": 0.6196132939512362
+      }
+    },
+    {
+      "f0": 1235,
+      "f1": 1288,
+      "camera": "CAM_ECU_21 \u00b7 L10b \u00b7 Smoldering controller and Mir's reaction",
+      "frame": 1261,
+      "metrics": {
+        "contrast": 0.24257613249529653,
+        "saturation": 0.20247907612489127,
+        "near_white": 0.3440755208333333,
+        "mean_luma": 0.6793256229962487
+      }
+    },
+    {
+      "f0": 1288,
+      "f1": 1342,
+      "camera": "CAM_OTS_22 \u00b7 L10c \u00b7 Fogged doors stop Mir",
+      "frame": 1314,
+      "metrics": {
+        "contrast": 0.2354129606710261,
+        "saturation": 0.3021312411222442,
+        "near_white": 0.05863184799382716,
+        "mean_luma": 0.5456726882557281
+      }
+    },
+    {
+      "f0": 1342,
+      "f1": 1417,
+      "camera": "CAM_TRACK_23 \u00b7 L11 \u00b7 Wayne enters in flip-flops",
+      "frame": 1379,
+      "metrics": {
+        "contrast": 0.18215548592837724,
+        "saturation": 0.3097222842824267,
+        "near_white": 0.00332079475308642,
+        "mean_luma": 0.4813219729480642
+      }
+    },
+    {
+      "f0": 1417,
+      "f1": 1482,
+      "camera": "CAM_OTS_24 \u00b7 L12 \u00b7 The 1974 Blizzard Dome",
+      "frame": 1449,
+      "metrics": {
+        "contrast": 0.18575418260202767,
+        "saturation": 0.23364029999832728,
+        "near_white": 0.012561728395061728,
+        "mean_luma": 0.5004350831643597
+      }
+    },
+    {
+      "f0": 1482,
+      "f1": 1547,
+      "camera": "CAM_WIDE_25 \u00b7 L12b \u00b7 Wayne gestures at the snow-packed doors",
+      "frame": 1514,
+      "metrics": {
+        "contrast": 0.22967886020104472,
+        "saturation": 0.32808935121053495,
+        "near_white": 0.025853587962962964,
+        "mean_luma": 0.5142370082942295
+      }
+    },
+    {
+      "f0": 1547,
+      "f1": 1592,
+      "camera": "CAM_ECU_26 \u00b7 L13 \u00b7 KC cuts the lore",
+      "frame": 1569,
+      "metrics": {
+        "contrast": 0.2050093117694649,
+        "saturation": 0.22188815820007182,
+        "near_white": 0.003360821759259259,
+        "mean_luma": 0.33075012326927783
+      }
+    },
+    {
+      "f0": 1592,
+      "f1": 1637,
+      "camera": "CAM_TRACK_27 \u00b7 L13b \u00b7 Icicle breaks above KC",
+      "frame": 1614,
+      "metrics": {
+        "contrast": 0.14956121362496108,
+        "saturation": 0.18699154779411556,
+        "near_white": 0.10111304012345679,
+        "mean_luma": 0.6814189238495852
+      }
+    },
+    {
+      "f0": 1637,
+      "f1": 1691,
+      "camera": "CAM_ECU_28 \u00b7 L14 \u00b7 The bowling ball solution",
+      "frame": 1663,
+      "metrics": {
+        "contrast": 0.18159031428972075,
+        "saturation": 0.43934844870697476,
+        "near_white": 0.0028038194444444443,
+        "mean_luma": 0.4908763639709688
+      }
+    },
+    {
+      "f0": 1691,
+      "f1": 1745,
+      "camera": "CAM_OTS_29 \u00b7 L14b \u00b7 Wayne sips his coffee",
+      "frame": 1717,
+      "metrics": {
+        "contrast": 0.19662509286544166,
+        "saturation": 0.34858696842813097,
+        "near_white": 0.002003279320987654,
+        "mean_luma": 0.45847617666293894
+      }
+    },
+    {
+      "f0": 1745,
+      "f1": 1802,
+      "camera": "CAM_WIDE_30 \u00b7 L15 \u00b7 Dean Vance from the corridor",
+      "frame": 1773,
+      "metrics": {
+        "contrast": 0.18394047527332388,
+        "saturation": 0.20556118717139943,
+        "near_white": 0.038237847222222225,
+        "mean_luma": 0.5711949182364464
+      }
+    },
+    {
+      "f0": 1802,
+      "f1": 1859,
+      "camera": "CAM_ECU_31 \u00b7 L15b \u00b7 You boys are fired",
+      "frame": 1830,
+      "metrics": {
+        "contrast": 0.22170170035427017,
+        "saturation": 0.26653377178366733,
+        "near_white": 0.029616608796296295,
+        "mean_luma": 0.45644835906657605
+      }
+    },
+    {
+      "f0": 1859,
+      "f1": 1931,
+      "camera": "CAM_OTS_32 \u00b7 L16 \u00b7 Business Law through the doors",
+      "frame": 1894,
+      "metrics": {
+        "contrast": 0.19813323900850605,
+        "saturation": 0.20315438756479653,
+        "near_white": 0.019995659722222222,
+        "mean_luma": 0.520253484956555
+      }
+    },
+    {
+      "f0": 1931,
+      "f1": 1955,
+      "camera": "CAM_TRACK_33 \u00b7 Climax \u00b7 Textbook hits the receiver",
+      "frame": 1942,
+      "metrics": {
+        "contrast": 0.1470669892344795,
+        "saturation": 0.5633534593776194,
+        "near_white": 0.01799238040123457,
+        "mean_luma": 0.4572914578423616
+      }
+    },
+    {
+      "f0": 1955,
+      "f1": 2005,
+      "camera": "CAM_WIDE_34 \u00b7 L17 \u00b7 Sunny steps and a clean catch",
+      "frame": 1979,
+      "metrics": {
+        "contrast": 0.1846558905614983,
+        "saturation": 0.1972222671179532,
+        "near_white": 0.01048804012345679,
+        "mean_luma": 0.6033943898293368
+      }
+    },
+    {
+      "f0": 2005,
+      "f1": 2055,
+      "camera": "CAM_TRACK_35 \u00b7 L17b \u00b7 KC catches Mir's reaction",
+      "frame": 2029,
+      "metrics": {
+        "contrast": 0.21787311692148736,
+        "saturation": 0.17063384509990084,
+        "near_white": 0.021375868055555556,
+        "mean_luma": 0.6119918766016622
+      }
+    },
+    {
+      "f0": 2055,
+      "f1": 2108,
+      "camera": "CAM_OTS_36 \u00b7 L18 \u00b7 Dean checks his watch",
+      "frame": 2081,
+      "metrics": {
+        "contrast": 0.21126231982246016,
+        "saturation": 0.28544109671508405,
+        "near_white": 0.03462577160493827,
+        "mean_luma": 0.3963793899834712
+      }
+    },
+    {
+      "f0": 2108,
+      "f1": 2161,
+      "camera": "CAM_WIDE_37 \u00b7 L18b \u00b7 Dean heads into the lobby",
+      "frame": 2134,
+      "metrics": {
+        "contrast": 0.21633325797457792,
+        "saturation": 0.2005307670845274,
+        "near_white": 0.030791377314814815,
+        "mean_luma": 0.5864708348521619
+      }
+    },
+    {
+      "f0": 2161,
+      "f1": 2236,
+      "camera": "CAM_ECU_38 \u00b7 L19 \u00b7 The shovel comes back",
+      "frame": 2198,
+      "metrics": {
+        "contrast": 0.22025991999294953,
+        "saturation": 0.1925261120776471,
+        "near_white": 0.02877314814814815,
+        "mean_luma": 0.602020018603653
+      }
+    },
+    {
+      "f0": 2236,
+      "f1": 2240,
+      "camera": "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black",
+      "frame": 2237,
+      "metrics": {
+        "contrast": 0.0,
+        "saturation": 0.0,
+        "near_white": 0.0,
+        "mean_luma": 0.0
+      }
+    }
+  ],
+  "effective_camera_ranges": [
+    {
+      "f0": 1,
+      "f1": 67,
+      "moving": true
+    },
+    {
+      "f0": 67,
+      "f1": 132,
+      "moving": true
+    },
+    {
+      "f0": 132,
+      "f1": 201,
+      "moving": true
+    },
+    {
+      "f0": 201,
+      "f1": 270,
+      "moving": true
+    },
+    {
+      "f0": 270,
+      "f1": 345,
+      "moving": true
+    },
+    {
+      "f0": 345,
+      "f1": 420,
+      "moving": false
+    },
+    {
+      "f0": 420,
+      "f1": 495,
+      "moving": true
+    },
+    {
+      "f0": 495,
+      "f1": 569,
+      "moving": true
+    },
+    {
+      "f0": 569,
+      "f1": 643,
+      "moving": false
+    },
+    {
+      "f0": 643,
+      "f1": 688,
+      "moving": true
+    },
+    {
+      "f0": 688,
+      "f1": 733,
+      "moving": true
+    },
+    {
+      "f0": 733,
+      "f1": 748,
+      "moving": false
+    },
+    {
+      "f0": 748,
+      "f1": 805,
+      "moving": true
+    },
+    {
+      "f0": 805,
+      "f1": 862,
+      "moving": false
+    },
+    {
+      "f0": 862,
+      "f1": 919,
+      "moving": true
+    },
+    {
+      "f0": 919,
+      "f1": 979,
+      "moving": true
+    },
+    {
+      "f0": 979,
+      "f1": 1038,
+      "moving": true
+    },
+    {
+      "f0": 1038,
+      "f1": 1110,
+      "moving": false
+    },
+    {
+      "f0": 1110,
+      "f1": 1181,
+      "moving": false
+    },
+    {
+      "f0": 1181,
+      "f1": 1235,
+      "moving": true
+    },
+    {
+      "f0": 1235,
+      "f1": 1288,
+      "moving": true
+    },
+    {
+      "f0": 1288,
+      "f1": 1342,
+      "moving": false
+    },
+    {
+      "f0": 1342,
+      "f1": 1417,
+      "moving": true
+    },
+    {
+      "f0": 1417,
+      "f1": 1482,
+      "moving": true
+    },
+    {
+      "f0": 1482,
+      "f1": 1547,
+      "moving": true
+    },
+    {
+      "f0": 1547,
+      "f1": 1592,
+      "moving": true
+    },
+    {
+      "f0": 1592,
+      "f1": 1637,
+      "moving": true
+    },
+    {
+      "f0": 1637,
+      "f1": 1691,
+      "moving": false
+    },
+    {
+      "f0": 1691,
+      "f1": 1745,
+      "moving": false
+    },
+    {
+      "f0": 1745,
+      "f1": 1802,
+      "moving": true
+    },
+    {
+      "f0": 1802,
+      "f1": 1859,
+      "moving": true
+    },
+    {
+      "f0": 1859,
+      "f1": 1931,
+      "moving": true
+    },
+    {
+      "f0": 1931,
+      "f1": 1955,
+      "moving": true
+    },
+    {
+      "f0": 1955,
+      "f1": 2005,
+      "moving": true
+    },
+    {
+      "f0": 2005,
+      "f1": 2055,
+      "moving": false
+    },
+    {
+      "f0": 2055,
+      "f1": 2108,
+      "moving": false
+    },
+    {
+      "f0": 2108,
+      "f1": 2161,
+      "moving": false
+    },
+    {
+      "f0": 2161,
+      "f1": 2236,
+      "moving": false
+    },
+    {
+      "f0": 2236,
+      "f1": 2240,
+      "moving": false
+    }
+  ],
+  "hook": {
+    "frames": 66,
+    "effective_hold_frames": 66,
+    "camera_move_m": 6.555605418299396,
+    "camera_rotation_deg": 8.257922395240733,
+    "spectacle_objects": [
+      "SnowGlobeDome",
+      "Exterior blizzard band",
+      "Exterior blizzard band.001",
+      "Exterior blizzard band.002",
+      "Lobby snow drift",
+      "Lobby snow drift.001"
+    ],
+    "inferred": true,
+    "rotation_degrees": 61.73603498646022,
+    "distinct_poses": 1
+  },
+  "stakes": [],
+  "stakes_states": [],
+  "loop": {
+    "distance": 95.70748042390503,
+    "rotation_degrees": 13.15150704874475,
+    "lens_delta": 11.0
+  },
+  "ecu_count": 9,
+  "thresholds": {
+    "contrast_min": 0.15,
+    "saturation_min": 0.22,
+    "near_white_max": 0.45,
+    "mean_luma_min": 0.3,
+    "dialogue_hold_max": 75,
+    "hook_hold_max": 60,
+    "hook_rotation_min": 10.0,
+    "hook_poses_min": 3,
+    "stakes_cap_height_min": 86.0,
+    "lra_min": 1.05,
+    "duck_min": 6.0,
+    "impact_min": 3.0
+  },
+  "issues": [
+    "CAM_WIDE_01 \u00b7 L01 \u00b7 Buried stairs reveal the dome: contrast below threshold",
+    "CAM_OTS_03 \u00b7 L02 \u00b7 Before the dome: saturation below threshold",
+    "CAM_OTS_05 \u00b7 L03 \u00b7 Throw the spare shovel: saturation below threshold",
+    "CAM_ECU_08 \u00b7 L05 \u00b7 Michael clocks the violation: mean_luma below threshold",
+    "CAM_WIDE_12 \u00b7 Impact \u00b7 Dome hits Miller Hall: contrast below threshold",
+    "CAM_ECU_13 \u00b7 L07 \u00b7 Chloe interrupts Mir: saturation below threshold",
+    "CAM_TRACK_15 \u00b7 L07c \u00b7 A frozen latte in her hand: saturation below threshold",
+    "CAM_TRACK_17 \u00b7 L08b \u00b7 Chloe clears the frame: contrast below threshold",
+    "CAM_TRACK_17 \u00b7 L08b \u00b7 Chloe clears the frame: saturation below threshold",
+    "CAM_OTS_18 \u00b7 L09 \u00b7 KC calls Mir out: saturation below threshold",
+    "CAM_ECU_21 \u00b7 L10b \u00b7 Smoldering controller and Mir's reaction: saturation below threshold",
+    "CAM_TRACK_27 \u00b7 L13b \u00b7 Icicle breaks above KC: contrast below threshold",
+    "CAM_TRACK_27 \u00b7 L13b \u00b7 Icicle breaks above KC: saturation below threshold",
+    "CAM_WIDE_30 \u00b7 L15 \u00b7 Dean Vance from the corridor: saturation below threshold",
+    "CAM_OTS_32 \u00b7 L16 \u00b7 Business Law through the doors: saturation below threshold",
+    "CAM_TRACK_33 \u00b7 Climax \u00b7 Textbook hits the receiver: contrast below threshold",
+    "CAM_WIDE_34 \u00b7 L17 \u00b7 Sunny steps and a clean catch: saturation below threshold",
+    "CAM_TRACK_35 \u00b7 L17b \u00b7 KC catches Mir's reaction: saturation below threshold",
+    "CAM_WIDE_37 \u00b7 L18b \u00b7 Dean heads into the lobby: saturation below threshold",
+    "CAM_ECU_38 \u00b7 L19 \u00b7 The shovel comes back: saturation below threshold",
+    "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black: contrast below threshold",
+    "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black: saturation below threshold",
+    "CAM_BLACK_39 \u00b7 Button \u00b7 Hard cut to black: mean_luma below threshold",
+    "Loop camera mismatch",
+    "Fewer than three distinct hook spectacle poses",
+    "Stakes not visible during B1",
+    "Stakes needs two numeric changes"
+  ],
+  "passed": false
+}

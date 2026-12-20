@@ -1,0 +1,11 @@
+{
+  "frames": 2122,
+  "unexpected_changes": [],
+  "reviewed_changes": [
+    {
+      "frame": 687,
+      "luma_change": 26.39,
+      "review": "Foreground ninja recoils out of the frame during the counter; intentional fast fight movement."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "spoken_words": 186,
+  "header_words": 296,
+  "header_seconds": 72,
+  "measured_seconds": 52.53333333333333,
+  "gang_count": 6,
+  "urkel_count": 2,
+  "gang_pun_approval": {},
+  "planned_wpm": 155.0,
+  "issues": [
+    "Banned filler L02",
+    "gang exceeds 2 without documented user approval",
+    "Urkel exceeds 1",
+    "Header word count error >10%",
+    "Header runtime error >10%"
+  ],
+  "passed": false
+}

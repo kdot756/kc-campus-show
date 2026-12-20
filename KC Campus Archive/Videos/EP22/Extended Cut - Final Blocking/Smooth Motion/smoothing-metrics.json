@@ -1,0 +1,367 @@
+{
+  "joints": [
+    {
+      "actor": "KC",
+      "bone": "Torso",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "KC",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "KC",
+      "bone": "RightArm",
+      "old_hard_steps": 3,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "KC",
+      "bone": "LeftArm",
+      "old_hard_steps": 6,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "KC",
+      "bone": "RightLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "KC",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Mir",
+      "bone": "Torso",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Mir",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Mir",
+      "bone": "RightArm",
+      "old_hard_steps": 2,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Mir",
+      "bone": "LeftArm",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Mir",
+      "bone": "RightLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Mir",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Michael",
+      "bone": "Torso",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Michael",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Michael",
+      "bone": "RightArm",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Michael",
+      "bone": "LeftArm",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Michael",
+      "bone": "RightLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Michael",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Wayne",
+      "bone": "Torso",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Wayne",
+      "bone": "Head",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Wayne",
+      "bone": "RightArm",
+      "old_hard_steps": 1,
+      "new_hard_steps": 3
+    },
+    {
+      "actor": "Wayne",
+      "bone": "LeftArm",
+      "old_hard_steps": 1,
+      "new_hard_steps": 1
+    },
+    {
+      "actor": "Wayne",
+      "bone": "RightLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Wayne",
+      "bone": "LeftLeg",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Terry",
+      "bone": "Torso",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Terry",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Terry",
+      "bone": "RightArm",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Terry",
+      "bone": "LeftArm",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Terry",
+      "bone": "RightLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Terry",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Carol",
+      "bone": "Torso",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Carol",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Carol",
+      "bone": "RightArm",
+      "old_hard_steps": 3,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Carol",
+      "bone": "LeftArm",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Carol",
+      "bone": "RightLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Carol",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Brianna",
+      "bone": "Torso",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Brianna",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Brianna",
+      "bone": "RightArm",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Brianna",
+      "bone": "LeftArm",
+      "old_hard_steps": 2,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Brianna",
+      "bone": "RightLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Brianna",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 1",
+      "bone": "Torso",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 1",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 1",
+      "bone": "RightArm",
+      "old_hard_steps": 5,
+      "new_hard_steps": 2
+    },
+    {
+      "actor": "Ninja 1",
+      "bone": "LeftArm",
+      "old_hard_steps": 3,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 1",
+      "bone": "RightLeg",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 1",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 2",
+      "bone": "Torso",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 2",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 2",
+      "bone": "RightArm",
+      "old_hard_steps": 4,
+      "new_hard_steps": 1
+    },
+    {
+      "actor": "Ninja 2",
+      "bone": "LeftArm",
+      "old_hard_steps": 5,
+      "new_hard_steps": 1
+    },
+    {
+      "actor": "Ninja 2",
+      "bone": "RightLeg",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 2",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 3",
+      "bone": "Torso",
+      "old_hard_steps": 3,
+      "new_hard_steps": 3
+    },
+    {
+      "actor": "Ninja 3",
+      "bone": "Head",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 3",
+      "bone": "RightArm",
+      "old_hard_steps": 1,
+      "new_hard_steps": 1
+    },
+    {
+      "actor": "Ninja 3",
+      "bone": "LeftArm",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 3",
+      "bone": "RightLeg",
+      "old_hard_steps": 1,
+      "new_hard_steps": 0
+    },
+    {
+      "actor": "Ninja 3",
+      "bone": "LeftLeg",
+      "old_hard_steps": 0,
+      "new_hard_steps": 0
+    }
+  ],
+  "old_hard_pose_steps": 48,
+  "new_hard_pose_steps": 12,
+  "runtime_unchanged": true
+}

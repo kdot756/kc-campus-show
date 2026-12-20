@@ -1,0 +1,13 @@
+{
+  "previous_scene_sha256": "4c93c6154feee256f107f1bbe2dc6d871def506050e94f80116f3ccdc4ad088d",
+  "smoothed_scene_sha256": "2e92c4b2b510be34ba617416a8643d4c314513a8e5ac68b204b24cc9fd64a1ef",
+  "compared_frames": 2071,
+  "old_motion_p95_m": 0.31956,
+  "new_motion_p95_m": 0.269095,
+  "old_motion_p99_m": 0.5619780000000006,
+  "new_motion_p99_m": 0.4807750000000003,
+  "old_steps_above_half_m": 29,
+  "new_steps_above_half_m": 16,
+  "brianna_turn_old_max_m": 0.94889,
+  "brianna_turn_new_max_m": 0.33005
+}

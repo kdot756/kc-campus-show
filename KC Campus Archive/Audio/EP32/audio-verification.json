@@ -1,0 +1,93 @@
+{
+  "passed": true,
+  "processed_voice_pitch": [
+    {
+      "speaker": "KC",
+      "median_hz": 203.4
+    },
+    {
+      "speaker": "Caldie",
+      "median_hz": 263.7
+    },
+    {
+      "speaker": "Wayne",
+      "median_hz": 159.5
+    },
+    {
+      "speaker": "Terry",
+      "median_hz": 243.7
+    },
+    {
+      "speaker": "Mir",
+      "median_hz": 234.1
+    },
+    {
+      "speaker": "Michael",
+      "median_hz": 220.2
+    },
+    {
+      "speaker": "Mrs. Claus",
+      "median_hz": 279.1
+    },
+    {
+      "speaker": "Mr. M",
+      "median_hz": 182.5
+    }
+  ],
+  "alignment": [
+    {
+      "id": "L01",
+      "score": 0.9563989156039682
+    },
+    {
+      "id": "L02",
+      "score": 0.9287425254782041
+    },
+    {
+      "id": "L03",
+      "score": 0.9381230461475634
+    },
+    {
+      "id": "L04",
+      "score": 0.9396744512318485
+    },
+    {
+      "id": "L05",
+      "score": 0.9399681678041816
+    },
+    {
+      "id": "L06a",
+      "score": 0.9561568330973387
+    },
+    {
+      "id": "L06b",
+      "score": 0.9079202609527524
+    },
+    {
+      "id": "L07",
+      "score": 0.9131955313166981
+    },
+    {
+      "id": "L08",
+      "score": 0.9076211992651224
+    },
+    {
+      "id": "L09",
+      "score": 0.9653341689625302
+    },
+    {
+      "id": "L10",
+      "score": 0.9693975906776285
+    },
+    {
+      "id": "L11",
+      "score": 0.9569957880434435
+    },
+    {
+      "id": "L12",
+      "score": 0.883058526012908
+    }
+  ],
+  "issues": [],
+  "listening_review": "No subjective listening review performed by assistant"
+}

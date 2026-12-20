@@ -1,0 +1,60 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "We trapped our entire dorm inside a giant snow globe. Because Mir refused to shovel. Six A M. Two feet of snow. And Dean Vance wants the front steps cleared before eight. Bro, just grab a shovel. We'll be done in twenty minutes. Bro, a girl talks to you for two seconds and you forget how to breathe. Why are we in a giant ornament?! Then Wayne walks out the stairwell. In flip-flops. Wayne, cut the lore! How do we turn it off before the pipes burst?! Nah. Business Law. Return policy. Turns out eight hundred pages of Business Law beats aerospace engineering every time.",
+    "model": "eleven_multilingual_v2",
+    "prompt": "We trapped our entire dorm inside a giant snow globe. Because Mir refused to shovel.\nSix A M. Two feet of snow. And Dean Vance wants the front steps cleared before eight.\nBro, just grab a shovel. We'll be done in twenty minutes.\nBro, a girl talks to you for two seconds and you forget how to breathe. Why are we in a giant ornament?!\nThen Wayne walks out the stairwell. In flip-flops.\nWayne, cut the lore! How do we turn it off before the pipes burst?!\nNah. Business Law. Return policy.\nTurns out eight hundred pages of Business Law beats aerospace engineering every time."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Shoveling is manual labor, KC. I borrowed the meteorology club's heat drone. Watch this. Relax, Urkel! It melts the snow in ten seconds flat. H-hello female resident! The barometric moisture is forty-two percent today! Okay, small bug! The drone synced with the basement's seventy-four weather coil and flash-froze the air! So... does that mean we get the rest of the snow day off?",
+    "prompt": "[playfully] Shoveling is manual labor, KC. I borrowed the meteorology club's heat drone. Watch this.\n[cocky] Relax, Urkel! It melts the snow in ten seconds flat.\n[robotically] H-hello female resident! The barometric moisture is forty-two percent today!\n[panicked] Okay, small bug! The drone synced with the basement's seventy-four weather coil and flash-froze the air!\n[playfully] So... does that mean we get the rest of the snow day off?"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Mir, operating an unlicensed thermal drone over Miller Hall's old grid is a huge violation.",
+    "prompt": "[concerned] Mir, operating an unlicensed thermal drone over Miller Hall's old grid is a huge violation."
+  },
+  {
+    "who": "Chloe",
+    "file": "adam/Chloe.mp3",
+    "target_hz": 253,
+    "maximum_pitch": 1.92,
+    "tempo": 1.13,
+    "model": "eleven_v3",
+    "text": "Um, Mir? Why is there a blizzard inside the lobby? My iced latte is literally a brick.",
+    "prompt": "[confused] Um, Mir? Why is there a blizzard inside the lobby? My iced latte is literally a brick."
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "text": "Gang, that's the Blizzard Dome of Seventy-Four. The old sub-level lab used to trap clouds above the roof, gang. You gotta break the drone's receiver up top, gang! Last crew used a bowling ball, gang.",
+    "prompt": "Gang, that's the Blizzard Dome of Seventy-Four. The old sub-level lab used to trap clouds above the roof, gang.\nYou gotta break the drone's receiver up top, gang! Last crew used a bowling ball, gang.",
+    "model": "eleven_multilingual_v2"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why is there a winter wonderland in my lobby?! You boys are fired! Well... the steps are clear. Don't let it happen again.",
+    "prompt": "[shouting] Why is there a winter wonderland in my lobby?! You boys are fired!\n[grudgingly] Well... the steps are clear. Don't let it happen again."
+  }
+]

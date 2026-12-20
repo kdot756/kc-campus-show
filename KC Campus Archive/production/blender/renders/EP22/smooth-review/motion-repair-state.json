@@ -1,0 +1,30 @@
+{
+  "task": "Fix character and camera stuttering throughout EP22",
+  "status": "Complete",
+  "worker_session": null,
+  "scene": "production\\blender\\ep22_smooth.blend",
+  "scene_sha256": "44ea503e3b268494f63b89dc98b987c04a24ed99aa79ce3ca220800ed9707e65",
+  "native_frames": "production/blender/frames_ep22_smooth_44ea503e3b26",
+  "frames": 2122,
+  "cover_frames": 8,
+  "runtime_seconds": 71,
+  "supervisor": "production/complete-ep22-smooth.ps1",
+  "finisher": "production/finish-ep22-smooth.py",
+  "encoded_review": "production/review-ep22-smooth.py",
+  "output_folder": "Videos/EP22/Extended Cut - Final Blocking/Smooth Motion",
+  "pause_file": "production\\blender\\renders\\EP22\\smooth-review\\pause.request",
+  "preview": "production\\blender\\renders\\EP22\\smooth-review\\EP22-Motion-Comparison.mp4",
+  "checks": {
+    "full_collision_scan": true,
+    "camera_framing": true,
+    "audio_unchanged": true,
+    "shots_before": 51,
+    "shots_after": 44,
+    "old_abrupt_joint_steps": 48,
+    "new_abrupt_joint_steps": 12
+  },
+  "remaining": [],
+  "completed_prefix": 2122,
+  "render_cache_audit_false_hits": 0,
+  "world_pose_cache_first_frame": 281
+}

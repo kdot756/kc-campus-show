@@ -1,0 +1,119 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "text": "My roommate rang a cursed Christmas bell at our dorm toy drive—and Mrs. Claus kicked down the doors in a blizzard to kidnap him!",
+    "vo": true,
+    "zone": "Set 1: Lobby",
+    "action": "FRAME 0 POSTER (`LOW_ANGLE_WIDE` -> `3-FRAME SNAP-ZOOM`): Towering Mrs. Claus fills `40%` of frame hoisting a screaming Wayne (`BossTerror` giant face-fill #1) over her shoulder inside a swirling lobby snowstorm. HUD: `❄️ BLIZZARD PORTAL: OPEN` -> rewind whoosh at `0:04`. *(4 chars)*",
+    "time": "00:00–00:04"
+  },
+  {
+    "id": "L02",
+    "speaker": "Caldie",
+    "text": "Yo Wayne, where's my bag of peppermint candy canes?! I was saving those for the kids!",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`OTS_DIALOGUE`: Bright festive lobby: Caldie (`Raging` brows) glares at Wayne while Terry tapes wrapped boxes beside the tree. *(4 chars)*",
+    "time": "00:04–00:09"
+  },
+  {
+    "id": "L03",
+    "speaker": "Wayne",
+    "text": "I.D.K. gang. Check out this North Pole photo—Mrs. Claus definitely wants me. She's going, gang.",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`ECU_FACE_REACTION` (Giant Face-Fill #2): Wayne deadpans `\"IDK gang\"` while crunching Caldie's peppermint candy cane and holding up his phone (`SmugTroll`). *(4 chars)*",
+    "time": "00:09–00:15"
+  },
+  {
+    "id": "L04",
+    "speaker": "Terry",
+    "text": "Wallie, Santa's been married for a thousand years, bro. Ion really care, pass that tape.",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`MEDIUM_TWO_SHOT`: Terry (red `#7` football jersey over white thermal shirt) twirls a roll of tape calmly; Wayne rolls his eyes. *(4 chars)*",
+    "time": "00:15–00:20"
+  },
+  {
+    "id": "L05",
+    "speaker": "Wayne",
+    "text": "My name is Wayne, gang! Watch—look at this golden bell at the bottom of the toy bin!",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`ECU_FACE_REACTION` -> `3-FRAME SNAP-ZOOM`: Wayne swaps to `Raging` V-brows on his name, then beams (`HappyArc`) pulling out a glowing golden Christmas Wish Bell. HUD: `🔔 WISH BELL: RING 1`. *(5 chars)*",
+    "time": "00:20–00:26"
+  },
+  {
+    "id": "L06a",
+    "speaker": "Mir",
+    "text": "Careful, Urkel—that bell is radiating Lab Four North Pole magic!",
+    "vo": false,
+    "zone": "Set 1: Lobby (`0:30` RE-HOOK)",
+    "action": "`ECU_FACE_REACTION` (Giant Face-Fill #3 — `10°` Tilt): Mir scans the bell with his modded phone; Michael snaps at the nickname right as Wayne lifts the bell with a `SmugTroll` grin! *(5 chars)*",
+    "time": "00:26–00:32"
+  },
+  {
+    "id": "L06b",
+    "speaker": "Michael",
+    "text": "Stop calling me Urkel, bro! Put it down, Wayne!",
+    "vo": false,
+    "zone": "Set 1: Lobby (`0:30` RE-HOOK)",
+    "action": "`ECU_FACE_REACTION` (Giant Face-Fill #3 — `10°` Tilt): Mir scans the bell with his modded phone; Michael snaps at the nickname right as Wayne lifts the bell with a `SmugTroll` grin! *(5 chars)*",
+    "time": "00:26–00:32"
+  },
+  {
+    "id": "L07",
+    "speaker": "Wayne",
+    "text": "I wish Mrs. Claus was going, gang!",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`[0.4s DEAD SILENCE]` -> `3-FRAME SNAP-ZOOM` (`FOV 48° -> 26°`): *DING-DONG!* Snow explodes across the lobby as a swirling red-and-white candy-cane portal rips open! *(5 chars)*",
+    "time": "00:32–00:37"
+  },
+  {
+    "id": "L08",
+    "speaker": "Mrs. Claus",
+    "text": "Come along, my sweet Wayne! Hot cocoa is waiting at the North Pole!",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`LOW_ANGLE_WIDE` (`0.25s` Impact Shake): Towering Mrs. Claus steps out of the blizzard, locks eyes on Wayne (`HappyArc` dramatic grin), and hoists him effortlessly over her shoulder! *(5 chars)*",
+    "time": "00:37–00:44"
+  },
+  {
+    "id": "L09",
+    "speaker": "Wayne",
+    "text": "Wait—abort the wish, gang! Put me down, gang! Help!",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`DYNAMIC_TRACKING` + `[RADIAL SPEED LINES]`: Mrs. Claus leaps straight back into the candy-cane portal carrying a flailing Wayne -> *SLAM!* Portal snaps shut! *(4 chars -> Mrs. Claus & Wayne vanish)*",
+    "time": "00:44–00:50"
+  },
+  {
+    "id": "L10",
+    "speaker": "Mr. M",
+    "text": "Evening, fellas! Toy drive looking—never mind, I don't even want to know why it's snowing inside. Take my keys.",
+    "vo": false,
+    "zone": "Set 1: Lobby",
+    "action": "`MEDIUM_TWO_SHOT`: Mr. M strolls in holding his blank white coffee mug (`HappyArc` eyes), chuckles at the snowdrift, and tosses his car keys to KC. *(5 chars)*",
+    "time": "00:50–00:57"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "text": "Grab your coats! Business one-oh-one—we're driving to the North Pole to cancel that wish!",
+    "vo": false,
+    "zone": "Set 2: Front Lot",
+    "action": "`LOW_ANGLE_WIDE` -> `ECU_FACE_REACTION` (Giant Face-Fill #4): Outside in the snow: KC (`LockedIn` V-brows, clutching his 800-page *Business Law* book) piles into Mr. M's idling navy sedan with Mir, Michael, Terry, and Caldie! HUD: `🛷 NORTH POLE EXPRESS`. *(5 chars)*",
+    "time": "00:57–01:05"
+  },
+  {
+    "id": "L12",
+    "speaker": "KC",
+    "text": "We floored it north to save Wayne—even though we still owed Caldie two hundred dollars in candy canes.",
+    "vo": true,
+    "zone": "Set 2 -> Set 1 (SEAMLESS LOOP)",
+    "action": "`MEDIUM_GROUP` -> `3-FRAME SNAP-ZOOM` (Exact Frame-0 Match): Mr. M's sedan peels out into a glowing candy-cane highway portal -> hard-cuts on the final syllable straight back into Mrs. Claus hauling Wayne at `00:00`! *(5 chars)*",
+    "time": "01:05–01:12"
+  }
+]

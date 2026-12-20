@@ -1,0 +1,192 @@
+[
+  {
+    "id": "L01",
+    "set": 2,
+    "speaker": "KC",
+    "vo": true,
+    "line": "People think Miller Hall is crazy. They clearly never worked our first night as R As in Haunted Blackwood Hall.",
+    "delivery": "eerie & deadpan",
+    "spoken": "People think Miller Hall is crazy. They clearly never worked our first night as R.A.s in Haunted Blackwood Hall.",
+    "prompt": "People think Miller Hall is crazy. They clearly never worked our first night as R.A.s in Haunted Blackwood Hall."
+  },
+  {
+    "id": "L02",
+    "set": 1,
+    "speaker": "Wayne",
+    "vo": false,
+    "line": "Man, duty rounds in Miller Hall are rough tonight, gang.",
+    "delivery": "dramatic",
+    "spoken": "Man, duty rounds in Miller Hall are rough tonight, gang.",
+    "prompt": "Man, duty rounds in Miller Hall are rough tonight, gang."
+  },
+  {
+    "id": "L02a",
+    "set": 1,
+    "speaker": "Mir",
+    "vo": false,
+    "line": "Yo Wayne, where's my bag of pretzels?!",
+    "delivery": "annoyed",
+    "spoken": "Yo Wayne, where's my bag of pretzels?!",
+    "prompt": "[annoyed] Yo Wayne, where's my bag of pretzels?!"
+  },
+  {
+    "id": "L02c",
+    "set": 1,
+    "speaker": "Terry",
+    "vo": false,
+    "line": "And relax, Wallie—we're just checking hallways.",
+    "delivery": "laid-back",
+    "spoken": "And relax, Wallie—we're just checking hallways.",
+    "prompt": "And relax, Wallie—we're just checking hallways."
+  },
+  {
+    "id": "L02b",
+    "set": 1,
+    "speaker": "Wayne",
+    "vo": false,
+    "line": "I D K gang. And my name is Wayne, gang!",
+    "delivery": "smug",
+    "spoken": "I.D.K. gang. And my name is Wayne, gang!",
+    "prompt": "I.D.K. gang. And my name is Wayne, gang!"
+  },
+  {
+    "id": "L03",
+    "set": 1,
+    "speaker": "KC",
+    "vo": false,
+    "line": "Rough? Bro, you don't even know about our freshman shift in Blackwood Hall.",
+    "delivery": "serious",
+    "spoken": "Rough? Bro, you don't even know about our freshman shift in Blackwood Hall.",
+    "prompt": "Rough? Bro, you don't even know about our freshman shift in Blackwood Hall."
+  },
+  {
+    "id": "L04",
+    "set": 2,
+    "speaker": "Michael",
+    "vo": false,
+    "line": "Look at these rotting floorboards and zero ventilation! Working in this moldy wooden firetrap violates forty-two health codes!",
+    "delivery": "complaining",
+    "spoken": "Look at these rotting floorboards and zero ventilation! Working in this moldy wooden firetrap violates forty-two health codes!",
+    "prompt": "[frustrated] Look at these rotting floorboards and zero ventilation! Working in this moldy wooden firetrap violates forty-two health codes!"
+  },
+  {
+    "id": "L05",
+    "set": 2,
+    "speaker": "KC",
+    "vo": false,
+    "line": "Bro, forget the health codes—did that portrait's eyes just follow me?! Let's quit right now!",
+    "delivery": "terrified",
+    "spoken": "Bro, forget the health codes—did that portrait's eyes just follow me?! Let's quit right now!",
+    "prompt": "Bro, forget the health codes—did that portrait's eyes just follow me?! Let's quit right now!"
+  },
+  {
+    "id": "L06",
+    "set": 2,
+    "speaker": "Mir",
+    "vo": false,
+    "line": "Relax, Urkel! Ghosts aren't scientifically real—my E M F meter, built from a clock radio, an old D S battery, copper wire, and Reynolds Wrap, proves it's just static electricity!",
+    "delivery": "smug",
+    "spoken": "Relax, Erkle! Ghosts aren't scientifically real—my E.M.F. meter, built from a clock radio, an old D.S. battery, copper wire, and Reynolds Wrap, proves it's just static electricity!",
+    "prompt": "[smug] Relax, Erkle! Ghosts aren't scientifically real—my E.M.F. meter, built from a clock radio, an old D.S. battery, copper wire, and Reynolds Wrap, proves it's just static electricity!"
+  },
+  {
+    "id": "L07",
+    "set": 2,
+    "speaker": "KC",
+    "vo": false,
+    "line": "Static electricity doesn't wear size-twelve gym socks, Mir! Run!",
+    "delivery": "screaming",
+    "spoken": "Static electricity doesn't wear size-twelve gym socks, Meer! Run!",
+    "prompt": "Static electricity doesn't wear size-twelve gym socks, Meer! Run!"
+  },
+  {
+    "id": "L08",
+    "set": 2,
+    "speaker": "Michael",
+    "vo": false,
+    "line": "Stop calling me Urkel, bro! And I am NOT dying in an uninspected wooden building!",
+    "delivery": "angry",
+    "spoken": "Stop calling me Erkle, bro! And I am NOT dying in an uninspected wooden building!",
+    "prompt": "[angry] Stop calling me Erkle, bro! And I am NOT dying in an uninspected wooden building!"
+  },
+  {
+    "id": "L09",
+    "set": 2,
+    "speaker": "Ms. Gable",
+    "vo": false,
+    "line": "Evening, boys! Lovely breeze in the east wing tonight, isn't it? Keep up the wonderful work!",
+    "delivery": "cheerful",
+    "spoken": "Evening, boys! Lovely breeze in the east wing tonight, isn't it? Keep up the wonderful work!",
+    "prompt": "[cheerfully] Evening, boys! Lovely breeze in the east wing tonight, isn't it? Keep up the wonderful work!"
+  },
+  {
+    "id": "L10",
+    "set": 2,
+    "speaker": "KC",
+    "vo": false,
+    "line": "She just walked through a wall! Our C D is a ghost!",
+    "delivery": "hysterical",
+    "spoken": "She just walked through a wall! Our C.D. is a ghost!",
+    "prompt": "She just walked through a wall! Our C.D. is a ghost!"
+  },
+  {
+    "id": "L10a",
+    "set": 2,
+    "speaker": "KC",
+    "vo": false,
+    "line": "Move! Business one-oh-one—eviction notice!",
+    "delivery": "aggressive",
+    "spoken": "Move! Business one-oh-one—eviction notice!",
+    "prompt": "Move! Business one-oh-one—eviction notice!"
+  },
+  {
+    "id": "L11",
+    "set": 2,
+    "speaker": "Mir",
+    "vo": false,
+    "line": "Reverse the polarity! Suck the ectoplasm into the copper coil!",
+    "delivery": "urgent",
+    "spoken": "Reverse the polarity! Suck the ectoplasm into the copper coil!",
+    "prompt": "[urgent] Reverse the polarity! Suck the ectoplasm into the copper coil!"
+  },
+  {
+    "id": "L12",
+    "set": 1,
+    "speaker": "KC",
+    "vo": true,
+    "line": "We transferred to Miller Hall the very next morning and never looked back.",
+    "delivery": "deadpan",
+    "spoken": "We transferred to Miller Hall the very next morning and never looked back.",
+    "prompt": "We transferred to Miller Hall the very next morning and never looked back."
+  },
+  {
+    "id": "L13",
+    "set": 1,
+    "speaker": "Wayne",
+    "vo": false,
+    "line": "I've seen this before, gang! Blackwood Hall burned down in nineteen sixty-eight! You know what… I'll finish my rounds, gang.",
+    "delivery": "spooked",
+    "spoken": "I've seen this before, gang! Blackwood Hall burned down in nineteen sixty-eight! You know what… I'll finish my rounds, gang.",
+    "prompt": "I've seen this before, gang! Blackwood Hall burned down in nineteen sixty-eight! You know what… I'll finish my rounds, gang."
+  },
+  {
+    "id": "L13a",
+    "set": 1,
+    "speaker": "Terry",
+    "vo": false,
+    "line": "You got it, Wallie.",
+    "delivery": "laid-back",
+    "spoken": "You got it, Wallie.",
+    "prompt": "You got it, Wallie."
+  },
+  {
+    "id": "L13b",
+    "set": 1,
+    "speaker": "Wayne",
+    "vo": false,
+    "line": "Gang, my name is Wayne!",
+    "delivery": "sharp",
+    "spoken": "Gang, my name is Wayne!",
+    "prompt": "Gang, my name is Wayne!"
+  }
+]

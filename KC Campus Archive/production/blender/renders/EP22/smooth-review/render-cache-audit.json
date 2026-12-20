@@ -1,0 +1,45 @@
+{
+  "rigs": [
+    {
+      "name": "KC \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Mir \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Michael \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Wayne \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Terry \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Carol \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Brianna \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Ninja 1 \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Ninja 2 \u00b7 R6 animation rig",
+      "hide_render": false
+    },
+    {
+      "name": "Ninja 3 \u00b7 R6 animation rig",
+      "hide_render": false
+    }
+  ],
+  "false_cache_hits": []
+}

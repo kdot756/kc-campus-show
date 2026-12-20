@@ -1,0 +1,33 @@
+{
+  "output": "KC-Campus-Show-EP23-All-Day-Every-Day.mp4",
+  "runtime_seconds": 75.067,
+  "picture_frames": 2244,
+  "cover_frames": 8,
+  "frames": 2252,
+  "fps": 30,
+  "source_size": [
+    1080,
+    1920
+  ],
+  "delivery_size": [
+    1080,
+    1920
+  ],
+  "upscaled": false,
+  "loudness_lufs": -14.1,
+  "true_peak_dbtp": -1.5,
+  "cover_readback_error": 2.554,
+  "caption_font": "Arial Rounded MT Bold",
+  "highlight": "#D5F66E",
+  "caption_groups": 88,
+  "shortest_caption_seconds": 0.466,
+  "sha256": "75a2bbc43d83dcc10380d837d5452a2bcf211fff3217fede70df8853894e1fed",
+  "blend_sha256": "0a281139e9b6a5165099fb9f112343ff6acf4225d1f82cda79dee423131bdc3d",
+  "checked_cast": 4,
+  "engine": "EEVEE",
+  "samples": 16,
+  "video_codec": "H.264",
+  "audio_codec": "48 kHz stereo AAC",
+  "episode": "EP23",
+  "title": "All Day, Every Day"
+}

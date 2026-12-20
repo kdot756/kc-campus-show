@@ -1,0 +1,52 @@
+[
+  {
+    "who": "KC",
+    "text": "I tell two dudes to share a mini-fridge. They end up sharing a whole body. I'm on duty. Brad and Chad got tape down the middle of their room like it's the border. It's one fridge. Just split the shelves. Chad puts the pen down. I look up. Two heads. Four arms. One pair of shorts. Then Wayne walks by. Barely even looks up. Nah. Business Law, bro. I'm voiding the contract. I rip it right down the middle. They pop back out. I unplug the fridge. Now they both mad at me. First thing they agree on all night.",
+    "file": "adam/KC.mp3",
+    "pitch": 1.3,
+    "tempo": 1.3255
+  },
+  {
+    "who": "Mir",
+    "text": "Say less. I found a roommate contract in the boiler room. Y'all sign right here. Then you gotta share everything. Relax, Urkel. It's dorm paperwork with glitter. See? Look at 'em working together. I got a heat gun in my bag.",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "tempo": 1.25,
+    "model": "eleven_v3"
+  },
+  {
+    "who": "Michael",
+    "text": "Bro, the last page says it's binding. In all caps.",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "tempo": 1.28
+  },
+  {
+    "who": "Wayne",
+    "text": "Gang, last two dudes who signed that? They had to take turns blinking, gang.",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "tempo": 1.36
+  },
+  {
+    "who": "Mr. M",
+    "text": "Gentlemen. If Housing sees that, I lose my pension. Fix it.",
+    "file": "adam/MrM.mp3",
+    "target_hz": 145,
+    "tempo": 1.15
+  },
+  {
+    "who": "Brad",
+    "text": "In the trash, with your expired ranch. Give me the pen. Yo, get off my arm! Bet. Then your cans can chill in the hallway.",
+    "file": "adam/Brad.mp3",
+    "target_hz": 220,
+    "tempo": 1.31
+  },
+  {
+    "who": "Chad",
+    "text": "Top shelf's mine, bro! Where else am I putting my energy drinks? Bet. Move your hand. Bro, you got two more! Top shelf's still mine.",
+    "file": "adam/Chad.mp3",
+    "target_hz": 188,
+    "tempo": 1.32
+  }
+]

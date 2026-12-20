@@ -1,0 +1,19 @@
+{
+  "spoken_words": 258,
+  "header_words": null,
+  "header_seconds": null,
+  "measured_seconds": 74.63333333333334,
+  "gang_count": 4,
+  "urkel_count": 1,
+  "gang_pun_approval": {},
+  "planned_wpm": null,
+  "issues": [
+    "Cast name in L01",
+    "Time/place readout L02",
+    "Banned filler L06",
+    "gang exceeds 2 without documented user approval",
+    "Missing Word count: header",
+    "Missing positive Runtime seconds: header"
+  ],
+  "passed": false
+}

@@ -1,0 +1,396 @@
+{
+  "fps": 30,
+  "duration": 78.56666666666666,
+  "end": 2358,
+  "lines": [
+    {
+      "id": "L01",
+      "speaker": "KC",
+      "vo": true,
+      "text": "Never accept a free game controller from a stranger at night. Unless you're ready to play baseball for your soul.",
+      "file": "locked/L01_KC_VO.wav",
+      "f0": 1,
+      "f1": 175,
+      "start": 0.0,
+      "end": 5.8
+    },
+    {
+      "id": "L02",
+      "speaker": "Michael",
+      "vo": false,
+      "text": "Strike three again! Twelve to nothing! Bro, you're swinging at dirt! Zero baseball I.Q., negative aura!",
+      "file": "locked/L02_Michael.wav",
+      "f0": 193,
+      "f1": 382,
+      "start": 6.4,
+      "end": 12.7
+    },
+    {
+      "id": "L03",
+      "speaker": "Mir",
+      "vo": false,
+      "text": "Yo Wayne, where's my bag of Hot Cheetos?! I just opened it!",
+      "file": "locked/L03_Mir.wav",
+      "f0": 382,
+      "f1": 495,
+      "start": 12.7,
+      "end": 16.466666666666665
+    },
+    {
+      "id": "L04",
+      "speaker": "Wayne",
+      "vo": false,
+      "text": "I.D.K. gang. Hold that L, KC.",
+      "file": "locked/L04_Wayne.wav",
+      "f0": 495,
+      "f1": 584,
+      "start": 16.466666666666665,
+      "end": 19.433333333333334
+    },
+    {
+      "id": "L05",
+      "speaker": "Michael",
+      "vo": false,
+      "text": "Even Wayne knows you're trash! Swing the bat, bro!",
+      "file": "locked/L05_Michael.wav",
+      "f0": 618,
+      "f1": 714,
+      "start": 20.566666666666666,
+      "end": 23.766666666666666
+    },
+    {
+      "id": "L06",
+      "speaker": "KC",
+      "vo": false,
+      "text": "Bro, this controller is lagging! Stop talking!",
+      "file": "locked/L06_KC.wav",
+      "f0": 714,
+      "f1": 798,
+      "start": 23.766666666666666,
+      "end": 26.566666666666666
+    },
+    {
+      "id": "L07",
+      "speaker": "Mir",
+      "vo": false,
+      "text": "Hey! Watch the hairline, bro! That missed my dreads by an inch!",
+      "file": "locked/L07_Mir.wav",
+      "f0": 798,
+      "f1": 911,
+      "start": 26.566666666666666,
+      "end": 30.333333333333332
+    },
+    {
+      "id": "L08",
+      "speaker": "KC",
+      "vo": true,
+      "text": "I walked campus alone at night to cool off. Worst decision of my life.",
+      "file": "locked/L08_KC_VO.wav",
+      "f0": 931,
+      "f1": 1053,
+      "start": 31.0,
+      "end": 35.06666666666667
+    },
+    {
+      "id": "L09",
+      "speaker": "Shadow Figure",
+      "vo": false,
+      "text": "So you want to beat him in the game, huh? I have a controller you can use that will help you.",
+      "file": "locked/L09_ShadowFigure.wav",
+      "f0": 1053,
+      "f1": 1238,
+      "start": 35.06666666666667,
+      "end": 41.233333333333334
+    },
+    {
+      "id": "L10",
+      "speaker": "KC",
+      "vo": false,
+      "text": "Run it back, Michael! Right now!",
+      "file": "locked/L10_KC.wav",
+      "f0": 1238,
+      "f1": 1293,
+      "start": 41.233333333333334,
+      "end": 43.06666666666667
+    },
+    {
+      "id": "L11",
+      "speaker": "Michael",
+      "vo": false,
+      "text": "KC! Where are we?! This violates forty-seven laws of physics!",
+      "file": "locked/L11_Michael.wav",
+      "f0": 1345,
+      "f1": 1468,
+      "start": 44.8,
+      "end": 48.9
+    },
+    {
+      "id": "L12",
+      "speaker": "Shadow Pitcher",
+      "vo": false,
+      "text": "Win the ninth inning\u2026 or stay trapped in the Shadow League forever!",
+      "file": "locked/L12_ShadowPitcher.wav",
+      "f0": 1468,
+      "f1": 1599,
+      "start": 48.9,
+      "end": 53.266666666666666
+    },
+    {
+      "id": "L13",
+      "speaker": "Mir",
+      "vo": false,
+      "text": "What kind of Bluetooth signal is this?! My phone has zero bars in another dimension! This makes zero scientific sense!",
+      "file": "locked/L13_Mir.wav",
+      "f0": 1599,
+      "f1": 1792,
+      "start": 53.266666666666666,
+      "end": 59.7
+    },
+    {
+      "id": "L14",
+      "speaker": "KC",
+      "vo": false,
+      "text": "Quit yelling and stay on base! Bottom of the ninth\u2014my turn!",
+      "file": "locked/L14_KC.wav",
+      "f0": 1792,
+      "f1": 1891,
+      "start": 59.7,
+      "end": 63.0
+    },
+    {
+      "id": "L15",
+      "speaker": "KC",
+      "vo": true,
+      "text": "Walk-off grand slam. We popped right back onto our dorm carpet.",
+      "file": "locked/L15_KC_VO.wav",
+      "f0": 1947,
+      "f1": 2075,
+      "start": 64.86666666666666,
+      "end": 69.13333333333334
+    },
+    {
+      "id": "L16",
+      "speaker": "Michael",
+      "vo": false,
+      "text": "You tried to cheat over a video game?! We almost died!",
+      "file": "locked/L16_Michael.wav",
+      "f0": 2075,
+      "f1": 2179,
+      "start": 69.13333333333334,
+      "end": 72.6
+    },
+    {
+      "id": "L17",
+      "speaker": "Mir",
+      "vo": false,
+      "text": "Wait\u2014we were just in a shadow dimension! How does the math work?! My brain is melting!",
+      "file": "locked/L17_Mir.wav",
+      "f0": 2179,
+      "f1": 2329,
+      "start": 72.6,
+      "end": 77.6
+    }
+  ],
+  "gaps": {
+    "L01": 18,
+    "L04": 34,
+    "L07": 20,
+    "L10": 52,
+    "L14": 56,
+    "L17": 25
+  },
+  "beats": {
+    "cold_step": 12,
+    "cold_plant": 68,
+    "cold_wind": 126,
+    "freeze": 163,
+    "rewind": 175,
+    "strikeout": 242,
+    "empty_desk": 412,
+    "snack_reveal": 450,
+    "snack_bite": 526,
+    "wayne_walk": 581,
+    "wayne_clear": 611,
+    "taunt": 677,
+    "stand": 744,
+    "throw": 762,
+    "wall_hit": 775,
+    "controller_land": 830,
+    "kc_walk": 806,
+    "dorm_open": 856,
+    "kc_clear": 919,
+    "door_slam": 927,
+    "shade_reveal": 988,
+    "figure_stop": 1043,
+    "offer": 1130,
+    "snatch": 1204,
+    "dorm_return": 1238,
+    "plug": 1296,
+    "start_button": 1302,
+    "portal_open": 1306,
+    "suction": 1322,
+    "into_screen": 1343,
+    "void_drop": 1345,
+    "void_land": 1362,
+    "threat": 1500,
+    "pitch_fire": 1543,
+    "pitch_miss": 1556,
+    "pitch_gone": 1564,
+    "phone": 1662,
+    "dive": 1714,
+    "slide": 1747,
+    "safe": 1771,
+    "bat_grip": 1797,
+    "batter_set": 1874,
+    "quiet": 1891,
+    "final_pitch": 1907,
+    "swing": 1911,
+    "grand_slam": 1916,
+    "roof_hit": 1931,
+    "white_flash": 1933,
+    "rug_drop": 1947,
+    "rug_land": 1964,
+    "crumble": 1972,
+    "dust_end": 1998,
+    "bonk_kc": 2152,
+    "double_bonk": 2332,
+    "black": 2353
+  },
+  "dialogue_gain": 0.96,
+  "runtime_ceiling": 145,
+  "original_frame_map": [
+    [
+      1,
+      1
+    ],
+    [
+      130,
+      175
+    ],
+    [
+      148,
+      193
+    ],
+    [
+      337,
+      382
+    ],
+    [
+      440,
+      495
+    ],
+    [
+      474,
+      576
+    ],
+    [
+      482,
+      584
+    ],
+    [
+      516,
+      618
+    ],
+    [
+      606,
+      714
+    ],
+    [
+      621,
+      744
+    ],
+    [
+      675,
+      798
+    ],
+    [
+      679,
+      814
+    ],
+    [
+      776,
+      911
+    ],
+    [
+      796,
+      931
+    ],
+    [
+      891,
+      1053
+    ],
+    [
+      984,
+      1190
+    ],
+    [
+      1032,
+      1238
+    ],
+    [
+      1064,
+      1281
+    ],
+    [
+      1076,
+      1293
+    ],
+    [
+      1128,
+      1345
+    ],
+    [
+      1221,
+      1468
+    ],
+    [
+      1279,
+      1527
+    ],
+    [
+      1351,
+      1599
+    ],
+    [
+      1442,
+      1710
+    ],
+    [
+      1524,
+      1792
+    ],
+    [
+      1562,
+      1854
+    ],
+    [
+      1599,
+      1891
+    ],
+    [
+      1655,
+      1947
+    ],
+    [
+      1761,
+      2075
+    ],
+    [
+      1787,
+      2115
+    ],
+    [
+      1851,
+      2179
+    ],
+    [
+      1987,
+      2329
+    ],
+    [
+      2016,
+      2358
+    ]
+  ],
+  "revision": 2
+}

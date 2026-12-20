@@ -1,0 +1,982 @@
+[
+ {
+  "text": "Nobody",
+  "start": 0.16,
+  "end": 0.441
+ },
+ {
+  "text": "showed",
+  "start": 0.481,
+  "end": 0.662
+ },
+ {
+  "text": "up",
+  "start": 0.702,
+  "end": 0.762
+ },
+ {
+  "text": "to",
+  "start": 0.802,
+  "end": 0.862
+ },
+ {
+  "text": "our",
+  "start": 0.942,
+  "end": 1.022
+ },
+ {
+  "text": "dorm",
+  "start": 1.083,
+  "end": 1.283
+ },
+ {
+  "text": "meeting.",
+  "start": 1.323,
+  "end": 1.564
+ },
+ {
+  "text": "So",
+  "start": 1.945,
+  "end": 2.005
+ },
+ {
+  "text": "we",
+  "start": 2.065,
+  "end": 2.125
+ },
+ {
+  "text": "accidentally",
+  "start": 2.206,
+  "end": 2.667
+ },
+ {
+  "text": "summoned",
+  "start": 2.727,
+  "end": 2.988
+ },
+ {
+  "text": "ghosts.",
+  "start": 3.048,
+  "end": 3.389
+ },
+ {
+  "text": "Eight",
+  "start": 4.439,
+  "end": 4.58
+ },
+ {
+  "text": "PM",
+  "start": 4.64,
+  "end": 4.961
+ },
+ {
+  "text": "Mandatory",
+  "start": 5.102,
+  "end": 5.604
+ },
+ {
+  "text": "floor",
+  "start": 5.684,
+  "end": 5.905
+ },
+ {
+  "text": "meeting.",
+  "start": 5.945,
+  "end": 6.206
+ },
+ {
+  "text": "Dean",
+  "start": 6.608,
+  "end": 6.768
+ },
+ {
+  "text": "Vance",
+  "start": 6.829,
+  "end": 7.09
+ },
+ {
+  "text": "said",
+  "start": 7.13,
+  "end": 7.25
+ },
+ {
+  "text": "if",
+  "start": 7.29,
+  "end": 7.33
+ },
+ {
+  "text": "under",
+  "start": 7.411,
+  "end": 7.551
+ },
+ {
+  "text": "ten",
+  "start": 7.612,
+  "end": 7.752
+ },
+ {
+  "text": "people",
+  "start": 7.832,
+  "end": 8.053
+ },
+ {
+  "text": "sign",
+  "start": 8.113,
+  "end": 8.334
+ },
+ {
+  "text": "in,",
+  "start": 8.435,
+  "end": 8.495
+ },
+ {
+  "text": "we",
+  "start": 8.776,
+  "end": 8.836
+ },
+ {
+  "text": "lose",
+  "start": 8.957,
+  "end": 9.137
+ },
+ {
+  "text": "our",
+  "start": 9.198,
+  "end": 9.278
+ },
+ {
+  "text": "free",
+  "start": 9.338,
+  "end": 9.499
+ },
+ {
+  "text": "rooms.",
+  "start": 9.559,
+  "end": 9.88
+ },
+ {
+  "text": "Bro,",
+  "start": 10.441,
+  "end": 10.602
+ },
+ {
+  "text": "it's",
+  "start": 11.127,
+  "end": 11.248
+ },
+ {
+  "text": "literally",
+  "start": 11.308,
+  "end": 11.651
+ },
+ {
+  "text": "just",
+  "start": 11.712,
+  "end": 11.853
+ },
+ {
+  "text": "us",
+  "start": 11.994,
+  "end": 12.075
+ },
+ {
+  "text": "three",
+  "start": 12.176,
+  "end": 12.378
+ },
+ {
+  "text": "in",
+  "start": 12.418,
+  "end": 12.458
+ },
+ {
+  "text": "the",
+  "start": 12.499,
+  "end": 12.559
+ },
+ {
+  "text": "lounge.",
+  "start": 12.6,
+  "end": 12.983
+ },
+ {
+  "text": "Say",
+  "start": 13.454,
+  "end": 13.615
+ },
+ {
+  "text": "less.",
+  "start": 13.675,
+  "end": 13.876
+ },
+ {
+  "text": "I",
+  "start": 14.417,
+  "end": 14.437
+ },
+ {
+  "text": "grabbed",
+  "start": 14.497,
+  "end": 14.738
+ },
+ {
+  "text": "a",
+  "start": 14.778,
+  "end": 14.798
+ },
+ {
+  "text": "cursed",
+  "start": 14.838,
+  "end": 15.079
+ },
+ {
+  "text": "megaphone",
+  "start": 15.159,
+  "end": 15.58
+ },
+ {
+  "text": "from",
+  "start": 15.62,
+  "end": 15.721
+ },
+ {
+  "text": "Mr.",
+  "start": 15.761,
+  "end": 15.961
+ },
+ {
+  "text": "M's",
+  "start": 16.122,
+  "end": 16.242
+ },
+ {
+  "text": "closet.",
+  "start": 16.282,
+  "end": 16.623
+ },
+ {
+  "text": "Everybody's",
+  "start": 16.964,
+  "end": 17.345
+ },
+ {
+  "text": "gonna",
+  "start": 17.365,
+  "end": 17.526
+ },
+ {
+  "text": "hear",
+  "start": 17.566,
+  "end": 17.686
+ },
+ {
+  "text": "this.",
+  "start": 17.726,
+  "end": 17.887
+ },
+ {
+  "text": "Mir,",
+  "start": 18.367,
+  "end": 18.589
+ },
+ {
+  "text": "that",
+  "start": 18.871,
+  "end": 18.992
+ },
+ {
+  "text": "closet",
+  "start": 19.052,
+  "end": 19.394
+ },
+ {
+  "text": "has",
+  "start": 19.435,
+  "end": 19.515
+ },
+ {
+  "text": "hazard",
+  "start": 19.596,
+  "end": 19.878
+ },
+ {
+  "text": "tape",
+  "start": 19.898,
+  "end": 20.059
+ },
+ {
+  "text": "on",
+  "start": 20.119,
+  "end": 20.16
+ },
+ {
+  "text": "it",
+  "start": 20.22,
+  "end": 20.26
+ },
+ {
+  "text": "for",
+  "start": 20.301,
+  "end": 20.401
+ },
+ {
+  "text": "a",
+  "start": 20.441,
+  "end": 20.462
+ },
+ {
+  "text": "reason.",
+  "start": 20.522,
+  "end": 20.764
+ },
+ {
+  "text": "Cover",
+  "start": 21.065,
+  "end": 21.226
+ },
+ {
+  "text": "your",
+  "start": 21.266,
+  "end": 21.387
+ },
+ {
+  "text": "ears,",
+  "start": 21.487,
+  "end": 21.668
+ },
+ {
+  "text": "Urkel.",
+  "start": 21.748,
+  "end": 22.03
+ },
+ {
+  "text": "Bro,",
+  "start": 22.17,
+  "end": 22.372
+ },
+ {
+  "text": "I",
+  "start": 22.735,
+  "end": 22.755
+ },
+ {
+  "text": "literally",
+  "start": 22.936,
+  "end": 23.279
+ },
+ {
+  "text": "told",
+  "start": 23.339,
+  "end": 23.48
+ },
+ {
+  "text": "you",
+  "start": 23.521,
+  "end": 23.601
+ },
+ {
+  "text": "to",
+  "start": 23.621,
+  "end": 23.682
+ },
+ {
+  "text": "stop",
+  "start": 23.702,
+  "end": 23.883
+ },
+ {
+  "text": "calling",
+  "start": 23.944,
+  "end": 24.166
+ },
+ {
+  "text": "me",
+  "start": 24.206,
+  "end": 24.266
+ },
+ {
+  "text": "Urkel!",
+  "start": 24.387,
+  "end": 24.69
+ },
+ {
+  "text": "Mir",
+  "start": 26.37,
+  "end": 26.571
+ },
+ {
+  "text": "hit",
+  "start": 26.631,
+  "end": 26.752
+ },
+ {
+  "text": "the",
+  "start": 26.792,
+  "end": 26.873
+ },
+ {
+  "text": "button.",
+  "start": 26.893,
+  "end": 27.114
+ },
+ {
+  "text": "Instead",
+  "start": 27.596,
+  "end": 27.817
+ },
+ {
+  "text": "of",
+  "start": 27.837,
+  "end": 27.878
+ },
+ {
+  "text": "freshmen,",
+  "start": 27.918,
+  "end": 28.259
+ },
+ {
+  "text": "three",
+  "start": 28.46,
+  "end": 28.641
+ },
+ {
+  "text": "translucent",
+  "start": 28.722,
+  "end": 29.365
+ },
+ {
+  "text": "nineteen-eighties",
+  "start": 29.445,
+  "end": 30.048
+ },
+ {
+  "text": "ghosts",
+  "start": 30.129,
+  "end": 30.43
+ },
+ {
+  "text": "popped",
+  "start": 30.51,
+  "end": 30.732
+ },
+ {
+  "text": "out",
+  "start": 30.772,
+  "end": 30.852
+ },
+ {
+  "text": "the",
+  "start": 30.892,
+  "end": 30.973
+ },
+ {
+  "text": "floor.",
+  "start": 30.993,
+  "end": 31.234
+ },
+ {
+  "text": "Ayy,",
+  "start": 32.101,
+  "end": 32.185
+ },
+ {
+  "text": "is",
+  "start": 32.455,
+  "end": 32.539
+ },
+ {
+  "text": "this",
+  "start": 32.606,
+  "end": 32.724
+ },
+ {
+  "text": "still",
+  "start": 32.775,
+  "end": 32.977
+ },
+ {
+  "text": "disco",
+  "start": 33.061,
+  "end": 33.347
+ },
+ {
+  "text": "night?!",
+  "start": 33.432,
+  "end": 33.617
+ },
+ {
+  "text": "Mir!",
+  "start": 33.807,
+  "end": 34.068
+ },
+ {
+  "text": "Why",
+  "start": 34.308,
+  "end": 34.409
+ },
+ {
+  "text": "are",
+  "start": 34.449,
+  "end": 34.529
+ },
+ {
+  "text": "there",
+  "start": 34.549,
+  "end": 34.669
+ },
+ {
+  "text": "dead",
+  "start": 34.709,
+  "end": 34.85
+ },
+ {
+  "text": "sophomores",
+  "start": 34.91,
+  "end": 35.351
+ },
+ {
+  "text": "in",
+  "start": 35.371,
+  "end": 35.411
+ },
+ {
+  "text": "the",
+  "start": 35.451,
+  "end": 35.531
+ },
+ {
+  "text": "lounge?!",
+  "start": 35.571,
+  "end": 35.932
+ },
+ {
+  "text": "Gang,",
+  "start": 36.253,
+  "end": 36.493
+ },
+ {
+  "text": "that's",
+  "start": 36.713,
+  "end": 36.873
+ },
+ {
+  "text": "Dave",
+  "start": 36.894,
+  "end": 37.054
+ },
+ {
+  "text": "and",
+  "start": 37.094,
+  "end": 37.154
+ },
+ {
+  "text": "the",
+  "start": 37.174,
+  "end": 37.234
+ },
+ {
+  "text": "Class",
+  "start": 37.254,
+  "end": 37.454
+ },
+ {
+  "text": "of",
+  "start": 37.494,
+  "end": 37.534
+ },
+ {
+  "text": "eighty-four!",
+  "start": 37.554,
+  "end": 37.955
+ },
+ {
+  "text": "They",
+  "start": 38.275,
+  "end": 38.355
+ },
+ {
+  "text": "never",
+  "start": 38.416,
+  "end": 38.556
+ },
+ {
+  "text": "finished",
+  "start": 38.596,
+  "end": 38.796
+ },
+ {
+  "text": "their",
+  "start": 38.816,
+  "end": 38.916
+ },
+ {
+  "text": "orientation,",
+  "start": 38.976,
+  "end": 39.477
+ },
+ {
+  "text": "gang!",
+  "start": 39.537,
+  "end": 39.858
+ },
+ {
+  "text": "Wayne,",
+  "start": 40.118,
+  "end": 40.36
+ },
+ {
+  "text": "they're",
+  "start": 40.702,
+  "end": 40.883
+ },
+ {
+  "text": "phasing",
+  "start": 40.904,
+  "end": 41.226
+ },
+ {
+  "text": "through",
+  "start": 41.286,
+  "end": 41.448
+ },
+ {
+  "text": "the",
+  "start": 41.468,
+  "end": 41.528
+ },
+ {
+  "text": "ping-pong",
+  "start": 41.548,
+  "end": 41.931
+ },
+ {
+  "text": "table!",
+  "start": 42.012,
+  "end": 42.274
+ },
+ {
+  "text": "They",
+  "start": 43.012,
+  "end": 43.086
+ },
+ {
+  "text": "just",
+  "start": 43.116,
+  "end": 43.219
+ },
+ {
+  "text": "want",
+  "start": 43.249,
+  "end": 43.367
+ },
+ {
+  "text": "their",
+  "start": 43.396,
+  "end": 43.5
+ },
+ {
+  "text": "hall",
+  "start": 43.529,
+  "end": 43.677
+ },
+ {
+  "text": "points,",
+  "start": 43.736,
+  "end": 43.973
+ },
+ {
+  "text": "gang!",
+  "start": 44.017,
+  "end": 44.357
+ },
+ {
+  "text": "Footsteps",
+  "start": 45.286,
+  "end": 45.687
+ },
+ {
+  "text": "in",
+  "start": 45.727,
+  "end": 45.767
+ },
+ {
+  "text": "the",
+  "start": 45.807,
+  "end": 45.887
+ },
+ {
+  "text": "hall.",
+  "start": 45.907,
+  "end": 46.128
+ },
+ {
+  "text": "Dean",
+  "start": 46.649,
+  "end": 46.809
+ },
+ {
+  "text": "Vance",
+  "start": 46.889,
+  "end": 47.129
+ },
+ {
+  "text": "was",
+  "start": 47.17,
+  "end": 47.25
+ },
+ {
+  "text": "two",
+  "start": 47.29,
+  "end": 47.39
+ },
+ {
+  "text": "seconds",
+  "start": 47.45,
+  "end": 47.671
+ },
+ {
+  "text": "away",
+  "start": 47.731,
+  "end": 47.891
+ },
+ {
+  "text": "from",
+  "start": 47.931,
+  "end": 48.031
+ },
+ {
+  "text": "firing",
+  "start": 48.071,
+  "end": 48.392
+ },
+ {
+  "text": "us.",
+  "start": 48.492,
+  "end": 48.552
+ },
+ {
+  "text": "I'll",
+  "start": 49.053,
+  "end": 49.154
+ },
+ {
+  "text": "build",
+  "start": 49.175,
+  "end": 49.316
+ },
+ {
+  "text": "a",
+  "start": 49.377,
+  "end": 49.397
+ },
+ {
+  "text": "ghost",
+  "start": 49.438,
+  "end": 49.62
+ },
+ {
+  "text": "vacuum",
+  "start": 49.681,
+  "end": 50.005
+ },
+ {
+  "text": "out",
+  "start": 50.046,
+  "end": 50.127
+ },
+ {
+  "text": "of",
+  "start": 50.147,
+  "end": 50.187
+ },
+ {
+  "text": "the",
+  "start": 50.208,
+  "end": 50.268
+ },
+ {
+  "text": "lounge",
+  "start": 50.309,
+  "end": 50.552
+ },
+ {
+  "text": "fan!",
+  "start": 50.613,
+  "end": 50.856
+ },
+ {
+  "text": "Nah.",
+  "start": 51.396,
+  "end": 51.557
+ },
+ {
+  "text": "Hand",
+  "start": 52.059,
+  "end": 52.18
+ },
+ {
+  "text": "me",
+  "start": 52.2,
+  "end": 52.26
+ },
+ {
+  "text": "the",
+  "start": 52.3,
+  "end": 52.36
+ },
+ {
+  "text": "attendance",
+  "start": 52.401,
+  "end": 52.742
+ },
+ {
+  "text": "sheet.",
+  "start": 52.762,
+  "end": 52.923
+ },
+ {
+  "text": "Only",
+  "start": 56.844,
+  "end": 57.064
+ },
+ {
+  "text": "three",
+  "start": 57.165,
+  "end": 57.386
+ },
+ {
+  "text": "residents?",
+  "start": 57.446,
+  "end": 57.868
+ },
+ {
+  "text": "Pack",
+  "start": 58.39,
+  "end": 58.57
+ },
+ {
+  "text": "your",
+  "start": 58.631,
+  "end": 58.751
+ },
+ {
+  "text": "bags,",
+  "start": 58.771,
+  "end": 59.092
+ },
+ {
+  "text": "boys.",
+  "start": 59.133,
+  "end": 59.534
+ },
+ {
+  "text": "Check",
+  "start": 60.214,
+  "end": 60.335
+ },
+ {
+  "text": "the",
+  "start": 60.375,
+  "end": 60.456
+ },
+ {
+  "text": "clipboard,",
+  "start": 60.476,
+  "end": 60.817
+ },
+ {
+  "text": "Dean.",
+  "start": 60.878,
+  "end": 61.059
+ },
+ {
+  "text": "Twelve",
+  "start": 61.4,
+  "end": 61.762
+ },
+ {
+  "text": "valid",
+  "start": 61.963,
+  "end": 62.265
+ },
+ {
+  "text": "signatures.",
+  "start": 62.325,
+  "end": 62.787
+ },
+ {
+  "text": "They're",
+  "start": 63.048,
+  "end": 63.209
+ },
+ {
+  "text": "just",
+  "start": 63.229,
+  "end": 63.35
+ },
+ {
+  "text": "studying",
+  "start": 63.37,
+  "end": 63.712
+ },
+ {
+  "text": "really",
+  "start": 63.772,
+  "end": 63.953
+ },
+ {
+  "text": "quietly.",
+  "start": 63.993,
+  "end": 64.435
+ },
+ {
+  "text": "Best",
+  "start": 65.405,
+  "end": 65.567
+ },
+ {
+  "text": "hall",
+  "start": 65.607,
+  "end": 65.768
+ },
+ {
+  "text": "meeting",
+  "start": 65.809,
+  "end": 66.03
+ },
+ {
+  "text": "all",
+  "start": 66.091,
+  "end": 66.192
+ },
+ {
+  "text": "semester.",
+  "start": 66.212,
+  "end": 66.615
+ },
+ {
+  "text": "Dave",
+  "start": 67.038,
+  "end": 67.26
+ },
+ {
+  "text": "even",
+  "start": 67.3,
+  "end": 67.462
+ },
+ {
+  "text": "stacked",
+  "start": 67.522,
+  "end": 67.804
+ },
+ {
+  "text": "the",
+  "start": 67.845,
+  "end": 67.905
+ },
+ {
+  "text": "chairs.",
+  "start": 67.945,
+  "end": 68.288
+ }
+]

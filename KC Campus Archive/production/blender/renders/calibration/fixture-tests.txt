@@ -1,0 +1,5 @@
+13-frame arms-out FAIL; 12-frame boundary PASS; explicit ARMS_UP window PASS
+Small/large projected glyph threshold PASS
+Missing/complete interior dressing counts PASS
+Missing common-room extras FAIL as expected
+PASS

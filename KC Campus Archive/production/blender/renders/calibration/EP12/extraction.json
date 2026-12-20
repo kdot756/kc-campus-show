@@ -1,0 +1,150 @@
+{
+  "opened": true,
+  "source": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\Videos\\EP12\\The Snow Day.blend",
+  "source_sha256": "2a1bea4ec5a5863d87cef999cd59a879d5a2255b29c9b4b710a6160b47fca056",
+  "source_unchanged": true,
+  "sounds": [
+    {
+      "name": "EP12-bed.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\EP12-bed.wav"
+    },
+    {
+      "name": "L01_KC_VO.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L01_KC_VO.wav"
+    },
+    {
+      "name": "L02_KC_VO.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L02_KC_VO.wav"
+    },
+    {
+      "name": "L03_KC.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L03_KC.wav"
+    },
+    {
+      "name": "L04_Mir.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L04_Mir.wav"
+    },
+    {
+      "name": "L05_Michael.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L05_Michael.wav"
+    },
+    {
+      "name": "L06_Mir.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L06_Mir.wav"
+    },
+    {
+      "name": "L07_Chloe.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L07_Chloe.wav"
+    },
+    {
+      "name": "L08_Mir.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L08_Mir.wav"
+    },
+    {
+      "name": "L09_KC.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L09_KC.wav"
+    },
+    {
+      "name": "L10_Mir.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L10_Mir.wav"
+    },
+    {
+      "name": "L11_KC_VO.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L11_KC_VO.wav"
+    },
+    {
+      "name": "L12_Wayne.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L12_Wayne.wav"
+    },
+    {
+      "name": "L13_KC.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L13_KC.wav"
+    },
+    {
+      "name": "L14_Wayne.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L14_Wayne.wav"
+    },
+    {
+      "name": "L15_DeanVance.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L15_DeanVance.wav"
+    },
+    {
+      "name": "L16_KC.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L16_KC.wav"
+    },
+    {
+      "name": "L17_KC_VO.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L17_KC_VO.wav"
+    },
+    {
+      "name": "L18_DeanVance.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L18_DeanVance.wav"
+    },
+    {
+      "name": "L19_Mir.wav",
+      "packed": true,
+      "path": "//..\\..\\Audio\\EP12\\locked\\L19_Mir.wav"
+    }
+  ],
+  "audio_sample_rate": 48000,
+  "frames": [
+    "mid-000-f0033.png",
+    "mid-001-f0099.png",
+    "mid-002-f0166.png",
+    "mid-003-f0235.png",
+    "mid-004-f0307.png",
+    "mid-005-f0382.png",
+    "mid-006-f0457.png",
+    "mid-007-f0531.png",
+    "mid-008-f0605.png",
+    "mid-009-f0665.png",
+    "mid-010-f0710.png",
+    "mid-011-f0740.png",
+    "mid-012-f0776.png",
+    "mid-013-f0833.png",
+    "mid-014-f0890.png",
+    "mid-015-f0948.png",
+    "mid-016-f1008.png",
+    "mid-017-f1073.png",
+    "mid-018-f1145.png",
+    "mid-019-f1207.png",
+    "mid-020-f1261.png",
+    "mid-021-f1314.png",
+    "mid-022-f1379.png",
+    "mid-023-f1449.png",
+    "mid-024-f1514.png",
+    "mid-025-f1569.png",
+    "mid-026-f1614.png",
+    "mid-027-f1663.png",
+    "mid-028-f1717.png",
+    "mid-029-f1773.png",
+    "mid-030-f1830.png",
+    "mid-031-f1894.png",
+    "mid-032-f1942.png",
+    "mid-033-f1979.png",
+    "mid-034-f2029.png",
+    "mid-035-f2081.png",
+    "mid-036-f2134.png",
+    "mid-037-f2198.png",
+    "mid-038-f2237.png"
+  ]
+}

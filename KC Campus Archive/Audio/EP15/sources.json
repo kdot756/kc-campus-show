@@ -1,0 +1,60 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "Wayne swore every girl on campus wanted him. Then he stole Mir's busted microchip and had to sprint for his life. Yo, Wayne—where's my spicy Chick-fil-A sandwich? I literally set it down two minutes ago. Bro, she walked past you because you were blocking the stairwell! Stop lying! Mir, that is a literal felony and a fire hazard. Hand it over right now. Move! Business Law—hostile takeover!",
+    "prompt": "Wayne swore every girl on campus wanted him. Then he stole Mir's busted microchip and had to sprint for his life.\n\nYo, Wayne—where's my spicy Chick-fil-A sandwich? I literally set it down two minutes ago.\n\nBro, she walked past you because you were blocking the stairwell! Stop lying!\n\nMir, that is a literal felony and a fire hazard. Hand it over right now.\n\nMove! Business Law—hostile takeover!"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "I.D.K. gang. Hey, check out this girl from bio class—she walked past me twice today. They're going, gang. Too slow, gang! Watch how a certified campus legend operates— Oh snap, it works! Look at 'em, gang! They're going, gang! Wait—why are they sprinting?! No, stay back! I didn't mean all at once! Somebody help me, gang! So… nobody wants me, gang?",
+    "prompt": "I.D.K. gang. Hey, check out this girl from bio class—she walked past me twice today. They're going, gang.\n\nToo slow, gang! Watch how a certified campus legend operates—\n\nOh snap, it works! Look at 'em, gang! They're going, gang! Wait—why are they sprinting?!\n\nNo, stay back! I didn't mean all at once! Somebody help me, gang!\n\nSo… nobody wants me, gang?"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Plus she only looked over because you had ranch on your chin. And Mir, why are you sweating just looking at a phone screen? Bro built a love chip out of kitchen foil and got outsmarted by Diet Dr. Kelp. Trash engineer.",
+    "prompt": "[sarcastic] Plus she only looked over because you had ranch on your chin. And Mir, why are you sweating just looking at a phone screen?\n\n[dryly] Bro built a love chip out of kitchen foil and got outsmarted by Diet Dr. Kelp. Trash engineer."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Because talking to girls in real life is terrifying, Erkle! That's why I engineered a solution! Behold! A nine-hundred-hertz pulse chip built from a toaster coil, an old D.S. battery, copper wire, and Reynolds Wrap! It pushes neurons to reprogram the female brain to fall in love with the user! My frequency stabilizer! What did you spill on my circuit board?! That copper wire was handcrafted!",
+    "prompt": "[flustered] Because talking to girls in real life is terrifying, Erkle! That's why I engineered a solution!\n\n[confident] Behold! A nine-hundred-hertz pulse chip built from a toaster coil, an old D.S. battery, copper wire, and Reynolds Wrap! It pushes neurons to reprogram the female brain to fall in love with the user!\n\n[furious] My frequency stabilizer! What did you spill on my circuit board?! That copper wire was handcrafted!"
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "model": "eleven_multilingual_v2",
+    "text": "Morning, fellas. Now see, back when I did my bid upstate, even yard commotion wasn't this loud—y'all running a track meet or a dating service? Never mind, I don't even want to know. Just keep 'em off my grass before I lock the gate.",
+    "prompt": "Morning, fellas. Now see, back when I did my bid upstate, even yard commotion wasn't this loud—y'all running a track meet or a dating service?\n\nNever mind, I don't even want to know. Just keep 'em off my grass before I lock the gate."
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why is there soda and smashed electronics on my quad?! You're fired! You're all FIRED!",
+    "prompt": "[furious] Why is there soda and smashed electronics on my quad?! You're fired! You're all FIRED!"
+  }
+]

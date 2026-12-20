@@ -1,0 +1,32 @@
+{
+  "episode": "EP22",
+  "program_frames": 2217,
+  "runtime_seconds": 74.167,
+  "cover_frames": 8,
+  "fps": 30,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "insert_source_resolution": [
+    1080,
+    1920
+  ],
+  "insert_frames": 180,
+  "insert_first_frame": 1318,
+  "loudness_lufs": -14.1,
+  "true_peak_dbtp": -1.8,
+  "cover_readback_error": 2.723446502057613,
+  "animation_baseline_sha256": "929443af4a41e98f5bf85a53b97be6ae7cddae942a222cc62ad6e21cb9f69d73",
+  "video_sha256": "dca0e9145a1c8be9a4be69c90e72314d89b1325fadd217a187cc97a3ca41c2fa",
+  "blend_sha256": "65cf354da7303ab1720fa93136ef383e18cf573d3c5759921728326dd8108516",
+  "review": {
+    "frames": 2217,
+    "every_frame_cast_max": 5,
+    "insert_checked_frames": 180,
+    "packed_audio_strips": 16,
+    "grip_constraints_checked": 7,
+    "flags": {},
+    "scene_sha256": "65cf354da7303ab1720fa93136ef383e18cf573d3c5759921728326dd8108516"
+  }
+}

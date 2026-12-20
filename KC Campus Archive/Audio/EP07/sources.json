@@ -1,0 +1,53 @@
+[
+  {
+    "who": "KC",
+    "text": "We had sixty seconds to hide a growing dragon before room checks. Terry, that's a literal pixel dragon breathing sparks on your rug. Every rule Michael quoted made the dragon double in size. Now it barely fit in the room. Wayne, get out the doorway, it's growing! Forty seconds left. Too slow. Gimme your giant laundry bag. I stuffed a whole dragon inside Terry's duffel bag and zipped it shut. Terry's gym socks, Dean. Biohazard. You gotta carry it to the basement yourself. Dean Vance carried our problem straight out the building. We passed inspection with an A.",
+    "file": "adam/KC.mp3",
+    "pitch": 1.3,
+    "tempo": 1.3255
+  },
+  {
+    "who": "Mir",
+    "text": "Then stop talking, Urkel! Let me shrink it with my phone flashlight! I can wire a shrink ray out of Terry's mini-fridge!",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "prompt": "[frantic] Then stop talking, Urkel! Let me shrink it with my phone flashlight! [focused] I can wire a shrink ray out of Terry's mini-fridge!"
+  },
+  {
+    "who": "Michael",
+    "text": "Harboring mythical reptiles is an instant eviction! Every time I talk, it gets bigger! Say Urkel one more time and I'm writing you up!",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "prompt": "[panicked] Harboring mythical reptiles is an instant eviction! Every time I talk, it gets bigger! [angry] Say Urkel one more time and I'm writing you up!"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 212,
+    "maximum_pitch": 1.74,
+    "tempo": 1.25,
+    "text": "Yo, my bad, fellas. Coach is checking rooms and I lowkey found a lizard. Bro, my jersey's gonna smell like smoke before kickoff!"
+  },
+  {
+    "who": "Wayne",
+    "text": "Gang, that's a Miller Hall Ember Drake. They feed on rulebooks, gang!",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "tempo": 1.36,
+    "minimum_pitch": 0.6
+  },
+  {
+    "who": "Dean Vance",
+    "text": "Room inspection! Why is your laundry bag growling and smoking?! Why is this bag so heavy?!",
+    "file": "adam/Dean.mp3",
+    "target_hz": 168,
+    "minimum_pitch": 0.74,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "prompt": "[stern] Room inspection! Why is your laundry bag growling and smoking?! [strained] Why is this bag so heavy?!"
+  }
+]

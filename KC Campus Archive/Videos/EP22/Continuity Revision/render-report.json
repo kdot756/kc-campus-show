@@ -1,0 +1,28 @@
+{
+  "episode": "EP22",
+  "revision": "Continuity Revision",
+  "runtime_seconds": 68.167,
+  "frames": 2045,
+  "picture_frames": 2037,
+  "cover_frames": 8,
+  "fps": 30,
+  "source_size": [
+    1080,
+    1920
+  ],
+  "delivery_size": [
+    1080,
+    1920
+  ],
+  "upscaled": false,
+  "picture_frames_revised": 785,
+  "picture_frames_reused": 1252,
+  "codec": "H.264/AAC stereo 48 kHz",
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -1.7,
+  "cover_readback_error": 2.5023636831275717,
+  "caption_groups": 94,
+  "shortest_caption_seconds": 0.466,
+  "sha256": "dbf0c2d8443cc3c9dd18500eef341177101fd1372e69eb770f98a609c03e6f9a",
+  "blend_sha256": "52b433918daaa79f9778622f1df4c3e07c543fad67083d52717d6880f3d5cfa7"
+}

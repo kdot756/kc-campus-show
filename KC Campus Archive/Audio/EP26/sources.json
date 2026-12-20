@@ -1,0 +1,60 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "Never let Mir build a study shortcut during finals week. Unless you want to fight a ten-foot midterm monster in the library. Mir, turn that off before you blow up the\u2014 Say less! Business one-oh-one\u2014liquidate the assets! We survived the monster, failed the final anyway, and still owed five hundred dollars in library cleanup fees.",
+    "model": "eleven_multilingual_v2",
+    "prompt": "Never let Mir build a study shortcut during finals week. Unless you want to fight a ten-foot midterm monster in the library.\nMir, turn that off before you blow up the\u2014\nSay less! Business one-oh-one\u2014liquidate the assets!\nWe survived the monster, failed the final anyway, and still owed five hundred dollars in library cleanup fees."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "A-twelve-point-four-inch steel bookshelf support beam! Nice weather! Bro, talking to girls is worse than finals! Good thing I built a Neural Cramming Router out of a broken router, two double-A batteries, a copper fork, and Reynolds Wrap! Relax, Erkle! It's just downloading the syllabus!",
+    "prompt": "[panicked] A-twelve-point-four-inch steel bookshelf support beam! Nice weather!\n[smug] Bro, talking to girls is worse than finals! Good thing I built a Neural Cramming Router out of a broken router, two double-A batteries, a copper fork, and Reynolds Wrap!\n[shouting] Relax, Erkle! It's just downloading the syllabus!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Bro, it is two A.M. and we have an eight A.M. final. Also, Wayne\u2014where's my box of Honey B.B.Q. wings?! Stop calling me Erkle, bro! My name is Michael! And that thing just ate my study guide!",
+    "prompt": "[annoyed] Bro, it is two A.M. and we have an eight A.M. final. Also, Wayne\u2014where's my box of Honey B.B.Q. wings?!\n[angry] Stop calling me Erkle, bro! My name is Michael! And that thing just ate my study guide!"
+  },
+  {
+    "who": "Maya",
+    "file": "adam/Maya.mp3",
+    "target_hz": 270,
+    "maximum_pitch": 2,
+    "tempo": 1.19,
+    "model": "eleven_v3",
+    "text": "Hey KC, hey Michael! You guys pulling an all-nighter too?",
+    "prompt": "[friendly] Hey KC, hey Michael! You guys pulling an all-nighter too?"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why is there wet paper all over my library?! You're fired! You're all FIRED!",
+    "prompt": "[shouting] Why is there wet paper all over my library?! You're fired! You're all FIRED!"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "text": "I.D.K. gang. Good luck on the test though, gang. I've seen this before, gang! Back in nineteen seventy-nine, Lab Four ink dissolved the second it touched cold caffeine, gang!",
+    "prompt": "I.D.K. gang. Good luck on the test though, gang.\nI've seen this before, gang! Back in nineteen seventy-nine, Lab Four ink dissolved the second it touched cold caffeine, gang!",
+    "model": "eleven_multilingual_v2"
+  }
+]

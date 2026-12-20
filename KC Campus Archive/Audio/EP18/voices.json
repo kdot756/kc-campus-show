@@ -1,0 +1,62 @@
+[
+    {
+        "who":  "KC",
+        "file":  "adam/KC.mp3",
+        "model":  "eleven_multilingual_v2",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "u2RCAIGqWArfKmYI5NJ7",
+        "node_id":  "MdrXZhEfXBoCrDqP4deU",
+        "generation_id":  "HCiAn34lYXfHeGNBbE8E",
+        "session_id":  "rl6GonLmW9EUDtnvhPoo",
+        "seconds":  29.53578231292517,
+        "sha256":  "f3cd5cfd9ae9b58efd2601eacc3d608652d6cc43dc15185b741d013388c93be9"
+    },
+    {
+        "who":  "Michael",
+        "file":  "adam/Michael.mp3",
+        "model":  "eleven_v3",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "u2RCAIGqWArfKmYI5NJ7",
+        "node_id":  "2MXWIe4k79ckoiVDGA6U",
+        "generation_id":  "jB4CWYnHARrUCp7swqC0",
+        "session_id":  "VOVOOX3im1JMyZDKFOqb",
+        "seconds":  11.92,
+        "sha256":  "148ed7cfb8ee73bc5f1aee49df8cc467b23a1ab89363a1d55054ec9beb4d1855"
+    },
+    {
+        "who":  "Wayne",
+        "file":  "adam/Wayne.mp3",
+        "model":  "eleven_multilingual_v2",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "u2RCAIGqWArfKmYI5NJ7",
+        "node_id":  "D6HehJOcppG1DrzxUfop",
+        "generation_id":  "Qb3st1P3pQ9EFgUGGcJh",
+        "session_id":  "Wv9dfvF9QUPPOmGYzOuB",
+        "seconds":  5.804988662131519,
+        "sha256":  "2db6410e4f4c3c85769d01ec5210ddf1609e9af7965ce67e47f90c47001f1512"
+    },
+    {
+        "who":  "Caldie",
+        "file":  "adam/Caldie.mp3",
+        "model":  "eleven_v3",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "u2RCAIGqWArfKmYI5NJ7",
+        "node_id":  "J6JYS8DuKUwUKkxBqiHZ",
+        "generation_id":  "2ntnY2LfBeTec3sTBCAu",
+        "session_id":  "8TPIv5w77Q6pHS97R0q0",
+        "seconds":  16.72,
+        "sha256":  "49d3cfb1e20d6403f6ba59299f0f0228ea3ec4c244354d1ab1f5fd946eb8414d"
+    },
+    {
+        "who":  "Mir",
+        "file":  "adam/Mir.mp3",
+        "model":  "eleven_v3",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "u2RCAIGqWArfKmYI5NJ7",
+        "node_id":  "mtGSLcxn2OtDy7UF4V16",
+        "generation_id":  "VteEmq0C0QDY5fXEIkeB",
+        "session_id":  "2Pzwv8bN3eWUH7Koo3lU",
+        "seconds":  4.32,
+        "sha256":  "4dff51487c0672809d43e4b3153a93abf57f1625e9ed6d5f713298b66609fb27"
+    }
+]

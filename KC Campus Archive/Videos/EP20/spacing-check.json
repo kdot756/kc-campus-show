@@ -1,0 +1,382 @@
+[
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "bodies"
+  ],
+  "f0": 109,
+  "f1": 126,
+  "min": 0.72
+ },
+ {
+  "key": [
+   "Wayne",
+   "Terry",
+   "hand-in-body"
+  ],
+  "f0": 287,
+  "f1": 287,
+  "min": 0.2
+ },
+ {
+  "key": [
+   "Terry",
+   "Nia",
+   "bodies"
+  ],
+  "f0": 1082,
+  "f1": 1084,
+  "min": 0.77
+ },
+ {
+  "key": [
+   "Terry",
+   "Nia",
+   "hand-in-body"
+  ],
+  "f0": 1091,
+  "f1": 1121,
+  "min": 0.16
+ },
+ {
+  "key": [
+   "Mir",
+   "Michael",
+   "bodies"
+  ],
+  "f0": 1348,
+  "f1": 1351,
+  "min": 0.66
+ },
+ {
+  "key": [
+   "Michael",
+   "Mir",
+   "hand-in-body"
+  ],
+  "f0": 1351,
+  "f1": 1351,
+  "min": 0.19
+ },
+ {
+  "key": [
+   "Mir",
+   "Michael",
+   "bodies"
+  ],
+  "f0": 1352,
+  "f1": 1352,
+  "min": 0.65
+ },
+ {
+  "key": [
+   "Michael",
+   "Mir",
+   "hand-in-body"
+  ],
+  "f0": 1352,
+  "f1": 1352,
+  "min": 0.16
+ },
+ {
+  "key": [
+   "Mir",
+   "Michael",
+   "bodies"
+  ],
+  "f0": 1353,
+  "f1": 1353,
+  "min": 0.64
+ },
+ {
+  "key": [
+   "Michael",
+   "Mir",
+   "hand-in-body"
+  ],
+  "f0": 1353,
+  "f1": 1353,
+  "min": 0.23
+ },
+ {
+  "key": [
+   "Mir",
+   "Michael",
+   "bodies"
+  ],
+  "f0": 1354,
+  "f1": 1359,
+  "min": 0.64
+ },
+ {
+  "key": [
+   "Wayne",
+   "KC",
+   "hand-in-body"
+  ],
+  "f0": 1416,
+  "f1": 1419,
+  "min": 0.23
+ },
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "bodies"
+  ],
+  "f0": 1420,
+  "f1": 1420,
+  "min": 0.77
+ },
+ {
+  "key": [
+   "Wayne",
+   "KC",
+   "hand-in-body"
+  ],
+  "f0": 1420,
+  "f1": 1420,
+  "min": 0.25
+ },
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "bodies"
+  ],
+  "f0": 1421,
+  "f1": 1421,
+  "min": 0.76
+ },
+ {
+  "key": [
+   "Wayne",
+   "KC",
+   "hand-in-body"
+  ],
+  "f0": 1421,
+  "f1": 1421,
+  "min": 0.24
+ },
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "bodies"
+  ],
+  "f0": 1422,
+  "f1": 1422,
+  "min": 0.76
+ },
+ {
+  "key": [
+   "Wayne",
+   "KC",
+   "hand-in-body"
+  ],
+  "f0": 1422,
+  "f1": 1422,
+  "min": 0.22
+ },
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "bodies"
+  ],
+  "f0": 1423,
+  "f1": 1423,
+  "min": 0.76
+ },
+ {
+  "key": [
+   "Wayne",
+   "KC",
+   "hand-in-body"
+  ],
+  "f0": 1423,
+  "f1": 1423,
+  "min": 0.19
+ },
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "bodies"
+  ],
+  "f0": 1424,
+  "f1": 1424,
+  "min": 0.77
+ },
+ {
+  "key": [
+   "Wayne",
+   "KC",
+   "hand-in-body"
+  ],
+  "f0": 1424,
+  "f1": 1426,
+  "min": 0.17
+ },
+ {
+  "key": [
+   "Wayne",
+   "Michael",
+   "hand-in-body"
+  ],
+  "f0": 1442,
+  "f1": 1445,
+  "min": 0.23
+ },
+ {
+  "key": [
+   "Mir",
+   "Wayne",
+   "bodies"
+  ],
+  "f0": 1548,
+  "f1": 1608,
+  "min": 0.62
+ },
+ {
+  "key": [
+   "Wayne",
+   "Mir",
+   "hand-in-body"
+  ],
+  "f0": 1878,
+  "f1": 1879,
+  "min": 0.18
+ },
+ {
+  "key": [
+   "Wayne",
+   "Mir",
+   "hand-in-body"
+  ],
+  "f0": 1940,
+  "f1": 1943,
+  "min": 0.24
+ },
+ {
+  "key": [
+   "Mir",
+   "Wayne",
+   "hand-in-body"
+  ],
+  "f0": 1944,
+  "f1": 1944,
+  "min": 0.23
+ },
+ {
+  "key": [
+   "Wayne",
+   "Mir",
+   "hand-in-body"
+  ],
+  "f0": 1944,
+  "f1": 1944,
+  "min": 0.25
+ },
+ {
+  "key": [
+   "Mir",
+   "Wayne",
+   "hand-in-body"
+  ],
+  "f0": 1945,
+  "f1": 1945,
+  "min": 0.2
+ },
+ {
+  "key": [
+   "Wayne",
+   "Mir",
+   "hand-in-body"
+  ],
+  "f0": 1945,
+  "f1": 1947,
+  "min": 0.25
+ },
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "hand-in-body"
+  ],
+  "f0": 1951,
+  "f1": 1956,
+  "min": 0.22
+ },
+ {
+  "key": [
+   "Terry",
+   "Nia",
+   "hand-in-body"
+  ],
+  "f0": 2416,
+  "f1": 2417,
+  "min": 0.24
+ },
+ {
+  "key": [
+   "Terry",
+   "Nia",
+   "bodies"
+  ],
+  "f0": 2418,
+  "f1": 2418,
+  "min": 0.77
+ },
+ {
+  "key": [
+   "Terry",
+   "Nia",
+   "hand-in-body"
+  ],
+  "f0": 2418,
+  "f1": 2418,
+  "min": 0.25
+ },
+ {
+  "key": [
+   "Terry",
+   "Nia",
+   "bodies"
+  ],
+  "f0": 2419,
+  "f1": 2424,
+  "min": 0.75
+ },
+ {
+  "key": [
+   "KC",
+   "Wayne",
+   "hand-in-body"
+  ],
+  "f0": 2517,
+  "f1": 2517,
+  "min": 0.18
+ },
+ {
+  "key": [
+   "KC",
+   "Terry",
+   "bodies"
+  ],
+  "f0": 3034,
+  "f1": 3036,
+  "min": 0.75
+ },
+ {
+  "key": [
+   "KC",
+   "Terry",
+   "bodies"
+  ],
+  "f0": 3044,
+  "f1": 3044,
+  "min": 0.78
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "python_unittest": {"passed": true, "tests": 8, "command": "VPY -m unittest discover -s production/qa -p test_v21.py -v"},
+  "blender_fixtures": {"passed": true, "report": "fixture-tests.txt"},
+  "powershell_template_syntax": "PASS",
+  "locked_episode_and_cross_episode_path_refusal": "PASS",
+  "episode_file_preservation": {
+    "Videos/EP12/The Snow Day.blend": "2a1bea4ec5a5863d87cef999cd59a879d5a2255b29c9b4b710a6160b47fca056",
+    "Videos/EP32/Mrs Claus Kidnapped My Roommate.blend": "999dffb408c5c726d3ea1307d35d2a902cf93ad78de977a0a544cbf548068f9a",
+    "Videos/EP32/KC-Campus-Show-EP32-Mrs-Claus-Kidnapped-My-Roommate.mp4": "969ce54690ddee5a96988909d573516130a2d821bf446eddf18769cdba6a73da"
+  },
+  "full_future_episode_run": "Not performed; user requested checks only and no new episode.",
+  "reference_calibration": "PARTIAL; strict EP12 PASS cannot be obtained for incompatible measurements and missing historical evidence."
+}

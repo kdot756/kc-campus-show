@@ -1,0 +1,523 @@
+{
+  "passed": true,
+  "scene_sha256": "b54cda6cdf39f8acce306907863db307257397553b65c9a713f66b51112c058b",
+  "picture_source_sha256": "b6f720cd39e649e9865e1a67e4f90f2b332aba96ff5b4c55b0bba246ef07dce4",
+  "picture_frames": 1973,
+  "checked_timeline_frames": 1973,
+  "shot_count": 34,
+  "sound_strips": 14,
+  "max_cast": 5,
+  "minimum_cast_center_separation": 1.3,
+  "closest_cast_centers": [
+    707,
+    "Maya",
+    "Chloe"
+  ],
+  "coffee_pickup_jump_m": 0.0,
+  "router_hand_distance_m": 0.0,
+  "router_tabletop_distance_m": 0.016,
+  "picture_samples": [
+    {
+      "frame": 84,
+      "shot": "Cold-open paper chase",
+      "face_centers_in_picture": [
+        "KC",
+        "Mir",
+        "Michael",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 196,
+      "shot": "Michael needs his wings",
+      "face_centers_in_picture": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 254,
+      "shot": "Michael points at the missing wings",
+      "face_centers_in_picture": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 332,
+      "shot": "Wayne has the exact box",
+      "face_centers_in_picture": [
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 400,
+      "shot": "Wayne exits toward vending",
+      "face_centers_in_picture": [
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 443,
+      "shot": "Maya and Chloe arrive",
+      "face_centers_in_picture": [
+        "Maya",
+        "Chloe"
+      ]
+    },
+    {
+      "frame": 486,
+      "shot": "Mir freezes while Maya talks",
+      "face_centers_in_picture": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 516,
+      "shot": "Mir panics around girls",
+      "face_centers_in_picture": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 553,
+      "shot": "Chloe sets down the iced coffee",
+      "face_centers_in_picture": [
+        "Chloe"
+      ]
+    },
+    {
+      "frame": 599,
+      "shot": "Maya and Chloe leave the table",
+      "face_centers_in_picture": [
+        "Maya"
+      ]
+    },
+    {
+      "frame": 652,
+      "shot": "Mir presents the cram router",
+      "face_centers_in_picture": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 711,
+      "shot": "Batteries foil and copper fork",
+      "face_centers_in_picture": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 771,
+      "shot": "Router slams onto oak",
+      "face_centers_in_picture": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 832,
+      "shot": "Mir powers his study shortcut",
+      "face_centers_in_picture": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 885,
+      "shot": "KC tries to stop the router",
+      "face_centers_in_picture": [
+        "KC"
+      ]
+    },
+    {
+      "frame": 934,
+      "shot": "1974 archive line and paper golem",
+      "face_centers_in_picture": [
+        "Michael",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 996,
+      "shot": "Mir dives behind the desk",
+      "face_centers_in_picture": [
+        "Mir",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1065,
+      "shot": "Michael defends his name",
+      "face_centers_in_picture": [
+        "Michael",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1128,
+      "shot": "Study guide gets eaten",
+      "face_centers_in_picture": [
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1184,
+      "shot": "Golem winds up against the book shields",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1230,
+      "shot": "Michael blocks the second paper fist",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1274,
+      "shot": "Mir ducks the scantron volley",
+      "face_centers_in_picture": [
+        "Mir",
+        "Michael",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1318,
+      "shot": "Golem stomp knocks the book shields back",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1370,
+      "shot": "Wayne knows the caffeine lore",
+      "face_centers_in_picture": [
+        "Mir",
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 1434,
+      "shot": "Wayne points out the lab ink",
+      "face_centers_in_picture": [
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 1499,
+      "shot": "KC spots the cold coffee",
+      "face_centers_in_picture": [
+        "KC",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1557,
+      "shot": "KC grabs the iced coffee",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael",
+        "Wayne",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1624,
+      "shot": "Liquidate the assets",
+      "face_centers_in_picture": [
+        "KC",
+        "Michael",
+        "Wayne",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1667,
+      "shot": "Golem dissolves into wet paper",
+      "face_centers_in_picture": [
+        "KC",
+        "Exam Golem"
+      ]
+    },
+    {
+      "frame": 1712,
+      "shot": "Dean kicks open the library doors",
+      "face_centers_in_picture": [
+        "Dean Vance"
+      ]
+    },
+    {
+      "frame": 1785,
+      "shot": "Dean fires the crew",
+      "face_centers_in_picture": [
+        "Dean Vance"
+      ]
+    },
+    {
+      "frame": 1846,
+      "shot": "Morning cleanup fee",
+      "face_centers_in_picture": [
+        "KC",
+        "Mir",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1896,
+      "shot": "The exhausted crew stare at their bill",
+      "face_centers_in_picture": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1947,
+      "shot": "Five hundred dollar bill",
+      "face_centers_in_picture": []
+    }
+  ],
+  "shots": [
+    {
+      "f0": 1,
+      "f1": 168,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Cold-open paper chase",
+      "camera": "CAM_TRACK_01 \u00b7 Cold-open paper chase"
+    },
+    {
+      "f0": 168,
+      "f1": 225,
+      "style": "OTS_DIALOGUE",
+      "context": "Michael needs his wings",
+      "camera": "CAM_OTS_02 \u00b7 Michael needs his wings"
+    },
+    {
+      "f0": 225,
+      "f1": 284,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Michael points at the missing wings",
+      "camera": "CAM_TRACK_03 \u00b7 Michael points at the missing wings"
+    },
+    {
+      "f0": 284,
+      "f1": 380,
+      "style": "ECU_FACE_REACTION",
+      "context": "Wayne has the exact box",
+      "camera": "CAM_ECU_04 \u00b7 Wayne has the exact box"
+    },
+    {
+      "f0": 380,
+      "f1": 420,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Wayne exits toward vending",
+      "camera": "CAM_TRACK_05 \u00b7 Wayne exits toward vending"
+    },
+    {
+      "f0": 420,
+      "f1": 467,
+      "style": "OTS_DIALOGUE",
+      "context": "Maya and Chloe arrive",
+      "camera": "CAM_OTS_06 \u00b7 Maya and Chloe arrive"
+    },
+    {
+      "f0": 467,
+      "f1": 505,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Mir freezes while Maya talks",
+      "camera": "CAM_TRACK_07 \u00b7 Mir freezes while Maya talks"
+    },
+    {
+      "f0": 505,
+      "f1": 528,
+      "style": "ECU_FACE_REACTION",
+      "context": "Mir panics around girls",
+      "camera": "CAM_ECU_08 \u00b7 Mir panics around girls"
+    },
+    {
+      "f0": 528,
+      "f1": 578,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Chloe sets down the iced coffee",
+      "camera": "CAM_TRACK_09 \u00b7 Chloe sets down the iced coffee"
+    },
+    {
+      "f0": 578,
+      "f1": 620,
+      "style": "LOW_ANGLE_WIDE",
+      "context": "Maya and Chloe leave the table",
+      "camera": "CAM_WIDE_10 \u00b7 Maya and Chloe leave the table"
+    },
+    {
+      "f0": 620,
+      "f1": 684,
+      "style": "OTS_DIALOGUE",
+      "context": "Mir presents the cram router",
+      "camera": "CAM_OTS_11 \u00b7 Mir presents the cram router"
+    },
+    {
+      "f0": 684,
+      "f1": 738,
+      "style": "ECU_FACE_REACTION",
+      "context": "Batteries foil and copper fork",
+      "camera": "CAM_ECU_12 \u00b7 Batteries foil and copper fork"
+    },
+    {
+      "f0": 738,
+      "f1": 805,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Router slams onto oak",
+      "camera": "CAM_TRACK_13 \u00b7 Router slams onto oak"
+    },
+    {
+      "f0": 805,
+      "f1": 860,
+      "style": "OTS_DIALOGUE",
+      "context": "Mir powers his study shortcut",
+      "camera": "CAM_OTS_14 \u00b7 Mir powers his study shortcut"
+    },
+    {
+      "f0": 860,
+      "f1": 911,
+      "style": "ECU_FACE_REACTION",
+      "context": "KC tries to stop the router",
+      "camera": "CAM_ECU_15 \u00b7 KC tries to stop the router"
+    },
+    {
+      "f0": 911,
+      "f1": 957,
+      "style": "LOW_ANGLE_WIDE",
+      "context": "1974 archive line and paper golem",
+      "camera": "CAM_WIDE_16 \u00b7 1974 archive line and paper golem"
+    },
+    {
+      "f0": 957,
+      "f1": 1035,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Mir dives behind the desk",
+      "camera": "CAM_TRACK_17 \u00b7 Mir dives behind the desk"
+    },
+    {
+      "f0": 1035,
+      "f1": 1096,
+      "style": "ECU_FACE_REACTION",
+      "context": "Michael defends his name",
+      "camera": "CAM_ECU_18 \u00b7 Michael defends his name"
+    },
+    {
+      "f0": 1096,
+      "f1": 1160,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Study guide gets eaten",
+      "camera": "CAM_TRACK_19 \u00b7 Study guide gets eaten"
+    },
+    {
+      "f0": 1160,
+      "f1": 1208,
+      "style": "LOW_ANGLE_WIDE",
+      "context": "Golem winds up against the book shields",
+      "camera": "CAM_WIDE_20 \u00b7 Golem winds up against the book shields"
+    },
+    {
+      "f0": 1208,
+      "f1": 1252,
+      "style": "DYNAMIC_TRACKING",
+      "context": "Michael blocks the second paper fist",
+      "camera": "CAM_TRACK_21 \u00b7 Michael blocks the second paper fist"
+    },
+    {
+      "f0": 1252,
+      "f1": 1296,
+      "style": "OTS_DIALOGUE",
+      "context": "Mir ducks the scantron volley",
+      "camera": "CAM_OTS_22 \u00b7 Mir ducks the scantron volley"
+    },
+    {
+      "f0": 1296,
+      "f1": 1340,
+      "style": "LOW_ANGLE_WIDE",
+      "context": "Golem stomp knocks the book shields back",
+      "camera": "CAM_WIDE_23 \u00b7 Golem stomp knocks the book shields back"
+    },
+    {
+      "f0": 1340,
+      "f1": 1400,
+      "style": "OTS_DIALOGUE",
+      "context": "Wayne knows the caffeine lore",
+      "camera": "CAM_OTS_24 \u00b7 Wayne knows the caffeine lore"
+    },
+    {
+      "f0": 1400,
+      "f1": 1469,
+      "style": "ECU_FACE_REACTION",
+      "context": "Wayne points out the lab ink",
+      "camera": "CAM_ECU_25 \u00b7 Wayne points out the lab ink"
+    },
+    {
+      "f0": 1469,
+      "f1": 1529,
+      "style": "OTS_DIALOGUE",
+      "context": "KC spots the cold coffee",
+      "camera": "CAM_OTS_26 \u00b7 KC spots the cold coffee"
+    },
+    {
+      "f0": 1529,
+      "f1": 1586,
+      "style": "DYNAMIC_TRACKING",
+      "context": "KC grabs the iced coffee",
+      "camera": "CAM_TRACK_27 \u00b7 KC grabs the iced coffee"
+    },
+    {
+      "f0": 1586,
+      "f1": 1662,
+      "style": "LOW_ANGLE_WIDE",
+      "context": "Liquidate the assets",
+      "camera": "CAM_WIDE_28 \u00b7 Liquidate the assets"
+    },
+    {
+      "f0": 1662,
+      "f1": 1672,
+      "style": "OTS_DIALOGUE",
+      "context": "Golem dissolves into wet paper",
+      "camera": "CAM_OTS_29 \u00b7 Golem dissolves into wet paper"
+    },
+    {
+      "f0": 1672,
+      "f1": 1752,
+      "style": "LOW_ANGLE_WIDE",
+      "context": "Dean kicks open the library doors",
+      "camera": "CAM_WIDE_30 \u00b7 Dean kicks open the library doors"
+    },
+    {
+      "f0": 1752,
+      "f1": 1819,
+      "style": "ECU_FACE_REACTION",
+      "context": "Dean fires the crew",
+      "camera": "CAM_ECU_31 \u00b7 Dean fires the crew"
+    },
+    {
+      "f0": 1819,
+      "f1": 1873,
+      "style": "OTS_DIALOGUE",
+      "context": "Morning cleanup fee",
+      "camera": "CAM_OTS_32 \u00b7 Morning cleanup fee"
+    },
+    {
+      "f0": 1873,
+      "f1": 1920,
+      "style": "DYNAMIC_TRACKING",
+      "context": "The exhausted crew stare at their bill",
+      "camera": "CAM_TRACK_33 \u00b7 The exhausted crew stare at their bill"
+    },
+    {
+      "f0": 1920,
+      "f1": 1974,
+      "style": "ECU_FACE_REACTION",
+      "context": "Five hundred dollar bill",
+      "camera": "CAM_ECU_34 \u00b7 Five hundred dollar bill"
+    }
+  ],
+  "findings": []
+}

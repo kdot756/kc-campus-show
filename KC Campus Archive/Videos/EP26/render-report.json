@@ -1,0 +1,39 @@
+{
+  "episode": "EP26",
+  "title": "The Neural Cramming Router",
+  "output": "KC-Campus-Show-EP26-The-Neural-Cramming-Router.mp4",
+  "seconds": 66.033,
+  "picture_frames": 1973,
+  "cover_frames": 8,
+  "frames": 1981,
+  "fps": 30,
+  "source_size": [
+    842,
+    1497
+  ],
+  "delivered_size": [
+    1080,
+    1920
+  ],
+  "engine": "EEVEE",
+  "samples": 12,
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -2.2,
+  "cover_readback_error": 2.21,
+  "caption_font": "Franklin Gothic Demi",
+  "caption_groups": 68,
+  "highlight": "#8FEAFF",
+  "codec": "H.264 / AAC stereo 48 kHz",
+  "video_sha256": "19c6ca254d691a2bdfd3208a095da37096fbeea20affdc8023ed51663aa3cc6d",
+  "blend_sha256": "b54cda6cdf39f8acce306907863db307257397553b65c9a713f66b51112c058b",
+  "picture_source_sha256": "b6f720cd39e649e9865e1a67e4f90f2b332aba96ff5b4c55b0bba246ef07dce4",
+  "revision": "Tighter line cuts, cleared contacts, six-second golem fight",
+  "fight_seconds": 6.0,
+  "complete_geometry_scan": true,
+  "audio_mix_sha256": "70cb11a6b38212c48452c044154043859c2bb24aac7461de816fb6c6558e65a9",
+  "audio_bed_sha256": "eb45663489d8ef49ba710575b1cce14a16cfeded66d585c7ecad9df7d4145b50",
+  "encoded_frame_visual_review": "Passed: 42 frames across all 34 shots, fight contacts, coffee climax, ending and cover tail",
+  "listening_review": "Not performed; dialogue alignment and measured loudness verified",
+  "fight_bed_gain_db": 6.85,
+  "padding_removed_seconds": 24.967
+}

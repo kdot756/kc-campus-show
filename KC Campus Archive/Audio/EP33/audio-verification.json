@@ -1,0 +1,113 @@
+{
+  "passed": true,
+  "processed_voice_pitch": [
+    {
+      "speaker": "KC",
+      "median_hz": 248.7
+    },
+    {
+      "speaker": "Wayne",
+      "median_hz": 161.9
+    },
+    {
+      "speaker": "Santa Claus",
+      "median_hz": 205.1
+    },
+    {
+      "speaker": "Mir",
+      "median_hz": 233.0
+    },
+    {
+      "speaker": "Michael",
+      "median_hz": 218.2
+    },
+    {
+      "speaker": "Caldie",
+      "median_hz": 265.2
+    },
+    {
+      "speaker": "Dean Vance",
+      "median_hz": 194.3
+    },
+    {
+      "speaker": "Mrs. Claus",
+      "median_hz": 272.7
+    },
+    {
+      "speaker": "Terry",
+      "median_hz": 287.4
+    }
+  ],
+  "alignment": [
+    {
+      "id": "L01",
+      "score": 0.8743369688767976
+    },
+    {
+      "id": "L02",
+      "score": 0.9809735002262252
+    },
+    {
+      "id": "L03",
+      "score": 0.8613037746231145
+    },
+    {
+      "id": "L04a",
+      "score": 0.9349533261394956
+    },
+    {
+      "id": "L04b",
+      "score": 0.8981219362802961
+    },
+    {
+      "id": "L05",
+      "score": 0.9785893781317605
+    },
+    {
+      "id": "L06",
+      "score": 0.9052164235971443
+    },
+    {
+      "id": "L06a",
+      "score": 0.9387034654012488
+    },
+    {
+      "id": "L07",
+      "score": 0.9568243011832237
+    },
+    {
+      "id": "L07a",
+      "score": 0.9029355801080268
+    },
+    {
+      "id": "L11",
+      "score": 0.9086764384795876
+    },
+    {
+      "id": "L08a",
+      "score": 0.9323302097423106
+    },
+    {
+      "id": "L08b",
+      "score": 0.961911950355921
+    },
+    {
+      "id": "L09",
+      "score": 0.9768011149812917
+    },
+    {
+      "id": "L10a",
+      "score": 0.9420888527579929
+    },
+    {
+      "id": "L10b",
+      "score": 0.914420763204248
+    },
+    {
+      "id": "L12",
+      "score": 0.9652355909347534
+    }
+  ],
+  "issues": [],
+  "listening_review": "No subjective listening review performed by assistant"
+}

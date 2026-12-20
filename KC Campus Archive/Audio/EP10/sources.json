@@ -1,0 +1,72 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "My best friend built a robot chip to talk to a girl. It spawned a ten-foot monster downtown. Friday night off campus. Me, Michael, and Terry were casually talking to Maya at the coffee shop while Mir was sweating bullets in the corner. For sure, we'll save you a seat. Hey Mir, come say what's up. Mir, putting homemade circuits on your neck is a terrible idea. Mir slapped the chip on and marched up to Maya. At first, it actually worked. Until she asked a normal question. The chip overloaded from pure panic and turned Mir's awkwardness into a ten-foot stone monster. Wayne, it's stomping down Main Street! How do we stop it?! Nah. Business one-oh-one. Cancel the bad pitch! I dumped my iced latte straight onto Mir's neck chip. Instant shutdown. All good, Maya, just a normal Friday night. He sprinted all the way back to Miller Hall. Still zero numbers."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Chill out, Urkel! My brain just runs high-level engineering calculations. Watch a master work. Confidence chip. Reads social cues and auto-pilots smooth conversation. Guaranteed success. Greetings, Maya. Your aura radiates impeccable Friday evening symmetry. Error. Female human asked unscripted question. Initiating panic protocol. Bro, why is it blushing and sweating?! Run! Thanks, Urkel!",
+    "prompt": "[playful] Chill out, Urkel! My brain just runs high-level engineering calculations. Watch a master work.\n[confident] Confidence chip. Reads social cues and auto-pilots smooth conversation. Guaranteed success.\n[flatly] Greetings, Maya. Your aura radiates impeccable Friday evening symmetry.\n[robotically] Error. Female human asked unscripted question. Initiating panic protocol.\n[panicked] Bro, why is it blushing and sweating?! Run!\n[nervous] Thanks, Urkel!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Yeah, our Criminal Justice professor turned the whole lecture into a mock trial today. Pretty wild. Bro, you were practicing a handshake with the napkin dispenser. Your heart rate is at two hundred. Zero game. Stop calling me Urkel, bro! And why is your neck blinking? Public nuisance and unlicensed robotics! That is like six city violations, Mir!",
+    "prompt": "[casual] Yeah, our Criminal Justice professor turned the whole lecture into a mock trial today. Pretty wild.\n[sarcastic] Bro, you were practicing a handshake with the napkin dispenser. Your heart rate is at two hundred. Zero game.\n[angry] Stop calling me Urkel, bro! And why is your neck blinking?\nPublic nuisance and unlicensed robotics! That is like six city violations, Mir!"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "text": "Take notes, Mir, it is literally just talking. Catch you tomorrow, Maya."
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "text": "I've seen this before, gang. Ninety-two Valentine's chip recall. Overloads on awkward energy, gang. Every time Mir gets embarrassed, it grows bigger, gang. One guy proposed to a fire hydrant, gang. Good luck."
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "text": "Hey boys, enjoying Friday night off campus? Wait, why is a giant blushing rock chasing... never mind, I don't even want to know. Just keep it off the Miller Hall lawn before the Dean sees, alright fellas?"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why is there pink gravel all over my sidewalk?! You're fired! You're all FIRED!",
+    "prompt": "[shouting] Why is there pink gravel all over my sidewalk?! You're fired! You're all FIRED!"
+  },
+  {
+    "who": "Maya",
+    "file": "adam/Maya.mp3",
+    "target_hz": 270,
+    "maximum_pitch": 2.0,
+    "tempo": 1.19,
+    "model": "eleven_v3",
+    "text": "Honestly, that beats my bio lab by a mile. You guys heading to the game tomorrow? Oh, thanks? So what's your major anyway? Hey, are you guys okay? That was kind of wild.",
+    "prompt": "Honestly, that beats my bio lab by a mile. You guys heading to the game tomorrow?\nOh, thanks? So what's your major anyway?\n[friendly] Hey, are you guys okay? That was kind of wild."
+  }
+]

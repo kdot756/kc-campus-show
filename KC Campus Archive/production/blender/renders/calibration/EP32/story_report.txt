@@ -1,0 +1,8 @@
+{
+  "story_gate": null,
+  "issues": [
+    "Missing story_gate object"
+  ],
+  "passed": false
+}
+FAIL: 1 issue(s)

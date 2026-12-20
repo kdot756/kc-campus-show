@@ -1,0 +1,74 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "5CazKTWPv6ga8JOlEaJA",
+    "node_id": "iVXdnksR9G3q4bm9Yazg",
+    "generation_id": "0hHxHdVdIzMtzXcok0LZ",
+    "session_id": "RFsOUFXGFA2VR1DWlVp0",
+    "seconds": 26.23854875283447,
+    "sha256": "bb5433629a0da54a004d6edd159158a7b03a834480450fc87e2be7f12f9e5dba"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "5CazKTWPv6ga8JOlEaJA",
+    "node_id": "wfAvLbtqq9dzHSJiIYBi",
+    "generation_id": "7iZNfSWp2xcCgTWoMyvG",
+    "session_id": "YlCIH9SIik4wqykKWlwl",
+    "seconds": 20.88,
+    "sha256": "456f14f29a6ff8b3213f98fdbbe60efca106b27dd04efc8992db3284731b5312"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "5CazKTWPv6ga8JOlEaJA",
+    "node_id": "R1xaHeXnFNDURjzqPXNA",
+    "generation_id": "SrGMdsXKkkjZEaidjcIj",
+    "session_id": "XCzWjjMBGzxzRoQ9k8Kf",
+    "seconds": 23.84,
+    "sha256": "a198aca03c6e451cc6a47da0c7dec25f5e8d71363ac97df5970e7b02ab50a06a"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "5CazKTWPv6ga8JOlEaJA",
+    "node_id": "Xpt3URoR0KT77IDMw6qC",
+    "generation_id": "zveHZCaDssshKYYTPpCj",
+    "session_id": "m6QrXhaHHrGbgFOKQpLJ",
+    "seconds": 2.136235827664399,
+    "sha256": "762898347eea31a0f9f71468cc1c1821ee0701f782df9cc7f575e8314a7c2cb0"
+  },
+  {
+    "who": "Shadow Figure",
+    "file": "adam/ShadowFigure.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "5CazKTWPv6ga8JOlEaJA",
+    "node_id": "Wx70D51i8yQeuS3V8XP5",
+    "generation_id": "BAbxDj75UvTdhmKtIE0Q",
+    "session_id": "20iclJyozH8Z7MJ57bbn",
+    "seconds": 4.96,
+    "sha256": "e0a7b00677af36ae5ef9cb8428c6627938a7d81b3773b9eb4c5be957de3d132e"
+  },
+  {
+    "who": "Shadow Pitcher",
+    "file": "adam/ShadowPitcher.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "5CazKTWPv6ga8JOlEaJA",
+    "node_id": "POGg1wkuXtxsjFYWSNFR",
+    "generation_id": "MfVXD6jWYfthtCPTOhsS",
+    "session_id": "RCTlVVPK16GfMHURmEKz",
+    "seconds": 4.64,
+    "sha256": "6a7a3174d4b8e86283296600cb0275f25eed80e5abe188f34504ff2edc0fd8eb"
+  }
+]

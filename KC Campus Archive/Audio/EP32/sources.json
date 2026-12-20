@@ -1,0 +1,81 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "My roommate rang a cursed Christmas bell at our dorm toy drive—and Mrs. Claus kicked down the doors in a blizzard to kidnap him! Grab your coats! Business one-oh-one—we're driving to the North Pole to cancel that wish! We floored it north to save Wayne—even though we still owed Caldie two hundred dollars in candy canes.",
+    "prompt": "My roommate rang a cursed Christmas bell at our dorm toy drive—and Mrs. Claus kicked down the doors in a blizzard to kidnap him!\nGrab your coats! Business one-oh-one—we're driving to the North Pole to cancel that wish!\nWe floored it north to save Wayne—even though we still owed Caldie two hundred dollars in candy canes."
+  },
+  {
+    "who": "Caldie",
+    "file": "adam/Caldie.mp3",
+    "model": "eleven_v3",
+    "target_hz": 265,
+    "minimum_pitch": 0.9,
+    "maximum_pitch": 2.02,
+    "tempo": 1.1,
+    "text": "Yo Wayne, where's my bag of peppermint candy canes?! I was saving those for the kids!",
+    "prompt": "Yo Wayne, where's my bag of peppermint candy canes?! I was saving those for the kids!"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "I.D.K. gang. Check out this North Pole photo—Mrs. Claus definitely wants me. She's going, gang. My name is Wayne, gang! Watch—look at this golden bell at the bottom of the toy bin! I wish Mrs. Claus was going, gang! Wait—abort the wish, gang! Put me down, gang! Help!",
+    "prompt": "I.D.K. gang. Check out this North Pole photo—Mrs. Claus definitely wants me. She's going, gang.\nMy name is Wayne, gang! Watch—look at this golden bell at the bottom of the toy bin!\nI wish Mrs. Claus was going, gang!\nWait—abort the wish, gang! Put me down, gang! Help!"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 260,
+    "maximum_pitch": 2.3,
+    "tempo": 1.25,
+    "model": "eleven_multilingual_v2",
+    "text": "Wallie, Santa's been married for a thousand years, bro. Ion really care, pass that tape.",
+    "prompt": "Wallie, Santa's been married for a thousand years, bro. Ion really care, pass that tape."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Careful, Erkle—that bell is radiating Lab Four North Pole magic!",
+    "prompt": "Careful, Erkle—that bell is radiating Lab Four North Pole magic!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 220,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Stop calling me Erkle, bro! Put it down, Wayne!",
+    "prompt": "Stop calling me Erkle, bro! Put it down, Wayne!"
+  },
+  {
+    "who": "Mrs. Claus",
+    "file": "adam/MrsClaus.mp3",
+    "target_hz": 285,
+    "maximum_pitch": 2.1,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Come along, my sweet Wayne! Hot cocoa is waiting at the North Pole!",
+    "prompt": "Come along, my sweet Wayne! Hot cocoa is waiting at the North Pole!"
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "text": "Evening, fellas! Toy drive looking—never mind, I don't even want to know why it's snowing inside. Take my keys.",
+    "prompt": "Evening, fellas! Toy drive looking—never mind, I don't even want to know why it's snowing inside. Take my keys."
+  }
+]

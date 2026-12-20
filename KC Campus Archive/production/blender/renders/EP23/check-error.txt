@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\kenda\Desktop\Side Hussle\Youtube\Shorts Rebrand\KC Campus Show\production\blender\check_ep23.py", line 44, in <module>
+    assert e["grip_error"]<.25,(name,e)
+           ^^^^^^^^^^^^^^^^^^^
+AssertionError: ('michael_pad', {'action': 'picks controller up from rug', 'f': 2161, 'target': 'Michael_HandR', 'constraint': 'Michael_HandR.001', 'grip_error': 0.47515})

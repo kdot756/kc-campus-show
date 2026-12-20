@@ -1,0 +1,62 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "Never let Mir drink mystery grape juice at game night. Unless you want him stealing every girl on campus. Dairy! Michael, grab the milk from the mini-fridge! Business one-oh-one\u2014liquidate the party!",
+    "prompt": "Never let Mir drink mystery grape juice at game night. Unless you want him stealing every girl on campus.\nDairy! Michael, grab the milk from the mini-fridge! Business one-oh-one\u2014liquidate the party!"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Put that phone away, Erkle! Looking at girls drops my engineering focus by forty percent! Huh? Why am I sticky and smelling like whole milk, Erkle?! Hello, female classmate! The milk-to-grape density ratio is currently unstable!",
+    "prompt": "[panicked] Put that phone away, Erkle! Looking at girls drops my engineering focus by forty percent!\n[confused] Huh? Why am I sticky and smelling like whole milk, Erkle?!\n[robotically] Hello, female classmate! The milk-to-grape density ratio is currently unstable!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Yo Wayne, where's my box of lemon-pepper wings?! I literally just set them on the table! Stop calling me Erkle, bro! My name is Michael! And don't drink that\u2014Wayne found that grape juice in the basement!",
+    "prompt": "[annoyed] Yo Wayne, where's my box of lemon-pepper wings?! I literally just set them on the table!\n[angry] Stop calling me Erkle, bro! My name is Michael! And don't drink that\u2014Wayne found that grape juice in the basement!"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "Man, I don't know, gang. Hey, check out Zoe from psych class\u2014she definitely wants me. She's going, gang. Hold up, gang! She was supposed to be going for me! I've seen this before, gang! That glowing grape juice hijacks your brain until dairy kills the sugar!",
+    "prompt": "Man... I don't know, gang. Hey, check out Zoe from psych class\u2014she definitely wants me. She's going, gang.\nHold up, gang! She was supposed to be going for me!\nI've seen this before, gang! That glowing grape juice hijacks your brain until dairy kills the sugar!"
+  },
+  {
+    "who": "Crunk Mir",
+    "file": "adam/CrunkMir.mp3",
+    "target_hz": 188,
+    "minimum_pitch": 0.85,
+    "maximum_pitch": 1.38,
+    "tempo": 1.11,
+    "model": "eleven_v3",
+    "text": "Relax, fellas. Crunk Mir has entered the building. Where's Zoe at? Ayy Zoe, you look like a five-star engineering blueprint. Let's grab smoothies tomorrow. More grape juice means maximum aura! Party at Miller Hall\u2014all night long! Unhand me, bro! My confidence is over nine thousand!",
+    "prompt": "[smoothly] Relax, fellas. Crunk Mir has entered the building. Where's Zoe at?\n[playfully, confident] Ayy Zoe, you look like a five-star engineering blueprint. Let's grab smoothies tomorrow.\n[excited] More grape juice means maximum aura! Party at Miller Hall\u2014all night long!\n[dramatic] Unhand me, bro! My confidence is over nine thousand!"
+  },
+  {
+    "who": "Zoe",
+    "file": "adam/Zoe.mp3",
+    "target_hz": 270,
+    "maximum_pitch": 2,
+    "tempo": 1.19,
+    "model": "eleven_v3",
+    "text": "Wait\u2014Mir? Since when do you talk like that? Here, put your number in my phone! Hey Mir! Still on for smoothies tomorrow?",
+    "prompt": "[amused] Wait\u2014Mir? Since when do you talk like that? Here, put your number in my phone!\n[friendly] Hey Mir! Still on for smoothies tomorrow?"
+  }
+]

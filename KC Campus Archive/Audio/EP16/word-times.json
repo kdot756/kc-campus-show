@@ -1,0 +1,1658 @@
+[
+ {
+  "text": "Michael",
+  "start": 0.04,
+  "end": 0.281,
+  "line": "L01"
+ },
+ {
+  "text": "was",
+  "start": 0.321,
+  "end": 0.401,
+  "line": "L01"
+ },
+ {
+  "text": "about",
+  "start": 0.441,
+  "end": 0.602,
+  "line": "L01"
+ },
+ {
+  "text": "to",
+  "start": 0.622,
+  "end": 0.662,
+  "line": "L01"
+ },
+ {
+  "text": "get",
+  "start": 0.702,
+  "end": 0.782,
+  "line": "L01"
+ },
+ {
+  "text": "cut",
+  "start": 0.842,
+  "end": 0.983,
+  "line": "L01"
+ },
+ {
+  "text": "from",
+  "start": 1.003,
+  "end": 1.103,
+  "line": "L01"
+ },
+ {
+  "text": "the",
+  "start": 1.123,
+  "end": 1.203,
+  "line": "L01"
+ },
+ {
+  "text": "baseball",
+  "start": 1.223,
+  "end": 1.564,
+  "line": "L01"
+ },
+ {
+  "text": "team.",
+  "start": 1.604,
+  "end": 1.785,
+  "line": "L01"
+ },
+ {
+  "text": "So",
+  "start": 2.146,
+  "end": 2.206,
+  "line": "L01"
+ },
+ {
+  "text": "he",
+  "start": 2.266,
+  "end": 2.326,
+  "line": "L01"
+ },
+ {
+  "text": "asked",
+  "start": 2.407,
+  "end": 2.547,
+  "line": "L01"
+ },
+ {
+  "text": "Mir",
+  "start": 2.587,
+  "end": 2.727,
+  "line": "L01"
+ },
+ {
+  "text": "for",
+  "start": 2.768,
+  "end": 2.848,
+  "line": "L01"
+ },
+ {
+  "text": "help\u2014and",
+  "start": 2.908,
+  "end": 3.55,
+  "line": "L01"
+ },
+ {
+  "text": "regretted",
+  "start": 3.59,
+  "end": 3.931,
+  "line": "L01"
+ },
+ {
+  "text": "it",
+  "start": 3.991,
+  "end": 4.031,
+  "line": "L01"
+ },
+ {
+  "text": "by",
+  "start": 4.091,
+  "end": 4.191,
+  "line": "L01"
+ },
+ {
+  "text": "game",
+  "start": 4.312,
+  "end": 4.532,
+  "line": "L01"
+ },
+ {
+  "text": "three.",
+  "start": 4.633,
+  "end": 4.893,
+  "line": "L01"
+ },
+ {
+  "text": "Zero",
+  "start": 5.553,
+  "end": 5.954,
+  "line": "L02"
+ },
+ {
+  "text": "hits",
+  "start": 6.094,
+  "end": 6.334,
+  "line": "L02"
+ },
+ {
+  "text": "in",
+  "start": 6.414,
+  "end": 6.474,
+  "line": "L02"
+ },
+ {
+  "text": "four",
+  "start": 6.615,
+  "end": 6.855,
+  "line": "L02"
+ },
+ {
+  "text": "games,",
+  "start": 6.955,
+  "end": 7.335,
+  "line": "L02"
+ },
+ {
+  "text": "Michael!",
+  "start": 7.415,
+  "end": 7.736,
+  "line": "L02"
+ },
+ {
+  "text": "One",
+  "start": 8.216,
+  "end": 8.296,
+  "line": "L02"
+ },
+ {
+  "text": "more",
+  "start": 8.356,
+  "end": 8.496,
+  "line": "L02"
+ },
+ {
+  "text": "slump",
+  "start": 8.556,
+  "end": 8.737,
+  "line": "L02"
+ },
+ {
+  "text": "tomorrow",
+  "start": 8.817,
+  "end": 9.177,
+  "line": "L02"
+ },
+ {
+  "text": "and",
+  "start": 9.237,
+  "end": 9.297,
+  "line": "L02"
+ },
+ {
+  "text": "you're",
+  "start": 9.337,
+  "end": 9.497,
+  "line": "L02"
+ },
+ {
+  "text": "riding",
+  "start": 9.537,
+  "end": 9.798,
+  "line": "L02"
+ },
+ {
+  "text": "the",
+  "start": 9.818,
+  "end": 9.878,
+  "line": "L02"
+ },
+ {
+  "text": "bench\u2014or",
+  "start": 9.938,
+  "end": 10.739,
+  "line": "L02"
+ },
+ {
+  "text": "off",
+  "start": 10.859,
+  "end": 10.979,
+  "line": "L02"
+ },
+ {
+  "text": "my",
+  "start": 11.059,
+  "end": 11.139,
+  "line": "L02"
+ },
+ {
+  "text": "roster",
+  "start": 11.239,
+  "end": 11.579,
+  "line": "L02"
+ },
+ {
+  "text": "completely!",
+  "start": 11.619,
+  "end": 12.18,
+  "line": "L02"
+ },
+ {
+  "text": "Yo",
+  "start": 12.721,
+  "end": 12.861,
+  "line": "L03"
+ },
+ {
+  "text": "Wayne,",
+  "start": 13.022,
+  "end": 13.404,
+  "line": "L03"
+ },
+ {
+  "text": "where's",
+  "start": 13.725,
+  "end": 13.946,
+  "line": "L03"
+ },
+ {
+  "text": "my",
+  "start": 13.986,
+  "end": 14.047,
+  "line": "L03"
+ },
+ {
+  "text": "pepperoni",
+  "start": 14.127,
+  "end": 14.529,
+  "line": "L03"
+ },
+ {
+  "text": "pizza",
+  "start": 14.589,
+  "end": 14.85,
+  "line": "L03"
+ },
+ {
+  "text": "slice?!",
+  "start": 14.911,
+  "end": 15.212,
+  "line": "L03"
+ },
+ {
+  "text": "I",
+  "start": 15.674,
+  "end": 15.694,
+  "line": "L03"
+ },
+ {
+  "text": "left",
+  "start": 15.775,
+  "end": 15.915,
+  "line": "L03"
+ },
+ {
+  "text": "it",
+  "start": 15.956,
+  "end": 15.996,
+  "line": "L03"
+ },
+ {
+  "text": "right",
+  "start": 16.036,
+  "end": 16.177,
+  "line": "L03"
+ },
+ {
+  "text": "on",
+  "start": 16.197,
+  "end": 16.257,
+  "line": "L03"
+ },
+ {
+  "text": "my",
+  "start": 16.297,
+  "end": 16.378,
+  "line": "L03"
+ },
+ {
+  "text": "desk!",
+  "start": 16.458,
+  "end": 16.8,
+  "line": "L03"
+ },
+ {
+  "text": "I.D.K.",
+  "start": 16.961,
+  "end": 17.204,
+  "line": "L04"
+ },
+ {
+  "text": "gang.",
+  "start": 17.365,
+  "end": 17.527,
+  "line": "L04"
+ },
+ {
+  "text": "Good",
+  "start": 17.71,
+  "end": 17.811,
+  "line": "L04"
+ },
+ {
+  "text": "luck",
+  "start": 17.851,
+  "end": 17.952,
+  "line": "L04"
+ },
+ {
+  "text": "at",
+  "start": 17.973,
+  "end": 18.013,
+  "line": "L04"
+ },
+ {
+  "text": "practice,",
+  "start": 18.054,
+  "end": 18.337,
+  "line": "L04"
+ },
+ {
+  "text": "Erkle.",
+  "start": 18.377,
+  "end": 18.58,
+  "line": "L04"
+ },
+ {
+  "text": "Bro,",
+  "start": 19.2,
+  "end": 19.381,
+  "line": "L05"
+ },
+ {
+  "text": "I",
+  "start": 19.581,
+  "end": 19.601,
+  "line": "L05"
+ },
+ {
+  "text": "cannot",
+  "start": 19.662,
+  "end": 19.942,
+  "line": "L05"
+ },
+ {
+  "text": "get",
+  "start": 19.983,
+  "end": 20.103,
+  "line": "L05"
+ },
+ {
+  "text": "cut",
+  "start": 20.163,
+  "end": 20.304,
+  "line": "L05"
+ },
+ {
+  "text": "from",
+  "start": 20.344,
+  "end": 20.444,
+  "line": "L05"
+ },
+ {
+  "text": "the",
+  "start": 20.484,
+  "end": 20.544,
+  "line": "L05"
+ },
+ {
+  "text": "squad.",
+  "start": 20.585,
+  "end": 20.946,
+  "line": "L05"
+ },
+ {
+  "text": "Instead",
+  "start": 21.488,
+  "end": 21.708,
+  "line": "L05"
+ },
+ {
+  "text": "of",
+  "start": 21.748,
+  "end": 21.788,
+  "line": "L05"
+ },
+ {
+  "text": "extra",
+  "start": 21.849,
+  "end": 22.009,
+  "line": "L05"
+ },
+ {
+  "text": "batting",
+  "start": 22.069,
+  "end": 22.31,
+  "line": "L05"
+ },
+ {
+  "text": "cages",
+  "start": 22.33,
+  "end": 22.591,
+  "line": "L05"
+ },
+ {
+  "text": "tonight\u2026",
+  "start": 22.631,
+  "end": 22.892,
+  "line": "L05"
+ },
+ {
+  "text": "Mir,",
+  "start": 23.374,
+  "end": 23.574,
+  "line": "L05"
+ },
+ {
+  "text": "can",
+  "start": 23.635,
+  "end": 23.715,
+  "line": "L05"
+ },
+ {
+  "text": "you",
+  "start": 23.775,
+  "end": 23.835,
+  "line": "L05"
+ },
+ {
+  "text": "build",
+  "start": 23.855,
+  "end": 23.996,
+  "line": "L05"
+ },
+ {
+  "text": "me",
+  "start": 24.036,
+  "end": 24.096,
+  "line": "L05"
+ },
+ {
+  "text": "something?",
+  "start": 24.136,
+  "end": 24.377,
+  "line": "L05"
+ },
+ {
+  "text": "Low",
+  "start": 24.859,
+  "end": 24.979,
+  "line": "L05"
+ },
+ {
+  "text": "effort?",
+  "start": 25.079,
+  "end": 25.26,
+  "line": "L05"
+ },
+ {
+  "text": "Say",
+  "start": 25.34,
+  "end": 25.481,
+  "line": "L06"
+ },
+ {
+  "text": "less,",
+  "start": 25.541,
+  "end": 25.763,
+  "line": "L06"
+ },
+ {
+  "text": "Erkle!",
+  "start": 25.823,
+  "end": 26.064,
+  "line": "L06"
+ },
+ {
+  "text": "Watch",
+  "start": 26.386,
+  "end": 26.547,
+  "line": "L06"
+ },
+ {
+  "text": "a",
+  "start": 26.607,
+  "end": 26.628,
+  "line": "L06"
+ },
+ {
+  "text": "real",
+  "start": 26.688,
+  "end": 26.869,
+  "line": "L06"
+ },
+ {
+  "text": "engineer",
+  "start": 26.929,
+  "end": 27.271,
+  "line": "L06"
+ },
+ {
+  "text": "cook.",
+  "start": 27.352,
+  "end": 27.553,
+  "line": "L06"
+ },
+ {
+  "text": "Boom!",
+  "start": 27.693,
+  "end": 28.014,
+  "line": "L07"
+ },
+ {
+  "text": "One",
+  "start": 28.554,
+  "end": 28.654,
+  "line": "L07"
+ },
+ {
+  "text": "microwave",
+  "start": 28.714,
+  "end": 29.174,
+  "line": "L07"
+ },
+ {
+  "text": "magnetron,",
+  "start": 29.234,
+  "end": 29.795,
+  "line": "L07"
+ },
+ {
+  "text": "two",
+  "start": 30.075,
+  "end": 30.195,
+  "line": "L07"
+ },
+ {
+  "text": "electric",
+  "start": 30.295,
+  "end": 30.575,
+  "line": "L07"
+ },
+ {
+  "text": "toothbrush",
+  "start": 30.635,
+  "end": 31.036,
+  "line": "L07"
+ },
+ {
+  "text": "motors,",
+  "start": 31.096,
+  "end": 31.376,
+  "line": "L07"
+ },
+ {
+  "text": "a",
+  "start": 31.656,
+  "end": 31.676,
+  "line": "L07"
+ },
+ {
+  "text": "blown",
+  "start": 31.716,
+  "end": 31.976,
+  "line": "L07"
+ },
+ {
+  "text": "Bluetooth",
+  "start": 32.056,
+  "end": 32.456,
+  "line": "L07"
+ },
+ {
+  "text": "speaker,",
+  "start": 32.517,
+  "end": 32.797,
+  "line": "L07"
+ },
+ {
+  "text": "and",
+  "start": 32.917,
+  "end": 32.997,
+  "line": "L07"
+ },
+ {
+  "text": "gorilla",
+  "start": 33.057,
+  "end": 33.357,
+  "line": "L07"
+ },
+ {
+  "text": "tape!",
+  "start": 33.417,
+  "end": 33.637,
+  "line": "L07"
+ },
+ {
+  "text": "It",
+  "start": 34.158,
+  "end": 34.198,
+  "line": "L07"
+ },
+ {
+  "text": "fires",
+  "start": 34.258,
+  "end": 34.538,
+  "line": "L07"
+ },
+ {
+  "text": "a",
+  "start": 34.598,
+  "end": 34.618,
+  "line": "L07"
+ },
+ {
+  "text": "silent",
+  "start": 34.678,
+  "end": 34.998,
+  "line": "L07"
+ },
+ {
+  "text": "ultrasonic",
+  "start": 35.078,
+  "end": 35.518,
+  "line": "L07"
+ },
+ {
+  "text": "pulse",
+  "start": 35.579,
+  "end": 35.799,
+  "line": "L07"
+ },
+ {
+  "text": "that",
+  "start": 35.819,
+  "end": 35.939,
+  "line": "L07"
+ },
+ {
+  "text": "bends",
+  "start": 35.999,
+  "end": 36.259,
+  "line": "L07"
+ },
+ {
+  "text": "the",
+  "start": 36.319,
+  "end": 36.379,
+  "line": "L07"
+ },
+ {
+  "text": "ball",
+  "start": 36.419,
+  "end": 36.659,
+  "line": "L07"
+ },
+ {
+  "text": "straight",
+  "start": 36.759,
+  "end": 37.019,
+  "line": "L07"
+ },
+ {
+  "text": "onto",
+  "start": 37.059,
+  "end": 37.18,
+  "line": "L07"
+ },
+ {
+  "text": "your",
+  "start": 37.22,
+  "end": 37.32,
+  "line": "L07"
+ },
+ {
+  "text": "sweet",
+  "start": 37.36,
+  "end": 37.54,
+  "line": "L07"
+ },
+ {
+  "text": "spot!",
+  "start": 37.6,
+  "end": 37.84,
+  "line": "L07"
+ },
+ {
+  "text": "Michael,",
+  "start": 37.94,
+  "end": 38.201,
+  "line": "L08"
+ },
+ {
+  "text": "you're",
+  "start": 38.581,
+  "end": 38.741,
+  "line": "L08"
+ },
+ {
+  "text": "a",
+  "start": 38.761,
+  "end": 38.802,
+  "line": "L08"
+ },
+ {
+  "text": "Criminal",
+  "start": 38.822,
+  "end": 39.082,
+  "line": "L08"
+ },
+ {
+  "text": "Justice",
+  "start": 39.142,
+  "end": 39.423,
+  "line": "L08"
+ },
+ {
+  "text": "major",
+  "start": 39.463,
+  "end": 39.683,
+  "line": "L08"
+ },
+ {
+  "text": "cheating",
+  "start": 39.743,
+  "end": 39.984,
+  "line": "L08"
+ },
+ {
+  "text": "at",
+  "start": 40.024,
+  "end": 40.064,
+  "line": "L08"
+ },
+ {
+  "text": "college",
+  "start": 40.124,
+  "end": 40.404,
+  "line": "L08"
+ },
+ {
+  "text": "baseball.",
+  "start": 40.424,
+  "end": 40.825,
+  "line": "L08"
+ },
+ {
+  "text": "That's",
+  "start": 41.166,
+  "end": 41.346,
+  "line": "L08"
+ },
+ {
+  "text": "wild.",
+  "start": 41.446,
+  "end": 41.767,
+  "line": "L08"
+ },
+ {
+  "text": "Nobody",
+  "start": 41.907,
+  "end": 42.088,
+  "line": "L09"
+ },
+ {
+  "text": "heard",
+  "start": 42.128,
+  "end": 42.268,
+  "line": "L09"
+ },
+ {
+  "text": "the",
+  "start": 42.309,
+  "end": 42.369,
+  "line": "L09"
+ },
+ {
+  "text": "wave,",
+  "start": 42.409,
+  "end": 42.61,
+  "line": "L09"
+ },
+ {
+  "text": "and",
+  "start": 42.65,
+  "end": 42.731,
+  "line": "L09"
+ },
+ {
+  "text": "nobody",
+  "start": 42.751,
+  "end": 42.972,
+  "line": "L09"
+ },
+ {
+  "text": "saw",
+  "start": 43.012,
+  "end": 43.152,
+  "line": "L09"
+ },
+ {
+  "text": "it.",
+  "start": 43.253,
+  "end": 43.293,
+  "line": "L09"
+ },
+ {
+  "text": "For",
+  "start": 43.614,
+  "end": 43.695,
+  "line": "L09"
+ },
+ {
+  "text": "three",
+  "start": 43.755,
+  "end": 43.936,
+  "line": "L09"
+ },
+ {
+  "text": "games",
+  "start": 43.996,
+  "end": 44.237,
+  "line": "L09"
+ },
+ {
+  "text": "straight,",
+  "start": 44.277,
+  "end": 44.539,
+  "line": "L09"
+ },
+ {
+  "text": "Michael",
+  "start": 44.82,
+  "end": 45.061,
+  "line": "L09"
+ },
+ {
+  "text": "turned",
+  "start": 45.101,
+  "end": 45.262,
+  "line": "L09"
+ },
+ {
+  "text": "into",
+  "start": 45.302,
+  "end": 45.422,
+  "line": "L09"
+ },
+ {
+  "text": "prime",
+  "start": 45.463,
+  "end": 45.664,
+  "line": "L09"
+ },
+ {
+  "text": "Barry",
+  "start": 45.704,
+  "end": 45.905,
+  "line": "L09"
+ },
+ {
+  "text": "Bonds.",
+  "start": 45.945,
+  "end": 46.266,
+  "line": "L09"
+ },
+ {
+  "text": "Yo,",
+  "start": 46.407,
+  "end": 46.547,
+  "line": "L10"
+ },
+ {
+  "text": "crazy",
+  "start": 46.728,
+  "end": 46.989,
+  "line": "L10"
+ },
+ {
+  "text": "swing",
+  "start": 47.049,
+  "end": 47.23,
+  "line": "L10"
+ },
+ {
+  "text": "out",
+  "start": 47.29,
+  "end": 47.371,
+  "line": "L10"
+ },
+ {
+  "text": "there,",
+  "start": 47.411,
+  "end": 47.551,
+  "line": "L10"
+ },
+ {
+  "text": "Michael!",
+  "start": 47.612,
+  "end": 47.893,
+  "line": "L10"
+ },
+ {
+  "text": "Tell",
+  "start": 47.973,
+  "end": 48.134,
+  "line": "L10"
+ },
+ {
+  "text": "Wallie",
+  "start": 48.194,
+  "end": 48.435,
+  "line": "L10"
+ },
+ {
+  "text": "I",
+  "start": 48.515,
+  "end": 48.535,
+  "line": "L10"
+ },
+ {
+  "text": "took",
+  "start": 48.616,
+  "end": 48.756,
+  "line": "L10"
+ },
+ {
+  "text": "his",
+  "start": 48.796,
+  "end": 48.877,
+  "line": "L10"
+ },
+ {
+  "text": "Gatorade",
+  "start": 48.937,
+  "end": 49.298,
+  "line": "L10"
+ },
+ {
+  "text": "out",
+  "start": 49.339,
+  "end": 49.419,
+  "line": "L10"
+ },
+ {
+  "text": "the",
+  "start": 49.439,
+  "end": 49.539,
+  "line": "L10"
+ },
+ {
+  "text": "lounge",
+  "start": 49.58,
+  "end": 49.82,
+  "line": "L10"
+ },
+ {
+  "text": "fridge",
+  "start": 49.881,
+  "end": 50.082,
+  "line": "L10"
+ },
+ {
+  "text": "too,",
+  "start": 50.162,
+  "end": 50.302,
+  "line": "L10"
+ },
+ {
+  "text": "ion",
+  "start": 50.503,
+  "end": 50.704,
+  "line": "L10"
+ },
+ {
+  "text": "really",
+  "start": 50.784,
+  "end": 50.985,
+  "line": "L10"
+ },
+ {
+  "text": "care.",
+  "start": 51.065,
+  "end": 51.246,
+  "line": "L10"
+ },
+ {
+  "text": "Thanks",
+  "start": 51.367,
+  "end": 51.587,
+  "line": "L11"
+ },
+ {
+  "text": "Terry\u2014and",
+  "start": 51.607,
+  "end": 52.369,
+  "line": "L11"
+ },
+ {
+  "text": "his",
+  "start": 52.409,
+  "end": 52.489,
+  "line": "L11"
+ },
+ {
+  "text": "name's",
+  "start": 52.529,
+  "end": 52.73,
+  "line": "L11"
+ },
+ {
+  "text": "Wayne.",
+  "start": 52.77,
+  "end": 53.05,
+  "line": "L11"
+ },
+ {
+  "text": "Honestly",
+  "start": 53.471,
+  "end": 53.812,
+  "line": "L11"
+ },
+ {
+  "text": "though\u2026",
+  "start": 53.852,
+  "end": 54.013,
+  "line": "L11"
+ },
+ {
+  "text": "I",
+  "start": 54.393,
+  "end": 54.414,
+  "line": "L11"
+ },
+ {
+  "text": "didn't",
+  "start": 54.474,
+  "end": 54.634,
+  "line": "L11"
+ },
+ {
+  "text": "even",
+  "start": 54.654,
+  "end": 54.794,
+  "line": "L11"
+ },
+ {
+  "text": "swing",
+  "start": 54.875,
+  "end": 55.115,
+  "line": "L11"
+ },
+ {
+  "text": "on",
+  "start": 55.155,
+  "end": 55.195,
+  "line": "L11"
+ },
+ {
+  "text": "that",
+  "start": 55.235,
+  "end": 55.356,
+  "line": "L11"
+ },
+ {
+  "text": "last",
+  "start": 55.396,
+  "end": 55.596,
+  "line": "L11"
+ },
+ {
+  "text": "one.",
+  "start": 55.696,
+  "end": 55.777,
+  "line": "L11"
+ },
+ {
+  "text": "The",
+  "start": 56.077,
+  "end": 56.157,
+  "line": "L11"
+ },
+ {
+  "text": "bat",
+  "start": 56.218,
+  "end": 56.418,
+  "line": "L11"
+ },
+ {
+  "text": "pulled",
+  "start": 56.478,
+  "end": 56.699,
+  "line": "L11"
+ },
+ {
+  "text": "my",
+  "start": 56.739,
+  "end": 56.839,
+  "line": "L11"
+ },
+ {
+  "text": "arms.",
+  "start": 57.019,
+  "end": 57.22,
+  "line": "L11"
+ },
+ {
+  "text": "Stop",
+  "start": 57.34,
+  "end": 57.541,
+  "line": "L12"
+ },
+ {
+  "text": "crying,",
+  "start": 57.601,
+  "end": 57.982,
+  "line": "L12"
+ },
+ {
+  "text": "Erkle!",
+  "start": 58.102,
+  "end": 58.323,
+  "line": "L12"
+ },
+ {
+  "text": "You're",
+  "start": 58.484,
+  "end": 58.624,
+  "line": "L12"
+ },
+ {
+  "text": "batting",
+  "start": 58.664,
+  "end": 58.885,
+  "line": "L12"
+ },
+ {
+  "text": "a",
+  "start": 58.925,
+  "end": 58.945,
+  "line": "L12"
+ },
+ {
+  "text": "thousand!",
+  "start": 59.005,
+  "end": 59.386,
+  "line": "L12"
+ },
+ {
+  "text": "At",
+  "start": 59.507,
+  "end": 59.547,
+  "line": "L13"
+ },
+ {
+  "text": "least",
+  "start": 59.587,
+  "end": 59.728,
+  "line": "L13"
+ },
+ {
+  "text": "my",
+  "start": 59.789,
+  "end": 59.869,
+  "line": "L13"
+ },
+ {
+  "text": "swing",
+  "start": 59.929,
+  "end": 60.13,
+  "line": "L13"
+ },
+ {
+  "text": "doesn't",
+  "start": 60.171,
+  "end": 60.352,
+  "line": "L13"
+ },
+ {
+  "text": "sound",
+  "start": 60.392,
+  "end": 60.513,
+  "line": "L13"
+ },
+ {
+  "text": "like",
+  "start": 60.553,
+  "end": 60.633,
+  "line": "L13"
+ },
+ {
+  "text": "a",
+  "start": 60.674,
+  "end": 60.694,
+  "line": "L13"
+ },
+ {
+  "text": "broken",
+  "start": 60.754,
+  "end": 61.016,
+  "line": "L13"
+ },
+ {
+  "text": "ceiling",
+  "start": 61.136,
+  "end": 61.458,
+  "line": "L13"
+ },
+ {
+  "text": "fan,",
+  "start": 61.518,
+  "end": 61.74,
+  "line": "L13"
+ },
+ {
+  "text": "knockoff",
+  "start": 61.86,
+  "end": 62.243,
+  "line": "L13"
+ },
+ {
+  "text": "Tony",
+  "start": 62.283,
+  "end": 62.504,
+  "line": "L13"
+ },
+ {
+  "text": "Stark.",
+  "start": 62.584,
+  "end": 62.886,
+  "line": "L13"
+ },
+ {
+  "text": "Nah.",
+  "start": 63.527,
+  "end": 63.767,
+  "line": "L14"
+ },
+ {
+  "text": "Telling",
+  "start": 64.249,
+  "end": 64.469,
+  "line": "L14"
+ },
+ {
+  "text": "the",
+  "start": 64.509,
+  "end": 64.57,
+  "line": "L14"
+ },
+ {
+  "text": "truth",
+  "start": 64.61,
+  "end": 64.81,
+  "line": "L14"
+ },
+ {
+  "text": "is",
+  "start": 64.891,
+  "end": 64.951,
+  "line": "L14"
+ },
+ {
+  "text": "better",
+  "start": 64.991,
+  "end": 65.171,
+  "line": "L14"
+ },
+ {
+  "text": "than",
+  "start": 65.191,
+  "end": 65.272,
+  "line": "L14"
+ },
+ {
+  "text": "living",
+  "start": 65.312,
+  "end": 65.512,
+  "line": "L14"
+ },
+ {
+  "text": "a",
+  "start": 65.552,
+  "end": 65.572,
+  "line": "L14"
+ },
+ {
+  "text": "lie.",
+  "start": 65.612,
+  "end": 65.913,
+  "line": "L14"
+ },
+ {
+  "text": "Coach,",
+  "start": 65.953,
+  "end": 66.194,
+  "line": "L15"
+ },
+ {
+  "text": "I",
+  "start": 66.516,
+  "end": 66.536,
+  "line": "L15"
+ },
+ {
+  "text": "rigged",
+  "start": 66.636,
+  "end": 66.837,
+  "line": "L15"
+ },
+ {
+  "text": "the",
+  "start": 66.857,
+  "end": 66.917,
+  "line": "L15"
+ },
+ {
+  "text": "barrel",
+  "start": 66.958,
+  "end": 67.158,
+  "line": "L15"
+ },
+ {
+  "text": "with",
+  "start": 67.199,
+  "end": 67.279,
+  "line": "L15"
+ },
+ {
+  "text": "an",
+  "start": 67.299,
+  "end": 67.339,
+  "line": "L15"
+ },
+ {
+  "text": "ultrasonic",
+  "start": 67.42,
+  "end": 67.881,
+  "line": "L15"
+ },
+ {
+  "text": "wave.",
+  "start": 67.962,
+  "end": 68.223,
+  "line": "L15"
+ },
+ {
+  "text": "Bench",
+  "start": 68.665,
+  "end": 68.866,
+  "line": "L15"
+ },
+ {
+  "text": "me",
+  "start": 68.926,
+  "end": 69.006,
+  "line": "L15"
+ },
+ {
+  "text": "or",
+  "start": 69.086,
+  "end": 69.147,
+  "line": "L15"
+ },
+ {
+  "text": "cut",
+  "start": 69.207,
+  "end": 69.368,
+  "line": "L15"
+ },
+ {
+  "text": "me\u2014I'm",
+  "start": 69.408,
+  "end": 69.87,
+  "line": "L15"
+ },
+ {
+  "text": "not",
+  "start": 69.93,
+  "end": 70.03,
+  "line": "L15"
+ },
+ {
+  "text": "cheating",
+  "start": 70.071,
+  "end": 70.332,
+  "line": "L15"
+ },
+ {
+  "text": "anymore.",
+  "start": 70.392,
+  "end": 70.693,
+  "line": "L15"
+ },
+ {
+  "text": "Takes",
+  "start": 70.753,
+  "end": 70.974,
+  "line": "L16"
+ },
+ {
+  "text": "guts",
+  "start": 71.034,
+  "end": 71.234,
+  "line": "L16"
+ },
+ {
+  "text": "to",
+  "start": 71.274,
+  "end": 71.354,
+  "line": "L16"
+ },
+ {
+  "text": "own",
+  "start": 71.414,
+  "end": 71.554,
+  "line": "L16"
+ },
+ {
+  "text": "up,",
+  "start": 71.654,
+  "end": 71.714,
+  "line": "L16"
+ },
+ {
+  "text": "son.",
+  "start": 71.794,
+  "end": 71.994,
+  "line": "L16"
+ },
+ {
+  "text": "Keep",
+  "start": 72.475,
+  "end": 72.615,
+  "line": "L16"
+ },
+ {
+  "text": "your",
+  "start": 72.675,
+  "end": 72.775,
+  "line": "L16"
+ },
+ {
+  "text": "roster",
+  "start": 72.835,
+  "end": 73.155,
+  "line": "L16"
+ },
+ {
+  "text": "spot\u2014right",
+  "start": 73.195,
+  "end": 74.016,
+  "line": "L16"
+ },
+ {
+  "text": "after",
+  "start": 74.056,
+  "end": 74.196,
+  "line": "L16"
+ },
+ {
+  "text": "you",
+  "start": 74.236,
+  "end": 74.296,
+  "line": "L16"
+ },
+ {
+  "text": "run",
+  "start": 74.397,
+  "end": 74.517,
+  "line": "L16"
+ },
+ {
+  "text": "fifty",
+  "start": 74.657,
+  "end": 74.917,
+  "line": "L16"
+ },
+ {
+  "text": "stadium",
+  "start": 74.977,
+  "end": 75.337,
+  "line": "L16"
+ },
+ {
+  "text": "suicides!",
+  "start": 75.417,
+  "end": 76.018,
+  "line": "L16"
+ },
+ {
+  "text": "Then",
+  "start": 76.418,
+  "end": 76.578,
+  "line": "L16"
+ },
+ {
+  "text": "you",
+  "start": 76.659,
+  "end": 76.759,
+  "line": "L16"
+ },
+ {
+  "text": "and",
+  "start": 76.859,
+  "end": 76.919,
+  "line": "L16"
+ },
+ {
+  "text": "me",
+  "start": 76.959,
+  "end": 77.059,
+  "line": "L16"
+ },
+ {
+  "text": "fix",
+  "start": 77.179,
+  "end": 77.319,
+  "line": "L16"
+ },
+ {
+  "text": "your",
+  "start": 77.399,
+  "end": 77.519,
+  "line": "L16"
+ },
+ {
+  "text": "swing",
+  "start": 77.559,
+  "end": 77.799,
+  "line": "L16"
+ },
+ {
+  "text": "for",
+  "start": 77.9,
+  "end": 78.0,
+  "line": "L16"
+ },
+ {
+  "text": "real.",
+  "start": 78.08,
+  "end": 78.34,
+  "line": "L16"
+ },
+ {
+  "text": "Coach!",
+  "start": 78.853,
+  "end": 79.114,
+  "line": "L17"
+ },
+ {
+  "text": "You",
+  "start": 79.334,
+  "end": 79.414,
+  "line": "L17"
+ },
+ {
+  "text": "snapped",
+  "start": 79.515,
+  "end": 79.755,
+  "line": "L17"
+ },
+ {
+  "text": "my",
+  "start": 79.775,
+  "end": 79.835,
+  "line": "L17"
+ },
+ {
+  "text": "magnetron",
+  "start": 79.915,
+  "end": 80.356,
+  "line": "L17"
+ },
+ {
+  "text": "in",
+  "start": 80.396,
+  "end": 80.436,
+  "line": "L17"
+ },
+ {
+  "text": "half!",
+  "start": 80.516,
+  "end": 80.737,
+  "line": "L17"
+ },
+ {
+  "text": "That",
+  "start": 80.997,
+  "end": 81.117,
+  "line": "L17"
+ },
+ {
+  "text": "toothbrush",
+  "start": 81.177,
+  "end": 81.558,
+  "line": "L17"
+ },
+ {
+  "text": "motor",
+  "start": 81.618,
+  "end": 81.799,
+  "line": "L17"
+ },
+ {
+  "text": "was",
+  "start": 81.819,
+  "end": 81.919,
+  "line": "L17"
+ },
+ {
+  "text": "vintage!",
+  "start": 81.999,
+  "end": 82.44,
+  "line": "L17"
+ }
+]

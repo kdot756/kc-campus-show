@@ -1,0 +1,29 @@
+{
+  "episode": "EP25",
+  "title": "Our First Shift In Haunted Blackwood Hall",
+  "output": "KC-Campus-Show-EP25-Our-First-Shift-In-Haunted-Blackwood-Hall.mp4",
+  "seconds": 77.133,
+  "picture_frames": 2306,
+  "cover_frames": 8,
+  "frames": 2314,
+  "fps": 30,
+  "source_size": [
+    842,
+    1497
+  ],
+  "delivered_size": [
+    1080,
+    1920
+  ],
+  "engine": "EEVEE",
+  "samples": 12,
+  "loudness_lufs": -14.0,
+  "true_peak_dbtp": -1.9,
+  "cover_readback_error": 2.463,
+  "caption_font": "Gill Sans Ultra Bold Condensed",
+  "caption_groups": 82,
+  "highlight": "#E385FF",
+  "codec": "H.264 / AAC stereo 48 kHz",
+  "video_sha256": "9e07b3591bc3fc046156ca1649d1444efa5e57e201737d2bf77ee0f08b39b78d",
+  "blend_sha256": "ba10ca453a3c415264fb397a0465d371a400badea2c7a6eebbd8d07c2de00d06"
+}

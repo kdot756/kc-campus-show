@@ -1,0 +1,74 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "d5bCSKg3dcAZJev6Z0zR",
+    "session_ids": [
+      "Sb0jVf6vpPVmquOsYnYy"
+    ],
+    "generation_id": "qdkUE2sSYoYvCxOVhODB",
+    "sha256": "ae221bba80a41a3413a1cde2d929d6b3dfb04d1b1e7e4cfb3d527617d7212c98"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "9EYODXr4EwW6HdznZY7O",
+    "session_ids": [
+      "FH1PnB4fGCem22JxQNA1"
+    ],
+    "generation_id": "B15Z41YGekL5mmIisr55",
+    "sha256": "0b50e4e3ed39f845c98571d5c2de9b7443de9f6675416a926881c20b37d3f054"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "ccXP2v5XPgbyNkvDbSmG",
+    "session_ids": [
+      "LAiowfwxCxENZ7ax8VL7"
+    ],
+    "generation_id": "bsuRTf452ScB5QSsknWQ",
+    "sha256": "cb9def8ba3fc40bcf8cf6b83458ff90e2bb44f399ffa46532f83f1b772c78c6a"
+  },
+  {
+    "who": "Maya",
+    "file": "adam/Maya.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "ej2ueaiLtP0Px4rRqG2E",
+    "session_ids": [
+      "rsnl14DkOrSTQBWFOVD5"
+    ],
+    "generation_id": "IKhw2ymV2gGwICQRqr89",
+    "sha256": "a89669c905a9c134447d745dcf5a515f717c6d41f812c8c74e3bc6fab8188741"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "YDIURKTbER0VGeEog2fA",
+    "session_ids": [
+      "GqCvKp3zJN8iyreWgNBV"
+    ],
+    "generation_id": "8SWKfCfM7CgJxI3QjK73",
+    "sha256": "0f7b391d3c3f156206bdd967cb1a62dc1eec76d2faee6f6594737b0673fc129f"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "BaTpsXWkWShx1XdgBdlZ",
+    "session_ids": [
+      "q0IqtpiVkzXIoG9UXDuw"
+    ],
+    "generation_id": "Awb6bg8cT6rXJ39GeXJq",
+    "sha256": "584556c97751e60e98f0a2e56478e9de9db16837eafdc97d2df5e2c455d6931b"
+  }
+]

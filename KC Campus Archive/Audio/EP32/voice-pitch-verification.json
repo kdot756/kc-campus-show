@@ -1,0 +1,34 @@
+[
+  {
+    "speaker": "KC",
+    "median_hz": 203.4
+  },
+  {
+    "speaker": "Caldie",
+    "median_hz": 263.7
+  },
+  {
+    "speaker": "Wayne",
+    "median_hz": 159.5
+  },
+  {
+    "speaker": "Terry",
+    "median_hz": 243.7
+  },
+  {
+    "speaker": "Mir",
+    "median_hz": 234.1
+  },
+  {
+    "speaker": "Michael",
+    "median_hz": 220.2
+  },
+  {
+    "speaker": "Mrs. Claus",
+    "median_hz": 279.1
+  },
+  {
+    "speaker": "Mr. M",
+    "median_hz": 182.5
+  }
+]

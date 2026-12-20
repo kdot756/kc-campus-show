@@ -1,0 +1,122 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "eMKwZnXPplp2zjgilRFY",
+    "generation_id": "lA3HfN1bP6U4LRvPYOjE",
+    "seconds": 22.804898,
+    "sha256": "dc4b19544729b83e4bac83f823bfcdac3edcac625f84bb2f8da705c42bb1f2c4",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "WN7qQlKWFPHcq3vRChqE",
+    "generation_id": "0sCvhpbxHRYgZyimXCau",
+    "seconds": 8.202449,
+    "sha256": "f05ddea89fa6390244598924ad3489191d92b65a25ece67238142f202d79fa26",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "I50S8OPa27vqffMrYjwP",
+    "generation_id": "eUWYiGdAdia0PxJM900W",
+    "seconds": 3.395918,
+    "sha256": "16e8ef951ebb06e6decda640f4ab4b797f2dab05f3268b2c828a920c433115e8",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "Ua9RpgaxHYKFfdQfOzLx",
+    "generation_id": "Vy8PZoYvxtranqZpwEQp",
+    "seconds": 22.413061,
+    "sha256": "188732b007ab0504c712cf55b0898fa8557d33f378a448bc986f0cfb070f12e8",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "4nfcN6aAPWNWdQSQU9G1",
+    "generation_id": "C4oZovvBWry0iZsf4Sbu",
+    "seconds": 23.588571,
+    "sha256": "242d769ee6d7c209fda5dd58cb86535220a3b74c391b2b3897a47747e22f33e1",
+    "provider": "ElevenLabs"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry_L15_hurt.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "oYnMLVQwxopW5yWJLIiW",
+    "generation_id": "Zqdt9it76vc6c5kH2NUJ",
+    "sha256": "89f2696e0d082945e5a9a56299e35067e50037b1058a7acf924cdaa75ccf7f6f",
+    "provider": "ElevenLabs",
+    "note": "Kendal's EP19 notes: L15 re-read as hurt and betrayed (eleven_v3 for the emotion tag)"
+  },
+  {
+    "who": "KC",
+    "file": "adam/KC_laugh.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "d6fFpiN7P1ZenQTuu1Xu",
+    "generation_id": "LLj7B0H27g7uuDzSMAbo",
+    "sha256": "b5b229edff02ba8c4272767610ffbbb9d3d747cc7cb85e171f3d122de1d48181",
+    "provider": "ElevenLabs",
+    "note": "Kendal's EP19 notes: audible laughter"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir_laugh.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "OMhct1VZ1rwAeImG5Zyy",
+    "generation_id": "ZCIIYSH7myLIjc9kbWNU",
+    "sha256": "0bf530f7571e60b96b1626a7af2645dc2209999756d26cd1adab5d8b242806e5",
+    "provider": "ElevenLabs",
+    "note": "Kendal's EP19 notes: audible laughter"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael_laugh.mp3",
+    "model": "eleven_v3",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "4mB6UbZgBvHUO9PB5Wej",
+    "generation_id": "7JI0mlB8OUrBTMkngwkE",
+    "sha256": "31362b22afbb36f18aca33c2069f7f3df7ae5d55d3cc96c2d1d904dfdae066c3",
+    "provider": "ElevenLabs",
+    "note": "Kendal's EP19 notes: audible laughter"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry_L15_hurt_v2.mp3",
+    "model": "eleven_multilingual_v2",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "flow_id": "Jo3D0yDYbPBx4clMASjV",
+    "session_id": "2t7XvkKSCVYibydbAzQJ",
+    "generation_id": "hhSVPTEuYpkZjdjjZdzO",
+    "sha256": "4681250342529c8bcc14f8b4ace091668f7d134f16000d3c77b269404514c821",
+    "provider": "ElevenLabs",
+    "note": "Kendal's EP19 notes: L15 re-read as hurt and betrayed; voiced with pauses, same words"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "runs": [
+    {
+      "actor": "Terry",
+      "kind": "arms_out",
+      "f0": 565,
+      "f1": 578,
+      "length": 14,
+      "line_id": "L04",
+      "camera": "CAM_TRACK_09 \u00b7 L04 2"
+    }
+  ],
+  "thresholds": {
+    "still_frames": 30,
+    "arms_frames": 12,
+    "arm_raise_deg": 45,
+    "symmetry_deg": 15,
+    "facing_deg": 20
+  },
+  "issues": [
+    "arms_out: Terry 565-578"
+  ],
+  "passed": false
+}
+FAIL: 1 issue(s)

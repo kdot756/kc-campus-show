@@ -1,0 +1,106 @@
+{
+    "output":  "KC-Campus-Show-EP15-The-900Hz-Rizz-Chip.mp4",
+    "seconds":  88.233,
+    "frames":  2647,
+    "fps":  30,
+    "size":  [
+                 1080,
+                 1920
+             ],
+    "loudnessLUFS":  -14.0,
+    "truePeakDBTP":  -1.5,
+    "finalCoverFrames":  8,
+    "coverFrameMaxMeanColorError":  2.67,
+    "captionFont":  "Segoe UI Bold",
+    "captionColor":  "#70F4D9",
+    "captionSize":  82,
+    "sourceFps":  30,
+    "sha256":  "6e5c00c54030e31b4cc8a19cadcd84f0c50af54083cbf8a969509a11198f9da5",
+    "sourceSize":  [
+                       842,
+                       1497
+                   ],
+    "pictureSeconds":  87.96666666666667,
+    "upscale":  true,
+    "audioMastering":  "Two-pass loudness normalization and light peak shaping above -9 dB.",
+    "sourceCleanup":  "Spatial denoising before captions",
+    "videoEncoding":  {
+                          "crf":  17,
+                          "preset":  "fast"
+                      },
+    "revision":  2,
+    "verified":  {
+                     "source_resolution":  [
+                                               842,
+                                               1497
+                                           ],
+                     "source_scene_sha256":  "659eaf2d7fe051ed31b0adfc0db15dddd15582d4694c9f1e79ad04c2c613f2f0",
+                     "program_frames":  2639,
+                     "program_seconds":  87.96666666666667,
+                     "cover_frames":  8,
+                     "container_duration":  88.254362,
+                     "loudness_lufs":  -14.0,
+                     "true_peak_dbtp":  -1.5,
+                     "full_decode":  true,
+                     "faststart":  true,
+                     "video_pts_step":  "1/30",
+                     "audio_sample_rate":  48000,
+                     "audio_channels":  2,
+                     "captions":  {
+                                      "groups":  127,
+                                      "words":  295,
+                                      "minimum_seconds":  0.466
+                                  },
+                     "voice_provider":  "ElevenLabs",
+                     "voice_raw_takes":  6,
+                     "pack":  {
+                                  "audio_strips":  19,
+                                  "textures":  65
+                              },
+                     "inspect":  {
+                                     "audited_frames":  2639,
+                                     "selected_set_barriers":  58,
+                                     "dialogue_cuts":  18,
+                                     "max_active_rigs":  5,
+                                     "selected_intersections":  0,
+                                     "contacts":  {
+                                                      "table_center_to_mark":  0.0,
+                                                      "soda_contact":  0.0,
+                                                      "textbook_cover_to_chip":  0.04126,
+                                                      "book_palm_to_cover":  0.01097,
+                                                      "snatch_hand_to_board":  0.06258,
+                                                      "mir_eyeline_degrees":  8.59
+                                                  },
+                                     "held_frame_checks":  6123,
+                                     "exits":  {
+                                                   "lounge":  {
+                                                                  "frame":  1332,
+                                                                  "clearance":  1.1773,
+                                                                  "hidden_by_jamb":  true,
+                                                                  "opening_angle":  102.0,
+                                                                  "crossing_samples":  7
+                                                              },
+                                                   "porch":  {
+                                                                 "frame":  1995,
+                                                                 "clearance":  1.1054,
+                                                                 "hidden_by_jamb":  true,
+                                                                 "opening_angle":  125.0,
+                                                                 "crossing_samples":  33
+                                                             }
+                                               },
+                                     "camera_segments":  58
+                                 },
+                     "editorial":  {
+                                       "nickname_reaction_frame":  828,
+                                       "over_shoulder_frames":  9,
+                                       "opening_wide_frames":  30,
+                                       "chase_travel_frames_saved":  5,
+                                       "spill_flash_frames":  2,
+                                       "chip_glint_frames":  3,
+                                       "porch_dip_frames":  9,
+                                       "smash_frame":  2376,
+                                       "impact_follow_through_frames":  6
+                                   },
+                     "decoded_audio_matches_first_cut":  true
+                 }
+}

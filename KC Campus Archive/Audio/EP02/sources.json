@@ -1,0 +1,37 @@
+[
+ {
+  "who": "KC",
+  "text": "We broke time. With pizza rolls. Let me explain. Midnight in the lounge. I'm starving, and our microwave's been dead since September. Bro, why is this thing always fried? It was wrapped in chains. Like, actual chains. The microwave dinged. Then the pizza rolls grew legs. Wayne, not now! Why would you plug in a cursed microwave, bro?! Then Mr. M walks in. Empty coffee mug. Like always. Way too slow. Eight hundred pages of business law. First time I ever used it. Still warm.",
+  "file": "adam/KC.mp3",
+  "pitch": 1.3,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mir",
+  "text": "'Cause freshmen keep nuking foil. Relax. Look what I liberated from Mr. M's confiscation closet. Keeps the flavor in. Watch this. Okay, small problem. It's a time loop. Every sixty seconds it resets, and they multiply! Quick! Hand me a screwdriver and a quantum capacitor!",
+  "file": "adam/Mir.mp3",
+  "target_hz": 250,
+  "tempo": 1.25
+ },
+ {
+  "who": "Terry",
+  "text": "Bro, why is it literally locked in chains? Yo, why are the pizza rolls hissing at me?! I got this! Get these carbs off my drip! You actually broke the loop.",
+  "file": "adam/Terry.mp3",
+  "target_hz": 212,
+  "tempo": 1.25
+ },
+ {
+  "who": "Wayne",
+  "text": "Gang, that's the Microwave of Ninety-Four. They chained it up for a reason, gang. It ate a whole R A, gang!",
+  "file": "adam/Wayne.mp3",
+  "target_hz": 156,
+  "tempo": 1.36
+ },
+ {
+  "who": "Mr. M",
+  "text": "Gentlemen. Dean Vance is doing room sweeps in ninety seconds. If he sees pastries eating the furniture, I lose my pension. You lose your housing.",
+  "file": "adam/MrM.mp3",
+  "target_hz": 176,
+  "tempo": 1.12
+ }
+]

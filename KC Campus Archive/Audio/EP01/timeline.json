@@ -1,0 +1,149 @@
+{
+ "duration": 73.822,
+ "lines": [
+  {
+   "id": "L01",
+   "file": "L01_KC_VO.wav",
+   "start": 0.35,
+   "end": 4.336
+  },
+  {
+   "id": "L02",
+   "file": "L02_KC_VO.wav",
+   "start": 4.686,
+   "end": 10.804
+  },
+  {
+   "id": "L03",
+   "file": "L03_KC.wav",
+   "start": 10.854,
+   "end": 14.759
+  },
+  {
+   "id": "L04",
+   "file": "L04_Mir.wav",
+   "start": 14.819,
+   "end": 19.913
+  },
+  {
+   "id": "L05",
+   "file": "L05_KC_VO.wav",
+   "start": 19.973,
+   "end": 22.418
+  },
+  {
+   "id": "L06",
+   "file": "L06_Michael.wav",
+   "start": 22.518,
+   "end": 25.118
+  },
+  {
+   "id": "L07",
+   "file": "L07_Mir.wav",
+   "start": 25.178,
+   "end": 28.1
+  },
+  {
+   "id": "L08",
+   "file": "L08_KC_VO.wav",
+   "start": 29.1,
+   "end": 32.128
+  },
+  {
+   "id": "L09",
+   "file": "L09_Toby.wav",
+   "start": 32.188,
+   "end": 32.822
+  },
+  {
+   "id": "L10",
+   "file": "L10_Mir.wav",
+   "start": 33.072,
+   "end": 35.065
+  },
+  {
+   "id": "L11",
+   "file": "L11_Michael.wav",
+   "start": 35.125,
+   "end": 37.832
+  },
+  {
+   "id": "L12",
+   "file": "L12_KC_VO.wav",
+   "start": 37.892,
+   "end": 42.819
+  },
+  {
+   "id": "L13",
+   "file": "L13_KC_VO.wav",
+   "start": 42.919,
+   "end": 46.042
+  },
+  {
+   "id": "L14",
+   "file": "L14_Wayne.wav",
+   "start": 46.102,
+   "end": 51.151
+  },
+  {
+   "id": "L15",
+   "file": "L15_Wayne.wav",
+   "start": 51.211,
+   "end": 53.924
+  },
+  {
+   "id": "L16",
+   "file": "L16_KC.wav",
+   "start": 53.984,
+   "end": 55.902
+  },
+  {
+   "id": "L17",
+   "file": "L17_Wayne.wav",
+   "start": 55.962,
+   "end": 56.885
+  },
+  {
+   "id": "L17a",
+   "file": "L17a_Mir.wav",
+   "start": 56.945,
+   "end": 59.931
+  },
+  {
+   "id": "L18",
+   "file": "L18_KC.wav",
+   "start": 60.181,
+   "end": 61.115
+  },
+  {
+   "id": "L19",
+   "file": "L19_KC_VO.wav",
+   "start": 61.715,
+   "end": 64.038
+  },
+  {
+   "id": "L20",
+   "file": "L20_Toby.wav",
+   "start": 64.098,
+   "end": 65.162
+  },
+  {
+   "id": "L20a",
+   "file": "L20a_Mir.wav",
+   "start": 65.222,
+   "end": 66.705
+  },
+  {
+   "id": "L21",
+   "file": "L21_KC.wav",
+   "start": 66.765,
+   "end": 70.137
+  },
+  {
+   "id": "L22",
+   "file": "L22_KC_VO.wav",
+   "start": 70.537,
+   "end": 72.762
+  }
+ ]
+}

@@ -1,0 +1,122 @@
+# EP05 The 3 AM Vending Machine Boss - tag research
+
+Queries: roblox vending machine, roblox vending machine boss, roblox story animation, 3 am roblox story, roblox story funny
+Ranking Shorts read: 9
+
+## Autocomplete
+- roblox vending machine
+- roblox islands vending machine
+- roblox studio vending machine
+- 3am roblox story
+- 3 00 am roblox
+- sunny and melon roblox vending machine
+- subconscious roblox vending machine
+- subconscious roblox vending machine key
+- roblox story animation full movie
+- roblox story animation shorts
+- roblox story animation sad
+- roblox story animation school
+- roblox story animation old
+- roblox story funny moments
+- roblox story funny berry avenue
+- roblox story funny shorts
+- roblox story super funny
+- roblox vending machine game
+- roblox islands vending machine not loading
+- roblox examination vending machine
+- roblox classic vending machine backpack
+- roblox oaklands vending machine
+- build a golem roblox vending machine
+- roblox anime power league vending machine
+- build and hide roblox vending machine
+- roblox horrific housing secret vending machine code
+- vending machine marker roblox
+- roblox find the markers vending machine
+- roblox story animation
+- roblox story animation gay
+- roblox story animation horror
+- roblox story animation love
+- roblox story animation enemies to lovers
+- roblox story aqua animation
+- roblox animation story alan walker
+- roblox animation story the last guest
+- roblox bully story aqua animation reaction
+- airplane story roblox animation
+- animal hospital roblox story animation
+- reacting to roblox bully story aqua animation
+- blue aura roblox animation story
+- roblox steal an egg story animation
+- roblox bully story aqua animation
+- roblox story animation song
+- roblox story animation scary
+- roblox story animation sus
+- roblox story animation scp
+- roblox animation story superpowers
+- roblox bully story animation stronger
+- roblox story high school animation
+- roblox story animation movie
+- roblox story animation music
+- pet story roblox animation meme
+- roblox military story animation
+- roblox animation movie love story
+- roblox animation mermaid love story
+- how to make roblox story animation
+- roblox guest story full movie music animation
+- 3 am roblox
+- roblox story funny
+
+## Tags used by ranking Shorts (count)
+- roblox (1)
+- cool (1)
+- epic (1)
+- random (1)
+- pixelflame (1)
+- explosions (1)
+- vending machine (1)
+- soda (1)
+- sny soda (1)
+- let's play (1)
+- playthrough (1)
+- walkthrough (1)
+- chapter (1)
+- part (1)
+- gameplay (1)
+- gta 5 (1)
+
+## Hashtags (used by, measured reach)
+- #shorts (6, 1.9B)
+- #decompile (5, 243)
+- #video (3, 207M)
+- #baldisbasics (3, 138K)
+- #comment (3, 21M)
+- #memes (3, 90M)
+- #roblox (3, 86M)
+- #harrytutorials (3, 100)
+- #funny (3, 530M)
+- #raldi (3, 1K)
+- #xd (3, 2.4M)
+- #tutorial (2, 12M)
+- #bb (2, 385K)
+- #sculptureyt (2, 100)
+- #comedy (2, 339M)
+- #vanman (2, 1K)
+- #notebooks (2, 22K)
+- #viral (2, 939M)
+- #fypシ (2, 52M)
+- #400subspls (2, 100)
+- #tiktok (2, 68M)
+- #beans (2, 179K)
+- #yay (2, 204K)
+- #idk (2, 1.3M)
+- #robloxmemes (2, 2.1M)
+
+## Top videos
+- 13980133 views: When you go to McDonald's (meme) ROBLOX (Olympus Stuff)
+- 10487281 views: When 5 YEAR OLDS Get Hurt…😷😂 - (meme) Roblox #Shorts (Olympus Stuff)
+- 2968399 views: ROBLOX STEAL AN EGG🥚 RETOLD | ANIMATION (ToonAnimations)
+- 1607337 views: [BLOXY 2016] Vending machine (SnyFort)
+- 5432 views: Vending Machine Voice Lines (Roblox Criminality April Fools) (Scott.mp4)
+- 913 views: How To Make New Vending Machine To Your Decompile! 🕳️🔥/ #video #decompile #baldisbasics (HarryTuts ~)
+- 903 views: How to get a Corruptis Potion from a vending machine in Roblox Criminality (Omar_15)
+- 240 views: Vending Machine gacha life (Reina Manuela 👑)
+- 131 views: GTA V - Vending Machine BOSS FIGHT (MegaJonesTV)

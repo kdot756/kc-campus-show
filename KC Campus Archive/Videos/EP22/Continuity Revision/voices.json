@@ -1,0 +1,15 @@
+{
+  "speaker": "Terry",
+  "lines": [
+    "L04",
+    "L14"
+  ],
+  "provider": "ElevenLabs",
+  "model_id": "eleven_multilingual_v2",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "generation_id": "NxkOJmlcv2RgzHpgxopw",
+  "raw_file": "adam/Terry.mp3",
+  "target_hz": 216,
+  "pitch_factor_approx": 1.215,
+  "character_tempo": 1.25
+}

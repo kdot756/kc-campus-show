@@ -1,0 +1,19 @@
+{
+  "reused_frames": [
+    1,
+    1146
+  ],
+  "reason": "Car keys and the Mr. M throw gesture were added from L10 onward. Earlier cameras, actor animation, materials and visibility are unchanged.",
+  "previous_scene_sha256": "6a3c7179ef945fad41c8608ae3a4c7afe0730eb4a3db6d9177f492a7d9b6a412",
+  "current_scene_sha256": "999dffb408c5c726d3ea1307d35d2a902cf93ad78de977a0a544cbf548068f9a",
+  "comparison": [
+    {
+      "frame": 1,
+      "mean_pixel_difference": 0.0
+    },
+    {
+      "frame": 650,
+      "mean_pixel_difference": 0.0
+    }
+  ]
+}

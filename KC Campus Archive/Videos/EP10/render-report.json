@@ -1,0 +1,20 @@
+{
+  "output": "KC-Campus-Show-EP10-The-Confidence-Chip.mp4",
+  "seconds": 133.0,
+  "frames": 3990,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.8,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.35,
+  "captionFont": "Trebuchet MS Bold",
+  "captionColor": "#FF9BD2",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "d5510625289d53be0a8e1ab38da8adeefc005dc53a86e6bec0510dd7304fb8cd",
+  "sourceCleanup": "Spatial denoising before captions"
+}

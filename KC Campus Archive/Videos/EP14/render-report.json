@@ -1,0 +1,74 @@
+{
+  "output": "KC-Campus-Show-EP14-The-3-AM-Dining-Hall-Cook-Off.mp4",
+  "seconds": 83.767,
+  "frames": 2513,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -13.9,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.19,
+  "captionFont": "Franklin Gothic Heavy",
+  "captionColor": "#FFE58D",
+  "captionSize": 82,
+  "sourceFps": 30,
+  "sha256": "fc98cb18ac7a1732f4ed394b80acb707759d2cc8d25c5da1091afe25b00d4f3a",
+  "sourceSize": [
+    842,
+    1497
+  ],
+  "pictureSeconds": 83.5,
+  "upscale": true,
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  },
+  "verified": {
+    "source_resolution": [
+      842,
+      1497
+    ],
+    "source_scene_sha256": "f4a8aef6ac847546dcbae643d971cbc8eff0cf7c2b0670a7ca8c013ddaa2999c",
+    "program_frames": 2505,
+    "program_seconds": 83.5,
+    "cover_frames": 8,
+    "container_duration": 83.787696,
+    "loudness_lufs": -13.9,
+    "true_peak_dbtp": -1.5,
+    "full_decode": true,
+    "faststart": true,
+    "video_pts_step": "1/30",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "captions": {
+      "groups": 110,
+      "words": 268,
+      "minimum_seconds": 0.466
+    },
+    "voice_provider": "ElevenLabs",
+    "voice_raw_takes": 7,
+    "pack": {
+      "audio_strips": 17,
+      "textures": 57
+    },
+    "inspect": {
+      "audited_frames": 2505,
+      "selected_set_barriers": 32,
+      "dialogue_cuts": 16,
+      "max_active_rigs": 5,
+      "selected_intersections": 0,
+      "contacts": {
+        "waffle_iron_foot_to_counter": 0.0125,
+        "plug_tip_to_socket": 0.003,
+        "spatula_blade_to_counter": 0.0015,
+        "waffle_to_plate_bed": 0.001
+      },
+      "held_frame_checks": 5133,
+      "door_angle": 88.0
+    }
+  }
+}

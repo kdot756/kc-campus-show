@@ -1,0 +1,6 @@
+{
+  "scene_sha256": "b54cda6cdf39f8acce306907863db307257397553b65c9a713f66b51112c058b",
+  "picture_source_sha256": "b6f720cd39e649e9865e1a67e4f90f2b332aba96ff5b4c55b0bba246ef07dce4",
+  "reason": "Packed sound bed updated after picture rendering; sequencer disabled for every picture frame",
+  "bed_sha256": "eb45663489d8ef49ba710575b1cce14a16cfeded66d585c7ecad9df7d4145b50"
+}

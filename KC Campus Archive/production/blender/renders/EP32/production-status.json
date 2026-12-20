@@ -1,0 +1,70 @@
+{
+  "episode": "EP32",
+  "title": "Mrs. Claus Kidnapped My Roommate",
+  "script": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\Scripts\\ep32_mrs_claus_kidnapped_my_roommate_KC.md",
+  "source_sha256": "86b547e4fc33e070637b6d14f2716a69a949a2860f596008a44b4636cd8fe605",
+  "status": "Rendered and packaged for Kendal review",
+  "decisions": [
+    "Performance timing replaces the supplied 72-second estimate. The source header states 296 words, while the dialogue contains 186 whitespace-delimited words.",
+    "Terry retains black sleeves and red headband from the established cast.",
+    "Mrs. Claus uses Adam with target 285 Hz and tempo 1.15.",
+    "Michael target raised to 220 Hz and Terry target raised to 260 Hz after the original processed voices clustered near KC at 204–206 Hz. Source recordings were reused.",
+    "L06a and L06b preserve both original speaker turns.",
+    "TTS uses Erkle while captions preserve Urkel.",
+    "Wayne carries the candy bag in his left hand while the bell uses his right. His phone switches to a visible pocket copy."
+  ],
+  "verified": [
+    "Script lint PASS",
+    "Pacing PASS, 52.533 seconds, 212.44 WPM",
+    "Marker-bound shot checker has zero issues",
+    "Collision audit CLEAN at one-frame sampling",
+    "Idle-motion PASS",
+    "Look PASS, eight face shots, four stakes states, matching loop camera",
+    "Processed audio format, alignment and RA pitch separation PASS",
+    "1584 frames at 1080x1920 and 30 fps",
+    "Stereo AAC at 48 kHz",
+    "Measured -14.0 LUFS and -1.5 dBTP",
+    "MP4 hash, packed Blender hash and SRT hashes match",
+    "Every source JPEG has a valid ending; all revised late frames are fresh"
+  ],
+  "pending": [],
+  "picture_seconds": 52.53333333333333,
+  "spoken_words": 186,
+  "measured_wpm": 212.43654822335026,
+  "completed": [
+    "Supplied dialogue and IDs preserved, L06 split by speaker",
+    "Eight Adam raw takes generated and downloaded",
+    "All 13 lines processed and aligned",
+    "Original holiday music and effects mixed",
+    "66 caption groups, each at least 14 frames",
+    "Packed editable 26-shot Blender scene built",
+    "Main and alternate cover drafts and upload notes created"
+  ],
+  "visual_review": [
+    "EP12 reference contact sheet",
+    "Initial EP32 low-resolution poster and Caldie close-up",
+    "Full-resolution corrected poster, KC exterior shot and final-frame defect",
+    "Initial 200-pixel cover crop",
+    "Current frame0 and final program frame compared side by side. Camera and cast placement match.",
+    "Recomposed 200-pixel main cover inspected.",
+    "Final closer dialogue framing and warm-lit bell pickup inspected",
+    "Final cover inspected at 200 pixels",
+    "Final decoded MP4 contact sheet across 16 samples",
+    "Full-resolution decoded bell-pickup frame",
+    "Final eight-frame cover tail verified against cover PNG"
+  ],
+  "resolved_findings": [
+    "Overexposed lighting changed to reference AgX color management",
+    "Carry, props and character spacing revised after collision findings",
+    "Final camera loop corrected",
+    "Stakes label receives dark backing for contrast"
+  ],
+  "listening_review": "Alignment and pitch were measured. Subjective listening review has not been performed.",
+  "scene_sha256": "999dffb408c5c726d3ea1307d35d2a902cf93ad78de977a0a544cbf548068f9a",
+  "output": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\Videos\\EP32\\KC-Campus-Show-EP32-Mrs-Claus-Kidnapped-My-Roommate.mp4",
+  "seconds": 52.8,
+  "review_limits": [
+    "Subjective listening review remains unverified.",
+    "Continuous-playback review remains unverified."
+  ]
+}

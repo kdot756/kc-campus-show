@@ -1,0 +1,41 @@
+[
+  {
+    "who": "KC",
+    "text": "I fight a vending machine at three A M. Over a dollar. Night shift. I'm starving. Mir feeds the machine his last dollar. It eats it. The slot sparks. Then the whole machine stands up. Mir! Why the snack machine got shoulders?! It loads a can. Then it starts shooting root beer down the hall. Wayne, wrap it up! I'm ducking root beer! Dean Vance is doing rounds. I'm finna lose my free room over a dollar. Nah. Hostile takeover. I get behind it, grab the cord, and yank it out the wall. Machine's out of order, Dean. He puts it right back in. I'm off the clock.",
+    "file": "adam/KC.mp3",
+    "pitch": 1.3,
+    "tempo": 1.3255
+  },
+  {
+    "who": "Mir",
+    "text": "Nah, bro. Run me my dollar. I got a paperclip right here. Relax, Urkel. Watch this. Ayy, my bad! I think I woke it up. Hold up. I can reset it with my phone! Ayy, my dollar!",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "tempo": 1.25,
+    "model": "eleven_v3"
+  },
+  {
+    "who": "Michael",
+    "text": "Mir, you mess with that machine, that's coming outta your paycheck. Stop calling me Urkel, bro! My name is Michael!",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "tempo": 1.28,
+    "model": "eleven_v3"
+  },
+  {
+    "who": "Wayne",
+    "text": "Gang, that's the Hungry Beast of ninety-one. Look at that honey bun, gang. I saw it my freshman year. Respect the hustle, gang!",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "tempo": 1.36
+  },
+  {
+    "who": "Dean Vance",
+    "text": "Why is there root beer on my ceiling?!",
+    "file": "adam/Dean.mp3",
+    "target_hz": 168,
+    "tempo": 1.15,
+    "line_pitch": {"L18": 0.76},
+    "model": "eleven_v3"
+  }
+]

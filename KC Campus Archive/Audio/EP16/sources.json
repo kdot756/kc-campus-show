@@ -1,0 +1,60 @@
+[
+  {
+    "model": "eleven_multilingual_v2",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "text": "Michael was about to get cut from the baseball team. So he asked Mir for help—and regretted it by game three. Michael, you're a Criminal Justice major cheating at college baseball. That's wild. Nobody heard the wave, and nobody saw it. For three games straight, Michael turned into prime Barry Bonds.",
+    "prompt": "Michael was about to get cut from the baseball team. So he asked Mir for help—and regretted it by game three.\nMichael, you're a Criminal Justice major cheating at college baseball. That's wild.\nNobody heard the wave, and nobody saw it. For three games straight, Michael turned into prime Barry Bonds."
+  },
+  {
+    "model": "eleven_v3",
+    "pitch": 0.91,
+    "tempo": 1.12,
+    "who": "Coach",
+    "file": "adam/Coach.mp3",
+    "text": "Zero hits in four games, Michael! One more slump tomorrow and you're riding the bench—or off my roster completely! Takes guts to own up, son. Keep your roster spot—right after you run fifty stadium suicides! Then you and me fix your swing for real.",
+    "prompt": "[stern] Zero hits in four games, Michael! One more slump tomorrow and you're riding the bench—or off my roster completely!\n[firm] Takes guts to own up, son. Keep your roster spot—right after you run fifty stadium suicides! Then you and me fix your swing for real."
+  },
+  {
+    "model": "eleven_v3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "text": "Yo Wayne, where's my pepperoni pizza slice?! I left it right on my desk! Say less, Erkle! Watch a real engineer cook. Boom! One microwave magnetron, two electric toothbrush motors, a blown Bluetooth speaker, and gorilla tape! It fires a silent ultrasonic pulse that bends the ball straight onto your sweet spot! Stop crying, Erkle! You're batting a thousand! Coach! You snapped my magnetron in half! That toothbrush motor was vintage!",
+    "prompt": "[annoyed] Yo Wayne, where's my pepperoni pizza slice?! I left it right on my desk!\n[cocky] Say less, Erkle! Watch a real engineer cook.\n[excited] Boom! One microwave magnetron, two electric toothbrush motors, a blown Bluetooth speaker, and gorilla tape! It fires a silent ultrasonic pulse that bends the ball straight onto your sweet spot!\n[smug] Stop crying, Erkle! You're batting a thousand!\n[shouting] Coach! You snapped my magnetron in half! That toothbrush motor was vintage!"
+  },
+  {
+    "model": "eleven_multilingual_v2",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "text": "I.D.K. gang. Good luck at practice, Erkle.",
+    "prompt": "I.D.K. gang. Good luck at practice, Erkle."
+  },
+  {
+    "model": "eleven_v3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "text": "Bro, I cannot get cut from the squad. Instead of extra batting cages tonight… Mir, can you build me something? Low effort? Thanks Terry—and his name's Wayne. Honestly though… I didn't even swing on that last one. The bat pulled my arms. At least my swing doesn't sound like a broken ceiling fan, knockoff Tony Stark. Nah. Telling the truth is better than living a lie. Coach, I rigged the barrel with an ultrasonic wave. Bench me or cut me—I'm not cheating anymore.",
+    "prompt": "[concerned] Bro, I cannot get cut from the squad. Instead of extra batting cages tonight… Mir, can you build me something? Low effort?\n[guilty] Thanks Terry—and his name's Wayne. Honestly though… I didn't even swing on that last one. The bat pulled my arms.\n[sarcastic] At least my swing doesn't sound like a broken ceiling fan, knockoff Tony Stark.\n[resolute] Nah. Telling the truth is better than living a lie.\n[sincerely] Coach, I rigged the barrel with an ultrasonic wave. Bench me or cut me—I'm not cheating anymore."
+  },
+  {
+    "model": "eleven_multilingual_v2",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "text": "Yo, crazy swing out there, Michael! Tell Wallie I took his Gatorade out the lounge fridge too, ion really care.",
+    "prompt": "Yo, crazy swing out there, Michael! Tell Wallie I took his Gatorade out the lounge fridge too, ion really care."
+  }
+]

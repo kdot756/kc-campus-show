@@ -1,0 +1,41 @@
+[
+  {
+    "model": "eleven_multilingual_v2",
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "text": "Never play Smash Bros with Caldie after energy drinks. Unless you want her going full Burna Mode in your dorm lounge. Game night is locked in. Energy drinks on deck, Smash Bros loaded up. Grab your Switch and pull up! Grab an energy drink off the table too. Caldie's an animator, super laid-back—and completely cracked at Smash. She wiped everybody in ten minutes. Shut up, Mir! Bro… I have to lose on purpose. This hurts my soul.",
+    "direction": "Fresh character performance, with pitch and resonance adjusted independently."
+  },
+  {
+    "model": "eleven_v3",
+    "target_hz": 205,
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "text": "Yo Wayne, where's my bag of sour gummy worms?! I bought them for game night! Dude, our lives are on the line, just give up please! I'm NOT dying over Smash Bros!",
+    "direction": "Fresh character performance, with pitch and resonance adjusted independently."
+  },
+  {
+    "model": "eleven_multilingual_v2",
+    "target_hz": 158,
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "text": "IDK gang. Pass a controller, gang. Hey, who ate my gummy worms during Burna Mode, gang?",
+    "direction": "Fresh character performance, with pitch and resonance adjusted independently."
+  },
+  {
+    "who": "Caldie",
+    "file": "adam/Caldie.mp3",
+    "model": "eleven_v3",
+    "target_hz": 265,
+    "text": "Yo KC, you got a charger I can borrow? Wait—y'all playing Smash?! Easy work. Who's next—KC? Lucky edge-guard. Run it back. Run. It. Back. GGs, boys. Thanks for the charger, KC.",
+    "direction": "Fresh character performance, with pitch and resonance adjusted independently."
+  },
+  {
+    "model": "eleven_v3",
+    "target_hz": 236,
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "text": "Honestly bro, you should destroy this room and them—they suck!",
+    "direction": "Fresh character performance, with pitch and resonance adjusted independently."
+  }
+]

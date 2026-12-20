@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Linux stand-in for the Windows caption-frames.exe: runs the same C# caption renderer under Mono.
+# setup.sh compiles caption-frames.cs into caption-frames-mono.exe next to this file.
+exec mono "$(dirname "$0")/caption-frames-mono.exe" "$@"

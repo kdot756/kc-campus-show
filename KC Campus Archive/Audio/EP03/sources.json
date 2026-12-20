@@ -1,0 +1,37 @@
+[
+ {
+  "who": "KC",
+  "text": "We fought a raid boss in our stairwell. Because Mir didn't wanna go outside. Two A M. Negative ten degrees. And we're supposed to run a fire drill. Bro, I'm not standing in the snow at two A M. I'm not doing it. The panel started sparking. Then the stairwell started roaring. Mir! Why is there a raid boss in the stairwell?! Then Wayne comes down the stairs. Walking right past it. Like it's nothing. Wayne, not right now! The Wi-Fi routers are melting! Man, forget the lore! I didn't spray it. I threw the whole extinguisher. Anyway, the system logged it as a successful fire drill.",
+  "file": "adam/KC.mp3",
+  "pitch": 1.3,
+  "tempo": 1.3255
+ },
+ {
+  "who": "Mir",
+  "text": "Say less. I plugged my laptop straight into the alarm system. We fake the drill, the system says we did it, and we go back to bed. Easy. Relax, Urkel. Nobody reads those emails. Okay so, the building has old anti-hacking code. It's literally a firewall. Like, a wall. Of fire.",
+  "file": "adam/Mir.mp3",
+  "target_hz": 236,
+  "tempo": 1.25
+ },
+ {
+  "who": "Michael",
+  "text": "Mir, faking fire safety records is like a five thousand dollar fine. Arson in a dorm is like twenty years, bro!",
+  "file": "adam/Michael.mp3",
+  "target_hz": 205,
+  "tempo": 1.28
+ },
+ {
+  "who": "Wayne",
+  "text": "Gang, that's the Blazing Spirit of Miller Hall. Back in seventy-eight, somebody dropped a mixtape so hot, gang... The building absorbed it. It's been alive ever since, gang. Respect the artistic journey, gang!",
+  "file": "adam/Wayne.mp3",
+  "target_hz": 158,
+  "tempo": 1.36
+ },
+ {
+  "who": "Dean Vance",
+  "text": "What is the meaning of this?! Is that unapproved tape on the baseboards?! You boys are living on borrowed time!",
+  "file": "adam/Dean.mp3",
+  "target_hz": 168,
+  "tempo": 1.15
+ }
+]

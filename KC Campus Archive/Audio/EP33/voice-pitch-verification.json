@@ -1,0 +1,38 @@
+[
+  {
+    "speaker": "KC",
+    "median_hz": 248.7
+  },
+  {
+    "speaker": "Wayne",
+    "median_hz": 161.9
+  },
+  {
+    "speaker": "Santa Claus",
+    "median_hz": 205.1
+  },
+  {
+    "speaker": "Mir",
+    "median_hz": 233.0
+  },
+  {
+    "speaker": "Michael",
+    "median_hz": 218.2
+  },
+  {
+    "speaker": "Caldie",
+    "median_hz": 265.2
+  },
+  {
+    "speaker": "Dean Vance",
+    "median_hz": 194.3
+  },
+  {
+    "speaker": "Mrs. Claus",
+    "median_hz": 272.7
+  },
+  {
+    "speaker": "Terry",
+    "median_hz": 287.4
+  }
+]

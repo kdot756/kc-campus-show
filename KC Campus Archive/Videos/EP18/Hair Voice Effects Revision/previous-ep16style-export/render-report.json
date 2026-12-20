@@ -1,0 +1,356 @@
+{
+  "output": "KC-Campus-Show-EP18-No-Yelling-on-Game-Night-Hair-Voice-Effects-Revision.mp4",
+  "seconds": 90.166667,
+  "frames": 2705,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "pictureCodec": "H.264",
+  "audioCodec": "AAC stereo 48 kHz",
+  "sourceSize": [
+    1080,
+    1920
+  ],
+  "bytes": 47666782,
+  "sha256": "ba990b6349e3f99238b6aa842d3c15f50a1575870abb8189eb8ad109a719fd1c",
+  "fileDecode": "passed",
+  "longestQuietRunSeconds": 0.0,
+  "quietRunThresholdDBFS": -50,
+  "decodedDialogueOffsets": [
+    {
+      "line": "L01",
+      "offsetMillis": 0.0,
+      "similarity": 0.9994
+    },
+    {
+      "line": "L02",
+      "offsetMillis": 0.0,
+      "similarity": 0.9988
+    },
+    {
+      "line": "L03",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L04",
+      "offsetMillis": 0.0,
+      "similarity": 0.999
+    },
+    {
+      "line": "L05",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L06",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L07",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L08",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L09",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    },
+    {
+      "line": "L10",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L11",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L12",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L13",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L14",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    },
+    {
+      "line": "L15",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    }
+  ],
+  "loudnessLUFS": -14.1,
+  "truePeakDBTP": -1.5,
+  "appliedGainDB": 5.82,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.59,
+  "visualReadbackFrames": {
+    "Cold open and floating braids": 47,
+    "Caldie arrives": 576,
+    "Side hair and charger": 744,
+    "Caldie's first drink": 938,
+    "Close-up crown and braids": 1555,
+    "Steam": 1716,
+    "Burna flames rise": 1763,
+    "Smack without rays": 2169,
+    "KC walks to the edge": 2333,
+    "Caldie wins": 2361,
+    "Furniture settles": 2407,
+    "Back of the braids": 2557,
+    "Wayne's punchline": 2643,
+    "Updated cover": 2700
+  },
+  "upscaledFromSource": false,
+  "pictureSource": "1,217 frames rendered on JANCTION cloud GPUs + 1,480 on the PC, same scene file and settings (EEVEE, 16 samples, 1080x1920)",
+  "sourceScriptSha256": "89e71036df2da74274f69c3bdc66824cbb72a9c3d4b27600d1cf6051b4cb61fd",
+  "editableBlendSha256": "47912f2431f2dc1602675bfdadfcd37260b72c0f89f607d2d14fe8d35b6d1ce9",
+  "rerenderedPictureFrames": 2697,
+  "reusedPictureFrames": 0,
+  "voiceLines": 15,
+  "voiceActors": 5,
+  "voicePitchAndTiming": {
+    "lines": [
+      {
+        "line": "L01",
+        "speaker": "KC",
+        "originalTakeSeconds": 6.426,
+        "sourcePitchHz": 129.5,
+        "processedPitchHz": 215.5,
+        "intendedPitchHz": 212,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 5.943,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 0.9456
+      },
+      {
+        "line": "L02",
+        "speaker": "KC",
+        "originalTakeSeconds": 4.594,
+        "sourcePitchHz": 133.4,
+        "processedPitchHz": 213.5,
+        "intendedPitchHz": 214,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 3.61,
+        "activeSpeechRMS": 0.1287,
+        "durationFactor": 0.8233
+      },
+      {
+        "line": "L03",
+        "speaker": "Michael",
+        "originalTakeSeconds": 4.288,
+        "sourcePitchHz": 182.9,
+        "processedPitchHz": 244.8,
+        "intendedPitchHz": 243,
+        "formantRatio": 1.329,
+        "voicedFileSeconds": 4.347,
+        "activeSpeechRMS": 0.1142,
+        "durationFactor": 1.03
+      },
+      {
+        "line": "L04",
+        "speaker": "Wayne",
+        "originalTakeSeconds": 3.4,
+        "sourcePitchHz": 144.0,
+        "processedPitchHz": 180.8,
+        "intendedPitchHz": 180,
+        "formantRatio": 1.25,
+        "voicedFileSeconds": 2.743,
+        "activeSpeechRMS": 0.1029,
+        "durationFactor": 0.8586
+      },
+      {
+        "line": "L05",
+        "speaker": "Caldie",
+        "originalTakeSeconds": 4.813,
+        "sourcePitchHz": 209.3,
+        "processedPitchHz": 295.3,
+        "intendedPitchHz": 294,
+        "formantRatio": 1.405,
+        "voicedFileSeconds": 4.11,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 1.0173
+      },
+      {
+        "line": "L06",
+        "speaker": "KC",
+        "originalTakeSeconds": 3.981,
+        "sourcePitchHz": 142.6,
+        "processedPitchHz": 222.0,
+        "intendedPitchHz": 220,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 3.806,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 1.03
+      },
+      {
+        "line": "L07",
+        "speaker": "KC",
+        "originalTakeSeconds": 6.329,
+        "sourcePitchHz": 132.7,
+        "processedPitchHz": 212.9,
+        "intendedPitchHz": 212,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 5.443,
+        "activeSpeechRMS": 0.1336,
+        "durationFactor": 0.9203
+      },
+      {
+        "line": "L08",
+        "speaker": "Caldie",
+        "originalTakeSeconds": 2.572,
+        "sourcePitchHz": 141.5,
+        "processedPitchHz": 298.4,
+        "intendedPitchHz": 295,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 1.943,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 0.8287
+      },
+      {
+        "line": "L09",
+        "speaker": "Caldie",
+        "originalTakeSeconds": 2.299,
+        "sourcePitchHz": 102.2,
+        "processedPitchHz": 300.2,
+        "intendedPitchHz": 301,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 1.61,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 0.7285
+      },
+      {
+        "line": "L10",
+        "speaker": "Caldie",
+        "originalTakeSeconds": 2.53,
+        "sourcePitchHz": 107.4,
+        "processedPitchHz": 302.9,
+        "intendedPitchHz": 303,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 2.043,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 0.9204
+      },
+      {
+        "line": "L11",
+        "speaker": "Michael",
+        "originalTakeSeconds": 5.825,
+        "sourcePitchHz": 199.8,
+        "processedPitchHz": 255.1,
+        "intendedPitchHz": 254,
+        "formantRatio": 1.271,
+        "voicedFileSeconds": 5.177,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 0.987
+      },
+      {
+        "line": "L12",
+        "speaker": "Mir",
+        "originalTakeSeconds": 3.76,
+        "sourcePitchHz": 178.6,
+        "processedPitchHz": 290.6,
+        "intendedPitchHz": 279,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 3.377,
+        "activeSpeechRMS": 0.1288,
+        "durationFactor": 0.898
+      },
+      {
+        "line": "L13",
+        "speaker": "KC",
+        "originalTakeSeconds": 4.54,
+        "sourcePitchHz": 121.3,
+        "processedPitchHz": 227.1,
+        "intendedPitchHz": 222,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 3.943,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 0.9871
+      },
+      {
+        "line": "L14",
+        "speaker": "Caldie",
+        "originalTakeSeconds": 2.885,
+        "sourcePitchHz": 129.7,
+        "processedPitchHz": 286.9,
+        "intendedPitchHz": 287,
+        "formantRatio": 1.5,
+        "voicedFileSeconds": 2.41,
+        "activeSpeechRMS": 0.139,
+        "durationFactor": 0.9112
+      },
+      {
+        "line": "L15",
+        "speaker": "Wayne",
+        "originalTakeSeconds": 4.129,
+        "sourcePitchHz": 156.4,
+        "processedPitchHz": 190.7,
+        "intendedPitchHz": 185,
+        "formantRatio": 1.183,
+        "voicedFileSeconds": 3.143,
+        "activeSpeechRMS": 0.107,
+        "durationFactor": 0.902
+      }
+    ],
+    "wordAlignment": {
+      "L01": 0.93,
+      "L02": 0.96,
+      "L03": 0.96,
+      "L04": 0.96,
+      "L05": 0.87,
+      "L06": 0.95,
+      "L07": 0.94,
+      "L08": 0.84,
+      "L09": 0.94,
+      "L10": 0.97,
+      "L11": 0.95,
+      "L12": 0.98,
+      "L13": 0.94,
+      "L14": 0.88,
+      "L15": 0.97
+    }
+  },
+  "captionGroups": 72,
+  "captionWords": 166,
+  "minimumCaptionSeconds": 0.467,
+  "nativeVerification": "Camera and cast visibility on every frame, head and torso clearance, door crossing, and prop grips. Framing sampled at cut centers.",
+  "auditedSourceFrames": 4042,
+  "propTransfersChecked": 19,
+  "CaldieBraids": 11,
+  "checkedCoverFiles": [
+    "Short-cover.png",
+    "Short-cover-feed200.png",
+    "alt-cover-game-night.png",
+    "alt-cover-game-night-feed200.png"
+  ],
+  "audioReview": "Pitch, word alignment, levels and mix ratios measured. Listening was unavailable.",
+  "changes": [
+    "Rebuilt the scalp and eleven woven braids, with a separate lift in Burna Mode.",
+    "Recorded five new character takes and retimed mouth movements and captions to all fifteen lines.",
+    "Replaced the steam puffs and broad flames with smaller, timed effects.",
+    "Removed the arcade flash rays and animated the challenger falling before the winner appears.",
+    "Aligned the second drink, arcade announcement and furniture sounds to the visible action.",
+    "Replaced every 78 % preview frame with full 1080x1920 EEVEE frames, so nothing is upscaled.",
+    "Pulled both scoreboard cameras back so the whole screen and both player names fit.",
+    "Changed Caldie's first heated tint from light pink to a deeper red-brown.",
+    "Smoothed 284 head, body and arm turns that snapped in one frame; they now ease over 6-12 frames.",
+    "Raised every voice to Episode 16's brighter sound: pitch and resonance now rise together.",
+    "Re-recorded Wayne on ElevenLabs for a cleaner, less-shifted take and gave his lines more room in the mix."
+  ],
+  "upscaled": false
+}

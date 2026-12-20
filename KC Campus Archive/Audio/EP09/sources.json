@@ -1,0 +1,72 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "Never chug an unlabeled energy drink before finals. Mir turned our entire college campus into a wind tunnel. Seven-thirty A M. Finals start in thirty minutes. Me, Mir, and Michael hit the sketchy corner store off campus. Bro, I stayed up all night reading eight hundred pages of Business Law. I need real coffee. Mir popped the tab and chugged the whole glowing green can in two seconds flat. We walked onto the campus quad. Then Mir's eyes started glowing neon green. You already know, Maya. Easy A. Then the energy drink kicked in. Suddenly the whole campus froze in slow motion while Mir hit one hundred X speed. Wayne, our notes are flying into the trees! How do we slow him down?! Nah. Business Law one-oh-one. Time to drop the textbook. I tossed my eight-hundred-page textbook right into Mir's path in slow motion. Instant knockout. The wind stopped instantly. And Mir actually made it to his seat before the bell."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Coffee is for amateurs. Look what I found in the back cooler. Zero label means maximum focus. Watch and learn, Urkel. Pure engineering fuel. H-hey Maya! Nice weather we are having on the grass today! Too slow, Urkel! Watch me speed-run college! Ayo, I already finished the whole test! Can we go get breakfast?",
+    "prompt": "[confident] Coffee is for amateurs. Look what I found in the back cooler. Zero label means maximum focus.\n[playful] Watch and learn, Urkel. Pure engineering fuel.\n[nervous] H-hey Maya! Nice weather we are having on the grass today!\n[excited] Too slow, Urkel! Watch me speed-run college!\n[exhausted] Ayo, I already finished the whole test! Can we go get breakfast?"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Mir, that can looks like radioactive battery acid. Plus your G P A is already on life support. Stop calling me Urkel, bro! My name is Michael! Honestly, I'm more worried about Mir surviving the walk to class. Bro, he is moving so fast he's whipping up a tornado on the quad!",
+    "prompt": "[sarcastic] Mir, that can looks like radioactive battery acid. Plus your G P A is already on life support.\n[annoyed] Stop calling me Urkel, bro! My name is Michael!\nHonestly, I'm more worried about Mir surviving the walk to class.\n[panicked] Bro, he is moving so fast he's whipping up a tornado on the quad!"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "text": "Smooth, Mir. Hey Maya, save me a seat in the lecture hall."
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "text": "I've seen this before, gang. Ninety-six Midnight Voltage formula. One guy drank two and ran to Canada, gang. He has to burn off the sugar crash, gang, or hit something heavier than his ego, gang."
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "text": "Morning, fellas! Heading to finals? Wait, why is there a tornado on the... never mind, I don't even want to know. Just wrap it up before the Dean finishes his morning walk, alright boys?"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why is there a hurricane on my quad?! You're fired! You're all FIRED!",
+    "prompt": "[shouting] Why is there a hurricane on my quad?! You're fired! You're all FIRED!"
+  },
+  {
+    "who": "Maya",
+    "file": "adam/Maya.mp3",
+    "target_hz": 270,
+    "maximum_pitch": 2.0,
+    "tempo": 1.19,
+    "model": "eleven_v3",
+    "text": "Morning, KC! Morning, Michael! Ready for that eight A M final?",
+    "prompt": "[friendly] Morning, KC! Morning, Michael! Ready for that eight A M final?"
+  }
+]

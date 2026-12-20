@@ -1,0 +1,62 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "Terry tried to teach Mir how to talk to girls outside class. Mir ended up taking a bath in the campus fountain. Tuesday afternoon outside the lecture hall. Me and Michael were still inside finishing up class, while Mir was sweating through his varsity jacket. Mir walked up to Chloe with zero plan. His brain immediately glitched. That was the exact second me and Michael walked out of class. Nah, Terry's officially retired from coaching. Come on, Mir, let's get you a towel before Dean Vance sees you in the fountain.",
+    "model": "eleven_multilingual_v2",
+    "prompt": "Terry tried to teach Mir how to talk to girls outside class. Mir ended up taking a bath in the campus fountain.\nTuesday afternoon outside the lecture hall. Me and Michael were still inside finishing up class, while Mir was sweating through his varsity jacket.\nMir walked up to Chloe with zero plan. His brain immediately glitched.\nThat was the exact second me and Michael walked out of class.\nNah, Terry's officially retired from coaching. Come on, Mir, let's get you a towel before Dean Vance sees you in the fountain."
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "text": "Bro, you've been pacing outside this building for twenty minutes. Just go talk to her. You're overthinking it, bro. Watch how easy it is. No scripts, no math, just normal conversation. Hey Chloe, right? Are those the new studio headphones? My sister's been looking for a pair. For sure, catch you later. See Mir? Ten seconds. Now go say what's up before she heads to the library. Brick weight, Mir? Really? Alright, backup plan. Put this earpiece in. I'll hide behind the pillar and tell you what to say. Just repeat my words. Okay, Maya just walked out. Walk up casual and say, hey Maya, how was bio lecture? Deny everything! Say that was your twin brother! And stop staring at her forehead, bro, blink! Abort! Abort! Just wave and walk away smooth!",
+    "model": "eleven_multilingual_v2",
+    "prompt": "Bro, you've been pacing outside this building for twenty minutes. Just go talk to her.\nYou're overthinking it, bro. Watch how easy it is. No scripts, no math, just normal conversation.\nHey Chloe, right? Are those the new studio headphones? My sister's been looking for a pair.\nFor sure, catch you later. See Mir? Ten seconds. Now go say what's up before she heads to the library.\nBrick weight, Mir? Really? Alright, backup plan. Put this earpiece in.\nI'll hide behind the pillar and tell you what to say. Just repeat my words.\nOkay, Maya just walked out. Walk up casual and say, hey Maya, how was bio lecture?\nDeny everything! Say that was your twin brother! And stop staring at her forehead, bro, blink!\nAbort! Abort! Just wave and walk away smooth!"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "I'm running probability math, Terry! What if she asks what I do for fun and I say soldering circuit boards?! Hello, classmate. The structural brick load of this building is rated for forty pounds per square foot. See! That's why I stick to engineering! Hey Maya, how was bio lecture? That was my twin brother, stop staring at her forehead bro, blink! Abort! Abort! I'm an engineer! Shut up, Urkel! At least I made a splash!",
+    "prompt": "[anxious] I'm running probability math, Terry! What if she asks what I do for fun and I say soldering circuit boards?!\n[robotically] Hello, classmate. The structural brick load of this building is rated for forty pounds per square foot.\n[frustrated] See! That's why I stick to engineering!\n[casual] Hey Maya, how was bio lecture?\n[robotically] That was my twin brother, stop staring at her forehead bro, blink!\n[panicked] Abort! Abort! I'm an engineer!\n[defensive] Shut up, Urkel! At least I made a splash!"
+  },
+  {
+    "who": "Chloe",
+    "file": "adam/Chloe.mp3",
+    "target_hz": 253,
+    "maximum_pitch": 1.92,
+    "tempo": 1.13,
+    "model": "eleven_v3",
+    "text": "Oh hey Terry! Yeah, the battery lasts forever. We should study in the library sometime! Cool story, bro. I actually gotta go... literally anywhere else.",
+    "prompt": "[friendly] Oh hey Terry! Yeah, the battery lasts forever. We should study in the library sometime!\n[awkward] Cool story, bro. I actually gotta go... literally anywhere else."
+  },
+  {
+    "who": "Maya",
+    "file": "adam/Maya.mp3",
+    "target_hz": 270,
+    "maximum_pitch": 2,
+    "tempo": 1.19,
+    "model": "eleven_v3",
+    "text": "Wait a second... aren't you the guy whose neck exploded at Java Junction and called me Urkel?! Did you just say blink out loud?! Why are you even weirder today?!",
+    "prompt": "[skeptical] Wait a second... aren't you the guy whose neck exploded at Java Junction and called me Urkel?!\n[confused] Did you just say blink out loud?! Why are you even weirder today?!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Bro, the campus handbook doesn't even have a rule for whatever you just did. Negative one thousand aura. Stop calling me Urkel, bro!",
+    "prompt": "[dryly] Bro, the campus handbook doesn't even have a rule for whatever you just did. Negative one thousand aura.\n[angry] Stop calling me Urkel, bro!"
+  }
+]
+

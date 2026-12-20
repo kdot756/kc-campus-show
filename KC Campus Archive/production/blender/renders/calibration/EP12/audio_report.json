@@ -1,0 +1,55 @@
+{
+  "media": "production/blender/renders/calibration/EP12/EP12-packed-mix.wav",
+  "measured": {
+    "integrated_lufs": -17.38,
+    "true_peak_dbtp": -5.2,
+    "lra_lu": 1.3
+  },
+  "thresholds": {
+    "contrast_min": 0.15,
+    "saturation_min": 0.22,
+    "near_white_max": 0.45,
+    "mean_luma_min": 0.3,
+    "dialogue_hold_max": 75,
+    "hook_hold_max": 60,
+    "hook_rotation_min": 10.0,
+    "hook_poses_min": 3,
+    "stakes_cap_height_min": 86.0,
+    "lra_min": 1.05,
+    "duck_min": 6.0,
+    "impact_min": 3.0
+  },
+  "music_ducking": [],
+  "impacts": [
+    {
+      "beat": "desk_slam",
+      "time": 38.43333333333333,
+      "preceding_second_lufs": -15.643441158421146,
+      "peak_delta_lu": 0.4434411584211464
+    },
+    {
+      "beat": "dome_slam",
+      "time": 24.4,
+      "preceding_second_lufs": -17.72464525007802,
+      "peak_delta_lu": 0.5246452500780201
+    },
+    {
+      "beat": "receiver_hit",
+      "time": 64.73333333333333,
+      "preceding_second_lufs": -17.612463790276,
+      "peak_delta_lu": -1.9875362097240021
+    }
+  ],
+  "evidence_note": "Stem attenuation verifies the isolated music. It is not inferred from speech in the final mix.",
+  "issues": [
+    "Integrated loudness outside -14 +/-0.5 LUFS",
+    "Missing audio_qa.music_reference",
+    "Missing audio_qa.music_ducked",
+    "Missing audio_qa.biggest_reveal_beat",
+    "Missing audio_qa.hush",
+    "Impact below threshold desk_slam",
+    "Impact below threshold dome_slam",
+    "Impact below threshold receiver_hit"
+  ],
+  "passed": false
+}

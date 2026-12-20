@@ -1,0 +1,11 @@
+{
+  "frames": 1973,
+  "unexpected_luminance_changes": [],
+  "reviewed_luminance_changes": [
+    {
+      "frame": 1257,
+      "luma_change": 24.51,
+      "review": "Mir snaps his arms and head into the paper-volley guard; consecutive native frames 1252\u20131261 visually checked, lighting remains stable."
+    }
+  ]
+}

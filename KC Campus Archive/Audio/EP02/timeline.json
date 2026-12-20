@@ -1,0 +1,148 @@
+{
+ "duration": 64.754,
+ "lines": [
+  {
+   "id": "L01",
+   "file": "L01_KC_VO.wav",
+   "start": 0.3,
+   "end": 2.702
+  },
+  {
+   "id": "L02",
+   "file": "L02_KC_VO.wav",
+   "start": 3.252,
+   "end": 6.47
+  },
+  {
+   "id": "L03",
+   "file": "L03_KC.wav",
+   "start": 6.53,
+   "end": 8.201
+  },
+  {
+   "id": "L04",
+   "file": "L04_Mir.wav",
+   "start": 8.351,
+   "end": 13.946
+  },
+  {
+   "id": "L05",
+   "file": "L05_KC_VO.wav",
+   "start": 14.496,
+   "end": 16.773
+  },
+  {
+   "id": "L06",
+   "file": "L06_Terry.wav",
+   "start": 16.833,
+   "end": 18.62
+  },
+  {
+   "id": "L07",
+   "file": "L07_Mir.wav",
+   "start": 18.68,
+   "end": 20.371
+  },
+  {
+   "id": "L08",
+   "file": "L08_KC_VO.wav",
+   "start": 21.721,
+   "end": 24.489
+  },
+  {
+   "id": "L09",
+   "file": "L09_Terry.wav",
+   "start": 24.549,
+   "end": 26.797
+  },
+  {
+   "id": "L10",
+   "file": "L10_Mir.wav",
+   "start": 26.857,
+   "end": 31.552
+  },
+  {
+   "id": "L11",
+   "file": "L11_Wayne.wav",
+   "start": 31.672,
+   "end": 35.182
+  },
+  {
+   "id": "L12",
+   "file": "L12_KC.wav",
+   "start": 35.242,
+   "end": 36.401
+  },
+  {
+   "id": "L13",
+   "file": "L13_Wayne.wav",
+   "start": 36.461,
+   "end": 38.02
+  },
+  {
+   "id": "L14",
+   "file": "L14_KC.wav",
+   "start": 38.22,
+   "end": 40.155
+  },
+  {
+   "id": "L15",
+   "file": "L15_Terry.wav",
+   "start": 40.215,
+   "end": 42.424
+  },
+  {
+   "id": "L16",
+   "file": "L16_KC_VO.wav",
+   "start": 42.484,
+   "end": 45.445
+  },
+  {
+   "id": "L17",
+   "file": "L17_MrM.wav",
+   "start": 45.595,
+   "end": 49.233
+  },
+  {
+   "id": "L18",
+   "file": "L18_MrM.wav",
+   "start": 49.293,
+   "end": 53.622
+  },
+  {
+   "id": "L19",
+   "file": "L19_Mir.wav",
+   "start": 53.772,
+   "end": 56.224
+  },
+  {
+   "id": "L20",
+   "file": "L20_KC.wav",
+   "start": 56.284,
+   "end": 57.137
+  },
+  {
+   "id": "L21",
+   "file": "L21_KC_VO.wav",
+   "start": 58.537,
+   "end": 61.312
+  },
+  {
+   "id": "L22",
+   "file": "L22_Terry.wav",
+   "start": 61.612,
+   "end": 62.676
+  },
+  {
+   "id": "L23",
+   "file": "L23_KC.wav",
+   "start": 62.976,
+   "end": 63.694
+  }
+ ],
+ "beats": {
+  "ding": 20.471,
+  "smash": 57.587,
+  "slam": 13.596
+ }
+}

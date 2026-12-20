@@ -1,0 +1,16 @@
+{
+  "frames": 2122,
+  "unexpected_changes": [],
+  "reviewed_changes": [
+    {
+      "frame": 2074,
+      "luma_change": 27.58,
+      "review": "Reviewed consecutive native frames 2072-2076: continuous camera tracking across patterned pavement; no occlusion, blank image, clipping or corrupt frame."
+    },
+    {
+      "frame": 2075,
+      "luma_change": 26.04,
+      "review": "Reviewed consecutive native frames 2072-2076: continuous camera tracking across patterned pavement; no occlusion, blank image, clipping or corrupt frame."
+    }
+  ]
+}

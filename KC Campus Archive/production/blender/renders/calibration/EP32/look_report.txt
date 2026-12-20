@@ -1,0 +1,1052 @@
+{
+  "samples": [
+    {
+      "f0": 1,
+      "f1": 60,
+      "camera": "CAM_WIDE_01 \u00b7 L01 1",
+      "frame": 30,
+      "metrics": {
+        "contrast": 0.2097989211244544,
+        "saturation": 0.17503714956301752,
+        "near_white": 0.3884471450617284,
+        "mean_luma": 0.7465091950356703
+      }
+    },
+    {
+      "f0": 60,
+      "f1": 118,
+      "camera": "CAM_TRACK_02 \u00b7 L01 2",
+      "frame": 88,
+      "metrics": {
+        "contrast": 0.2103784296206385,
+        "saturation": 0.18163148977135837,
+        "near_white": 0.3900651041666667,
+        "mean_luma": 0.7432407185625358
+      }
+    },
+    {
+      "f0": 118,
+      "f1": 177,
+      "camera": "CAM_WIDE_03 \u00b7 L01 3",
+      "frame": 147,
+      "metrics": {
+        "contrast": 0.2099453314543333,
+        "saturation": 0.17870151742888432,
+        "near_white": 0.38865065586419756,
+        "mean_luma": 0.7451789965224471
+      }
+    },
+    {
+      "f0": 177,
+      "f1": 247,
+      "camera": "CAM_ECU_04 \u00b7 L02 1",
+      "frame": 211,
+      "metrics": {
+        "contrast": 0.2293082346184536,
+        "saturation": 0.21417747904541776,
+        "near_white": 0.34673755787037036,
+        "mean_luma": 0.6614518974043685
+      }
+    },
+    {
+      "f0": 247,
+      "f1": 316,
+      "camera": "CAM_TRACK_05 \u00b7 L02 2",
+      "frame": 281,
+      "metrics": {
+        "contrast": 0.2541483423456468,
+        "saturation": 0.17172094152021938,
+        "near_white": 0.5279079861111111,
+        "mean_luma": 0.7314915444165623
+      }
+    },
+    {
+      "f0": 316,
+      "f1": 391,
+      "camera": "CAM_ECU_06 \u00b7 L03 1",
+      "frame": 353,
+      "metrics": {
+        "contrast": 0.24603726702144502,
+        "saturation": 0.2872578159064092,
+        "near_white": 0.32669077932098767,
+        "mean_luma": 0.6688477989995929
+      }
+    },
+    {
+      "f0": 391,
+      "f1": 466,
+      "camera": "CAM_TRACK_07 \u00b7 L03 2",
+      "frame": 428,
+      "metrics": {
+        "contrast": 0.2598746506536744,
+        "saturation": 0.21155562876776135,
+        "near_white": 0.46128279320987653,
+        "mean_luma": 0.7114191077673973
+      }
+    },
+    {
+      "f0": 466,
+      "f1": 524,
+      "camera": "CAM_ECU_08 \u00b7 L04 1",
+      "frame": 494,
+      "metrics": {
+        "contrast": 0.2512254951964361,
+        "saturation": 0.30909765018543006,
+        "near_white": 0.34826195987654324,
+        "mean_luma": 0.6354813228067109
+      }
+    },
+    {
+      "f0": 524,
+      "f1": 581,
+      "camera": "CAM_TRACK_09 \u00b7 L04 2",
+      "frame": 552,
+      "metrics": {
+        "contrast": 0.26232967677542424,
+        "saturation": 0.18505960657640205,
+        "near_white": 0.5298789544753086,
+        "mean_luma": 0.7110826301032811
+      }
+    },
+    {
+      "f0": 581,
+      "f1": 646,
+      "camera": "CAM_ECU_10 \u00b7 L05 1",
+      "frame": 613,
+      "metrics": {
+        "contrast": 0.2462603278016524,
+        "saturation": 0.29320213925606997,
+        "near_white": 0.32015239197530865,
+        "mean_luma": 0.6621958279889774
+      }
+    },
+    {
+      "f0": 646,
+      "f1": 711,
+      "camera": "CAM_TRACK_11 \u00b7 L05 2",
+      "frame": 678,
+      "metrics": {
+        "contrast": 0.238022203753457,
+        "saturation": 0.38530058083122976,
+        "near_white": 0.1310252700617284,
+        "mean_luma": 0.5138959582437167
+      }
+    },
+    {
+      "f0": 711,
+      "f1": 757,
+      "camera": "CAM_ECU_12 \u00b7 L06a 1",
+      "frame": 733,
+      "metrics": {
+        "contrast": 0.2661449207609894,
+        "saturation": 0.2592213523382894,
+        "near_white": 0.39698206018518517,
+        "mean_luma": 0.6688500689935509
+      }
+    },
+    {
+      "f0": 757,
+      "f1": 803,
+      "camera": "CAM_TRACK_13 \u00b7 L06a 2",
+      "frame": 779,
+      "metrics": {
+        "contrast": 0.2329281050074288,
+        "saturation": 0.19563136843644346,
+        "near_white": 0.601901523919753,
+        "mean_luma": 0.7736520775489863
+      }
+    },
+    {
+      "f0": 803,
+      "f1": 878,
+      "camera": "CAM_ECU_14 \u00b7 L06b 1",
+      "frame": 840,
+      "metrics": {
+        "contrast": 0.2644249847427701,
+        "saturation": 0.26366956700631167,
+        "near_white": 0.19294608410493827,
+        "mean_luma": 0.5197947867328551
+      }
+    },
+    {
+      "f0": 878,
+      "f1": 941,
+      "camera": "CAM_OTS_15 \u00b7 L07 1",
+      "frame": 909,
+      "metrics": {
+        "contrast": 0.2572352360847059,
+        "saturation": 0.21327268978704714,
+        "near_white": 0.47281201774691356,
+        "mean_luma": 0.7155776127738781
+      }
+    },
+    {
+      "f0": 941,
+      "f1": 997,
+      "camera": "CAM_WIDE_16 \u00b7 L08 1",
+      "frame": 968,
+      "metrics": {
+        "contrast": 0.21471658894545087,
+        "saturation": 0.16578642611162733,
+        "near_white": 0.3965653935185185,
+        "mean_luma": 0.7425428552489588
+      }
+    },
+    {
+      "f0": 997,
+      "f1": 1054,
+      "camera": "CAM_TRACK_17 \u00b7 L08 2",
+      "frame": 1025,
+      "metrics": {
+        "contrast": 0.21331989764808446,
+        "saturation": 0.181855488606015,
+        "near_white": 0.3907103587962963,
+        "mean_luma": 0.7421278560937026
+      }
+    },
+    {
+      "f0": 1054,
+      "f1": 1100,
+      "camera": "CAM_WIDE_18 \u00b7 L09 1",
+      "frame": 1076,
+      "metrics": {
+        "contrast": 0.20742972042927893,
+        "saturation": 0.157378210946652,
+        "near_white": 0.41583140432098764,
+        "mean_luma": 0.7575738255524714
+      }
+    },
+    {
+      "f0": 1100,
+      "f1": 1147,
+      "camera": "CAM_TRACK_19 \u00b7 L09 2",
+      "frame": 1123,
+      "metrics": {
+        "contrast": 0.20449209301747626,
+        "saturation": 0.13390326785237183,
+        "near_white": 0.4519434799382716,
+        "mean_luma": 0.7739927654288966
+      }
+    },
+    {
+      "f0": 1147,
+      "f1": 1203,
+      "camera": "CAM_ECU_20 \u00b7 L10 1",
+      "frame": 1174,
+      "metrics": {
+        "contrast": 0.29616138309244366,
+        "saturation": 0.2535952804999102,
+        "near_white": 0.36745515046296295,
+        "mean_luma": 0.588165143532579
+      }
+    },
+    {
+      "f0": 1203,
+      "f1": 1260,
+      "camera": "CAM_TRACK_21 \u00b7 L10 2",
+      "frame": 1231,
+      "metrics": {
+        "contrast": 0.28157197589024563,
+        "saturation": 0.21240746528102453,
+        "near_white": 0.5097694830246914,
+        "mean_luma": 0.6860280233119168
+      }
+    },
+    {
+      "f0": 1260,
+      "f1": 1316,
+      "camera": "CAM_ECU_22 \u00b7 L10 3",
+      "frame": 1287,
+      "metrics": {
+        "contrast": 0.30054142223378527,
+        "saturation": 0.2566568924727457,
+        "near_white": 0.3640065586419753,
+        "mean_luma": 0.5803258909450703
+      }
+    },
+    {
+      "f0": 1316,
+      "f1": 1380,
+      "camera": "CAM_OTS_23 \u00b7 L11 1",
+      "frame": 1347,
+      "metrics": {
+        "contrast": 0.2709655649096871,
+        "saturation": 0.2745233080788194,
+        "near_white": 0.21595823688271604,
+        "mean_luma": 0.544698730917573
+      }
+    },
+    {
+      "f0": 1380,
+      "f1": 1443,
+      "camera": "CAM_TRACK_24 \u00b7 L11 2",
+      "frame": 1411,
+      "metrics": {
+        "contrast": 0.2638723754777502,
+        "saturation": 0.28418328401218457,
+        "near_white": 0.1967264660493827,
+        "mean_luma": 0.5303992456031091
+      }
+    },
+    {
+      "f0": 1443,
+      "f1": 1510,
+      "camera": "CAM_WIDE_25 \u00b7 L12 1",
+      "frame": 1476,
+      "metrics": {
+        "contrast": 0.26667507253210215,
+        "saturation": 0.2501344772879204,
+        "near_white": 0.36246190200617284,
+        "mean_luma": 0.5983060290855756
+      }
+    },
+    {
+      "f0": 1510,
+      "f1": 1577,
+      "camera": "CAM_TRACK_26 \u00b7 L12 2",
+      "frame": 1543,
+      "metrics": {
+        "contrast": 0.25300749463280653,
+        "saturation": 0.22364827013900038,
+        "near_white": 0.3666628086419753,
+        "mean_luma": 0.6128463657996989
+      }
+    }
+  ],
+  "effective_camera_ranges": [
+    {
+      "f0": 1,
+      "f1": 177,
+      "moving": false
+    },
+    {
+      "f0": 177,
+      "f1": 247,
+      "moving": false
+    },
+    {
+      "f0": 247,
+      "f1": 316,
+      "moving": false
+    },
+    {
+      "f0": 316,
+      "f1": 391,
+      "moving": false
+    },
+    {
+      "f0": 391,
+      "f1": 466,
+      "moving": false
+    },
+    {
+      "f0": 466,
+      "f1": 524,
+      "moving": false
+    },
+    {
+      "f0": 524,
+      "f1": 581,
+      "moving": false
+    },
+    {
+      "f0": 581,
+      "f1": 646,
+      "moving": false
+    },
+    {
+      "f0": 646,
+      "f1": 711,
+      "moving": false
+    },
+    {
+      "f0": 711,
+      "f1": 757,
+      "moving": false
+    },
+    {
+      "f0": 757,
+      "f1": 803,
+      "moving": false
+    },
+    {
+      "f0": 803,
+      "f1": 878,
+      "moving": false
+    },
+    {
+      "f0": 878,
+      "f1": 941,
+      "moving": false
+    },
+    {
+      "f0": 941,
+      "f1": 1147,
+      "moving": false
+    },
+    {
+      "f0": 1147,
+      "f1": 1203,
+      "moving": false
+    },
+    {
+      "f0": 1203,
+      "f1": 1260,
+      "moving": false
+    },
+    {
+      "f0": 1260,
+      "f1": 1316,
+      "moving": false
+    },
+    {
+      "f0": 1316,
+      "f1": 1443,
+      "moving": false
+    },
+    {
+      "f0": 1443,
+      "f1": 1510,
+      "moving": false
+    },
+    {
+      "f0": 1510,
+      "f1": 1577,
+      "moving": true
+    }
+  ],
+  "hook": {
+    "frames": 59,
+    "effective_hold_frames": 176,
+    "camera_move_m": 0.09999993834642655,
+    "camera_rotation_deg": 0.5650972484457388,
+    "spectacle_objects": [
+      "MrsClaus_Root"
+    ],
+    "inferred": true,
+    "rotation_degrees": 185.39449106012952,
+    "distinct_poses": 15
+  },
+  "stakes": [
+    {
+      "frame": 1,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_WIDE_01 \u00b7 L01 1",
+      "object": "STAKES_LABEL_0_0",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 60,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_TRACK_02 \u00b7 L01 2",
+      "object": "STAKES_LABEL_1_0",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 118,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_WIDE_03 \u00b7 L01 3",
+      "object": "STAKES_LABEL_2_0",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 177,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_ECU_04 \u00b7 L02 1",
+      "object": "STAKES_LABEL_3_0",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 247,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_TRACK_05 \u00b7 L02 2",
+      "object": "STAKES_LABEL_4_0",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 316,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_ECU_06 \u00b7 L03 1",
+      "object": "STAKES_LABEL_5_0",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 391,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_TRACK_07 \u00b7 L03 2",
+      "object": "STAKES_LABEL_6_0",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 466,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_ECU_08 \u00b7 L04 1",
+      "object": "STAKES_LABEL_7_0",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 524,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_TRACK_09 \u00b7 L04 2",
+      "object": "STAKES_LABEL_8_0",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 581,
+      "text": "WISH BELL  /  RING 1",
+      "camera": "CAM_ECU_10 \u00b7 L05 1",
+      "object": "STAKES_LABEL_9_1",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 646,
+      "text": "WISH BELL  /  RING 1",
+      "camera": "CAM_TRACK_11 \u00b7 L05 2",
+      "object": "STAKES_LABEL_10_1",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 711,
+      "text": "WISH BELL  /  RING 1",
+      "camera": "CAM_ECU_12 \u00b7 L06a 1",
+      "object": "STAKES_LABEL_11_1",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 757,
+      "text": "WISH BELL  /  RING 1",
+      "camera": "CAM_TRACK_13 \u00b7 L06a 2",
+      "object": "STAKES_LABEL_12_1",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 803,
+      "text": "WISH BELL  /  RING 1",
+      "camera": "CAM_ECU_14 \u00b7 L06b 1",
+      "object": "STAKES_LABEL_13_1",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 878,
+      "text": "WISH BELL  /  RING 1",
+      "camera": "CAM_OTS_15 \u00b7 L07 1",
+      "object": "STAKES_LABEL_14_1",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 941,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_WIDE_16 \u00b7 L08 1",
+      "object": "STAKES_LABEL_15_2",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 997,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_TRACK_17 \u00b7 L08 2",
+      "object": "STAKES_LABEL_16_2",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1054,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_WIDE_18 \u00b7 L09 1",
+      "object": "STAKES_LABEL_17_2",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1100,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_TRACK_19 \u00b7 L09 2",
+      "object": "STAKES_LABEL_18_2",
+      "cap_height_px": 32.15400695800781,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1147,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_ECU_20 \u00b7 L10 1",
+      "object": "STAKES_LABEL_19_2",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1203,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_TRACK_21 \u00b7 L10 2",
+      "object": "STAKES_LABEL_20_2",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1260,
+      "text": "BLIZZARD PORTAL OPEN",
+      "camera": "CAM_ECU_22 \u00b7 L10 3",
+      "object": "STAKES_LABEL_21_2",
+      "cap_height_px": 32.153663635253906,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1316,
+      "text": "NORTH POLE EXPRESS",
+      "camera": "CAM_OTS_23 \u00b7 L11 1",
+      "object": "STAKES_LABEL_22_3",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1380,
+      "text": "NORTH POLE EXPRESS",
+      "camera": "CAM_TRACK_24 \u00b7 L11 2",
+      "object": "STAKES_LABEL_23_3",
+      "cap_height_px": 32.15412139892578,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1443,
+      "text": "COOKIE DEBT  $200",
+      "camera": "CAM_WIDE_25 \u00b7 L12 1",
+      "object": "STAKES_LABEL_24_4",
+      "cap_height_px": 32.15423583984375,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    },
+    {
+      "frame": 1510,
+      "text": "COOKIE DEBT  $200",
+      "camera": "CAM_TRACK_26 \u00b7 L12 2",
+      "object": "STAKES_LABEL_25_4",
+      "cap_height_px": 32.15423583984375,
+      "color": [
+        1.0,
+        0.8713670969009399,
+        0.4793201684951782,
+        1.0
+      ],
+      "dark_plate": false,
+      "outline": false,
+      "event": null,
+      "event_frame": null
+    }
+  ],
+  "stakes_states": [
+    [
+      "BLIZZARD PORTAL OPEN"
+    ],
+    [
+      "WISH BELL  /  RING 1"
+    ],
+    [
+      "BLIZZARD PORTAL OPEN"
+    ],
+    [
+      "NORTH POLE EXPRESS"
+    ],
+    [
+      "COOKIE DEBT  $200"
+    ]
+  ],
+  "loop": {
+    "distance": 3.7997961044311523e-07,
+    "rotation_degrees": 0.0,
+    "lens_delta": 0.0
+  },
+  "ecu_count": 8,
+  "thresholds": {
+    "contrast_min": 0.15,
+    "saturation_min": 0.22,
+    "near_white_max": 0.45,
+    "mean_luma_min": 0.3,
+    "dialogue_hold_max": 75,
+    "hook_hold_max": 60,
+    "hook_rotation_min": 10.0,
+    "hook_poses_min": 3,
+    "stakes_cap_height_min": 86.0,
+    "lra_min": 1.05,
+    "duck_min": 6.0,
+    "impact_min": 3.0
+  },
+  "issues": [
+    "CAM_WIDE_01 \u00b7 L01 1: saturation below threshold",
+    "CAM_TRACK_02 \u00b7 L01 2: saturation below threshold",
+    "CAM_WIDE_03 \u00b7 L01 3: saturation below threshold",
+    "CAM_ECU_04 \u00b7 L02 1: saturation below threshold",
+    "CAM_TRACK_05 \u00b7 L02 2: saturation below threshold",
+    "CAM_TRACK_05 \u00b7 L02 2: near-white share above threshold",
+    "CAM_TRACK_07 \u00b7 L03 2: saturation below threshold",
+    "CAM_TRACK_07 \u00b7 L03 2: near-white share above threshold",
+    "CAM_TRACK_09 \u00b7 L04 2: saturation below threshold",
+    "CAM_TRACK_09 \u00b7 L04 2: near-white share above threshold",
+    "CAM_TRACK_13 \u00b7 L06a 2: saturation below threshold",
+    "CAM_TRACK_13 \u00b7 L06a 2: near-white share above threshold",
+    "CAM_OTS_15 \u00b7 L07 1: saturation below threshold",
+    "CAM_OTS_15 \u00b7 L07 1: near-white share above threshold",
+    "CAM_WIDE_16 \u00b7 L08 1: saturation below threshold",
+    "CAM_TRACK_17 \u00b7 L08 2: saturation below threshold",
+    "CAM_WIDE_18 \u00b7 L09 1: saturation below threshold",
+    "CAM_TRACK_19 \u00b7 L09 2: saturation below threshold",
+    "CAM_TRACK_19 \u00b7 L09 2: near-white share above threshold",
+    "CAM_TRACK_21 \u00b7 L10 2: saturation below threshold",
+    "CAM_TRACK_21 \u00b7 L10 2: near-white share above threshold",
+    "Effective hook hold exceeds limit across repeated framings",
+    "Repeated camera/framing CAM_TRACK_02 \u00b7 L01 2",
+    "Repeated camera/framing CAM_WIDE_03 \u00b7 L01 3",
+    "Repeated camera/framing CAM_ECU_06 \u00b7 L03 1",
+    "Repeated camera/framing CAM_TRACK_07 \u00b7 L03 2",
+    "Repeated camera/framing CAM_ECU_08 \u00b7 L04 1",
+    "Repeated camera/framing CAM_TRACK_09 \u00b7 L04 2",
+    "Repeated camera/framing CAM_ECU_10 \u00b7 L05 1",
+    "Repeated camera/framing CAM_ECU_12 \u00b7 L06a 1",
+    "Repeated camera/framing CAM_TRACK_13 \u00b7 L06a 2",
+    "Repeated camera/framing CAM_ECU_14 \u00b7 L06b 1",
+    "Repeated camera/framing CAM_OTS_15 \u00b7 L07 1",
+    "Repeated camera/framing CAM_WIDE_16 \u00b7 L08 1",
+    "Repeated camera/framing CAM_TRACK_17 \u00b7 L08 2",
+    "Repeated camera/framing CAM_WIDE_18 \u00b7 L09 1",
+    "Repeated camera/framing CAM_TRACK_19 \u00b7 L09 2",
+    "Repeated camera/framing CAM_ECU_20 \u00b7 L10 1",
+    "Repeated camera/framing CAM_TRACK_21 \u00b7 L10 2",
+    "Repeated camera/framing CAM_ECU_22 \u00b7 L10 3",
+    "Repeated camera/framing CAM_TRACK_24 \u00b7 L11 2",
+    "Stakes cap height below threshold at 1",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1",
+    "Stakes has no number at 1",
+    "Stakes missing qa_event_beat at 1",
+    "Stakes cap height below threshold at 60",
+    "Stakes needs white/yellow text and verified dark plate/outline at 60",
+    "Stakes has no number at 60",
+    "Stakes missing qa_event_beat at 60",
+    "Stakes cap height below threshold at 118",
+    "Stakes needs white/yellow text and verified dark plate/outline at 118",
+    "Stakes has no number at 118",
+    "Stakes missing qa_event_beat at 118",
+    "Stakes cap height below threshold at 177",
+    "Stakes needs white/yellow text and verified dark plate/outline at 177",
+    "Stakes has no number at 177",
+    "Stakes missing qa_event_beat at 177",
+    "Stakes cap height below threshold at 247",
+    "Stakes needs white/yellow text and verified dark plate/outline at 247",
+    "Stakes has no number at 247",
+    "Stakes missing qa_event_beat at 247",
+    "Stakes cap height below threshold at 316",
+    "Stakes needs white/yellow text and verified dark plate/outline at 316",
+    "Stakes has no number at 316",
+    "Stakes missing qa_event_beat at 316",
+    "Stakes cap height below threshold at 391",
+    "Stakes needs white/yellow text and verified dark plate/outline at 391",
+    "Stakes has no number at 391",
+    "Stakes missing qa_event_beat at 391",
+    "Stakes cap height below threshold at 466",
+    "Stakes needs white/yellow text and verified dark plate/outline at 466",
+    "Stakes has no number at 466",
+    "Stakes missing qa_event_beat at 466",
+    "Stakes cap height below threshold at 524",
+    "Stakes needs white/yellow text and verified dark plate/outline at 524",
+    "Stakes has no number at 524",
+    "Stakes missing qa_event_beat at 524",
+    "Stakes cap height below threshold at 581",
+    "Stakes needs white/yellow text and verified dark plate/outline at 581",
+    "Stakes missing qa_event_beat at 581",
+    "Stakes cap height below threshold at 646",
+    "Stakes needs white/yellow text and verified dark plate/outline at 646",
+    "Stakes missing qa_event_beat at 646",
+    "Stakes cap height below threshold at 711",
+    "Stakes needs white/yellow text and verified dark plate/outline at 711",
+    "Stakes missing qa_event_beat at 711",
+    "Stakes cap height below threshold at 757",
+    "Stakes needs white/yellow text and verified dark plate/outline at 757",
+    "Stakes missing qa_event_beat at 757",
+    "Stakes cap height below threshold at 803",
+    "Stakes needs white/yellow text and verified dark plate/outline at 803",
+    "Stakes missing qa_event_beat at 803",
+    "Stakes cap height below threshold at 878",
+    "Stakes needs white/yellow text and verified dark plate/outline at 878",
+    "Stakes missing qa_event_beat at 878",
+    "Stakes cap height below threshold at 941",
+    "Stakes needs white/yellow text and verified dark plate/outline at 941",
+    "Stakes has no number at 941",
+    "Stakes missing qa_event_beat at 941",
+    "Stakes cap height below threshold at 997",
+    "Stakes needs white/yellow text and verified dark plate/outline at 997",
+    "Stakes has no number at 997",
+    "Stakes missing qa_event_beat at 997",
+    "Stakes cap height below threshold at 1054",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1054",
+    "Stakes has no number at 1054",
+    "Stakes missing qa_event_beat at 1054",
+    "Stakes cap height below threshold at 1100",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1100",
+    "Stakes has no number at 1100",
+    "Stakes missing qa_event_beat at 1100",
+    "Stakes cap height below threshold at 1147",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1147",
+    "Stakes has no number at 1147",
+    "Stakes missing qa_event_beat at 1147",
+    "Stakes cap height below threshold at 1203",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1203",
+    "Stakes has no number at 1203",
+    "Stakes missing qa_event_beat at 1203",
+    "Stakes cap height below threshold at 1260",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1260",
+    "Stakes has no number at 1260",
+    "Stakes missing qa_event_beat at 1260",
+    "Stakes cap height below threshold at 1316",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1316",
+    "Stakes has no number at 1316",
+    "Stakes missing qa_event_beat at 1316",
+    "Stakes cap height below threshold at 1380",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1380",
+    "Stakes has no number at 1380",
+    "Stakes missing qa_event_beat at 1380",
+    "Stakes cap height below threshold at 1443",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1443",
+    "Stakes missing qa_event_beat at 1443",
+    "Stakes cap height below threshold at 1510",
+    "Stakes needs white/yellow text and verified dark plate/outline at 1510",
+    "Stakes missing qa_event_beat at 1510"
+  ],
+  "passed": false
+}
+FAIL: 137 issue(s)

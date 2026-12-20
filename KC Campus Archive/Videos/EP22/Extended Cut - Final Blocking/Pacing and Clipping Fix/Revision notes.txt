@@ -1,0 +1,6 @@
+EP22 pacing and clipping revision
+Original extended-cut files preserved in the parent folder.
+Removed 95 frames of idle gaps, preserving all dialogue and the full six-second rematch.
+Reblocked bodies, furniture clearance, grips, receipt transfers and camera framing.
+Native 1080x1920, 30 fps, original voices, caption style and covers.
+No publishing performed.

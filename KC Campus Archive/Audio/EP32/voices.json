@@ -1,0 +1,186 @@
+[
+  {
+    "speaker": "KC",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_multilingual_v2",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "Uff14IXMQcg6Wq2MvA2S",
+    "session_id": "ECFqoTUUA8RG4RCNS52j",
+    "raw_file": "adam/KC.mp3",
+    "raw_seconds": 19.969160997732427,
+    "raw_sha256": "a06aa9c9b35673d7261eaf1fd82c55dc51fa4661cc796800a0e4f2940f64e3d1",
+    "generation_price": {
+      "credits": 320.9679,
+      "price_cents": 5.83578,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "pitch": 1.45,
+      "tempo": 1.3255
+    },
+    "processed_median_hz": 203.4
+  },
+  {
+    "speaker": "Caldie",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_v3",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "rJuDYV7ubXBVZdCIUZjb",
+    "session_id": "09ugjMRHW36zhxISi3o0",
+    "raw_file": "adam/Caldie.mp3",
+    "raw_seconds": 5.12,
+    "raw_sha256": "6fd84806c35e51297d929889d8d6fc81c2f1f7a108b080513543fb2a6d9bb0a7",
+    "generation_price": {
+      "credits": 92.99069999999999,
+      "price_cents": 1.69074,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "target_hz": 265,
+      "minimum_pitch": 0.9,
+      "maximum_pitch": 2.02,
+      "tempo": 1.1
+    },
+    "processed_median_hz": 263.7
+  },
+  {
+    "speaker": "Wayne",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_multilingual_v2",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "9GLSOYf57vYmcQj5GYEZ",
+    "session_id": "kxXUmDlhlmtiK5cAiPTV",
+    "raw_file": "adam/Wayne.mp3",
+    "raw_seconds": 19.086802721088436,
+    "raw_sha256": "80cd7584da97006a4f24471adcd02b56eacd2dc9b163ecc92d718d8317dea4c8",
+    "generation_price": {
+      "credits": 266.97330000000005,
+      "price_cents": 4.8540600000000005,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "target_hz": 158,
+      "minimum_pitch": 0.85,
+      "tempo": 1.36
+    },
+    "processed_median_hz": 159.5
+  },
+  {
+    "speaker": "Terry",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_multilingual_v2",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "UF42AA4xsmPCdaLRyfOs",
+    "session_id": "9v7EqOFVuGSegyzAUHEt",
+    "raw_file": "adam/Terry.mp3",
+    "raw_seconds": 5.061950113378685,
+    "raw_sha256": "d0b261324e46350737f94f76b1037d32c88941843a4ace60e3a337d96a975141",
+    "generation_price": {
+      "credits": 87.99119999999999,
+      "price_cents": 1.59984,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "target_hz": 260,
+      "maximum_pitch": 2.3,
+      "tempo": 1.25
+    },
+    "processed_median_hz": 243.7
+  },
+  {
+    "speaker": "Mir",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_v3",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "KHGpQa8KDbl267lJwV6K",
+    "session_id": "KtVgxR89CmTjfQXNfxKZ",
+    "raw_file": "adam/Mir.mp3",
+    "raw_seconds": 3.84,
+    "raw_sha256": "f35e6ad054fbcada7613c7e8ece1d8010d2eefc18a92e33181c2df64ad03374a",
+    "generation_price": {
+      "credits": 73.9926,
+      "price_cents": 1.3453199999999998,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "target_hz": 236,
+      "maximum_pitch": 1.87,
+      "tempo": 1.25
+    },
+    "processed_median_hz": 234.1
+  },
+  {
+    "speaker": "Michael",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_v3",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "DJ0duYzKvvW5xCHbdZHB",
+    "session_id": "fZsbt8vwKlCw5gyqW3nS",
+    "raw_file": "adam/Michael.mp3",
+    "raw_seconds": 3.28,
+    "raw_sha256": "e30e81fcc09476e747c4a84479af51ec056c8df034499e81468071258c3f8645",
+    "generation_price": {
+      "credits": 56.994299999999996,
+      "price_cents": 1.03626,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "target_hz": 220,
+      "maximum_pitch": 1.82,
+      "tempo": 1.28
+    },
+    "processed_median_hz": 220.2
+  },
+  {
+    "speaker": "Mrs. Claus",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_v3",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "Yyow6QSfK7DcPaa7ZJW3",
+    "session_id": "viO1iclGIiiFz533MW2E",
+    "raw_file": "adam/MrsClaus.mp3",
+    "raw_seconds": 4.32,
+    "raw_sha256": "029bf203446d092abe2a9d8175cf7474473fd4c1826bc4a238c2cba9df65e206",
+    "generation_price": {
+      "credits": 76.9923,
+      "price_cents": 1.3998599999999999,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "target_hz": 285,
+      "maximum_pitch": 2.1,
+      "tempo": 1.15
+    },
+    "processed_median_hz": 279.1
+  },
+  {
+    "speaker": "Mr. M",
+    "provider": "ElevenLabs",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "model_id": "eleven_multilingual_v2",
+    "flow_id": "8eI29K61Q52qUAZbGAFi",
+    "generation_id": "oFnVsZMhPkLNC7IjJk6W",
+    "session_id": "SpY8oGYquac0cECX6PSu",
+    "raw_file": "adam/MrM.mp3",
+    "raw_seconds": 6.965986394557823,
+    "raw_sha256": "398b4c2fa36b1e66440980ff8376a9fa69199b2735c433348e0a73829360f997",
+    "generation_price": {
+      "credits": 110.9889,
+      "price_cents": 2.01798,
+      "cost_fiat_currency": "usd"
+    },
+    "processing": {
+      "target_hz": 186,
+      "maximum_pitch": 1.72,
+      "tempo": 1.2
+    },
+    "processed_median_hz": 182.5
+  }
+]

@@ -1,0 +1,99 @@
+{
+  "output": "KC-Campus-Show-EP32-Mrs-Claus-Kidnapped-My-Roommate.mp4",
+  "seconds": 52.8,
+  "pictureSeconds": 52.53333333333333,
+  "frames": 1584,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "sourceSize": [
+    1080,
+    1920
+  ],
+  "upscale": false,
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.4406712962962964,
+  "captionFont": "Gill Sans Ultra Bold",
+  "captionColor": "#52E0B4",
+  "spoken_words": 186,
+  "measured_wpm": 212.43654822335026,
+  "creative_checks": {
+    "pacing_report.txt": "PASS",
+    "shots_report.txt": "0 shot(s) need fixing",
+    "clipping_report.txt": "CLEAN: no intersections",
+    "idle_report.txt": "PASS",
+    "look_report.txt": "PASS",
+    "script_lint": "PASS"
+  },
+  "captionSize": 82,
+  "video_encoding": {
+    "codec": "H.264",
+    "pixel_format": "yuv420p",
+    "preset": "fast",
+    "crf": 17,
+    "colorspace": "BT.709"
+  },
+  "audio_encoding": {
+    "codec": "AAC",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bitrate": 192000
+  },
+  "sha256": "969ce54690ddee5a96988909d573516130a2d821bf446eddf18769cdba6a73da",
+  "source_script": "Supplied EP32 dialogue preserved. L06 split by speaker.",
+  "scene_sha256": "999dffb408c5c726d3ea1307d35d2a902cf93ad78de977a0a544cbf548068f9a",
+  "picture_provenance": {
+    "reused_frames": [
+      1,
+      1146
+    ],
+    "reason": "Car keys and the Mr. M throw gesture were added from L10 onward. Earlier cameras, actor animation, materials and visibility are unchanged.",
+    "previous_scene_sha256": "6a3c7179ef945fad41c8608ae3a4c7afe0730eb4a3db6d9177f492a7d9b6a412",
+    "current_scene_sha256": "999dffb408c5c726d3ea1307d35d2a902cf93ad78de977a0a544cbf548068f9a",
+    "comparison": [
+      {
+        "frame": 1,
+        "mean_pixel_difference": 0.0
+      },
+      {
+        "frame": 650,
+        "mean_pixel_difference": 0.0
+      }
+    ],
+    "stale_batch_replaced": [
+      1261,
+      1320
+    ]
+  },
+  "decisions": [
+    "Measured performance cut is shorter than the supplied 72-second estimate.",
+    "Terry retains the established black sleeves and red headband.",
+    "Mrs. Claus uses Adam, target 285 Hz, tempo 1.15.",
+    "Michael target is 220 Hz and Terry target is 260 Hz to separate takes that originally clustered around KC.",
+    "Wayne carries the candy bag in his left hand. His phone switches to a visible pocket copy."
+  ],
+  "review": {
+    "automated": "Script, pacing, captions, shot framing, every-frame collision and idle motion, loop camera, luma, stakes changes, encoding and loudness",
+    "human_visual": "Inspected the poster, loop comparison, 26-shot source contact sheet, longest-caption font probe, both 200-pixel cover previews, 16 decoded MP4 samples and a full-resolution decoded bell-pickup frame.",
+    "listening": "Subjective listening review remains unverified.",
+    "continuous_playback": "Continuous-playback review remains unverified."
+  },
+  "verification": {
+    "source_images": 1576,
+    "source_image_dimensions": [
+      1080,
+      1920
+    ],
+    "source_jpeg_integrity": "PASS",
+    "mp4_full_decode": "PASS",
+    "media_probe": "check/media-probe.json",
+    "delivered_scene_hash": "MATCH",
+    "delivered_captions": "MATCH",
+    "cover_tail": "Eight verified frames",
+    "late_frame_freshness": "PASS"
+  }
+}

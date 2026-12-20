@@ -1,0 +1,12 @@
+[
+  {
+    "pass_index": 0,
+    "contact_frames": 25,
+    "max_correction": 0.3100719153881073
+  },
+  {
+    "pass_index": 1,
+    "contact_frames": 0,
+    "max_correction": 0.0
+  }
+]

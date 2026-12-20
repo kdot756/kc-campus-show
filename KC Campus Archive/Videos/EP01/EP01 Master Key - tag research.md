@@ -1,0 +1,147 @@
+# EP01 Master Key - tag research
+
+Queries: roblox story, dorm door portal, locked out of my dorm, my best friend opened a portal, college roblox story, resident assistant story
+Ranking Shorts read: 24
+
+## Autocomplete
+- door portal
+- door portal effect
+- resident assistant
+- roblox story sus
+- roblox story animation
+- locked myself out of my dorm in the middle of the night
+- locked out of my apartment
+- roblox school story animation
+- roblox school story shorts
+- college roblox rp
+- field trip roblox story
+- roblox story
+- roblox storytime
+- roblox story enemies to lovers
+- roblox story berry avenue
+- roblox story gay
+- roblox story bl
+- roblox story but the main character has a brain
+- roblox story games
+- roblox story asmr
+- roblox story animation full movie
+- roblox story abusive dad
+- roblox story army
+- roblox story all parts
+- roblox story animation gay
+- roblox story aura
+- roblox story asmr slime
+- roblox story appropriate
+- roblox story slime
+- roblox story scary
+- roblox story step brother
+- roblox story shorts
+- roblox story sad
+- roblox story song
+- roblox story singing
+- roblox story sleepover
+- roblox story slime background
+- roblox story movie
+- roblox story mica
+- roblox story mafia
+- roblox story mlm
+- roblox story mode
+- roblox story mafia boss
+- roblox story music
+- roblox story music video
+- roblox story makeup
+- roblox story making out
+- dorm door
+- portal moving portals
+- locked out of my room no key
+- locked out of my bedroom
+- moving out of dorm room
+- locked myself out of my room
+- moving into your dorm room
+- locked out my apartment
+- my best friend is possessed
+- my best friend minecraft
+- college roblox story
+- school roblox story
+- school roblox storytime
+
+## Tags used by ranking Shorts (count)
+- ra (2)
+- pov (2)
+- accessibility (1)
+- ada (1)
+- disabled accessible doors (1)
+- #minecraft (1)
+- #speedrun (1)
+- top 20 countdown (tv program) (1)
+- naked (1)
+- vacation disaster (1)
+- crazy 8 videos (1)
+- mood (1)
+- change (1)
+- exercise (1)
+- cristiano ronaldo (1)
+- spot (1)
+- housekeeping (1)
+- giorgio armani (1)
+- emporio armani (1)
+- armani (1)
+- widescreen (1)
+- cinema (1)
+- video (1)
+- ronaldo (1)
+- cristiano (1)
+- police raid (1)
+- meme (1)
+- smokebomb (1)
+- party (1)
+- helicopter (1)
+- v energy (1)
+- energy drink (1)
+- red bull (1)
+- commercial (1)
+- crime (1)
+- local (1)
+- news (1)
+- iu (1)
+- attack (1)
+- resident assistant (1)
+- the ra (1)
+- emerson college (1)
+- ian boggs (1)
+- ian boggs tiktok (1)
+- ian boggs friends with celebrities (1)
+- ian boggs anime (1)
+- ian boggs how apps were named (1)
+- pov tiktok boys edition (1)
+- pov tiktok (1)
+- pov tiktoks that should be on netflix (1)
+
+## Hashtags (used by, measured reach)
+- #shorts (2, 1.9B)
+- #minecraft (1, 48M)
+- #speedrun (1, 1.2M)
+- #contant (1, 49K)
+- #locked (1, 22K)
+- #2brokegirls (1, 15K)
+- #tv (1, 3.5M)
+- #funny (1, 530M)
+- #sitcom (1, 339K)
+- #wvfris (1, None)
+- #college (1, 3.2M)
+- #collegelife (1, 1.6M)
+- #pov (1, 15M)
+
+## Top videos
+- 20870960 views: FBI open up (ORIGINAL) (RackaRacka)
+- 3404285 views: [Locked Video] (ContANT)
+- 1776518 views: Caroline Can't Hold It | 2 Broke Girls (2 Broke Girls)
+- 1413584 views: How to Use Touch Pad on PlayStation Portal (Tech Tips)
+- 1227599 views: Emporio Armani - Cristiano Ronaldo in "House Keeping" (Armani)
+- 630414 views: Twice Nice  Lake Havasu Flash Uncensored  both directions (ProAviation)
+- 314150 views: I used to be an RA... here's a funny story 😂 (Ian Boggs)
+- 78334 views: NAKED MAN LOCKED OUT OF HOTEL ROOM! (Crazy 8 Videos)
+- 41406 views: In 2001 Lady Accidentally Open a Portal ( Real Video ) (Mysterious World)
+- 3366 views: NAKED MAN LOCKED OUT OF HOTEL ROOM! (Crazy 8 Videos)
+- 2779 views: ironless portal (alicee)
+- 2539 views: 10.5 L-Shaped Magma Portal | Minecraft Speedrunning (ArshinV)

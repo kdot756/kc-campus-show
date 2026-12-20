@@ -1,0 +1,20 @@
+{
+  "output": "KC-Campus-Show-EP07-The-60-Second-Room-Check.mp4",
+  "seconds": 69.967,
+  "frames": 2099,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.3,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.26,
+  "captionFont": "Arial Black",
+  "captionColor": "#67EACE",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "549c3d50e9377a2a52dcbe65098e5419a99c16e8228f8b23b711757bf171e023",
+  "sourceCleanup": "Spatial denoising before captions"
+}

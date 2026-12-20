@@ -1,0 +1,202 @@
+{
+  "fps": 30,
+  "duration": 119.73333333333333,
+  "lines": [
+    {
+      "id": "L01",
+      "file": "L01_KC_VO.wav",
+      "start": 0.085,
+      "end": 5.3944
+    },
+    {
+      "id": "L02",
+      "file": "L02_KC_VO.wav",
+      "start": 6.646,
+      "end": 12.6954
+    },
+    {
+      "id": "L03",
+      "file": "L03_KC.wav",
+      "start": 12.7954,
+      "end": 17.4074
+    },
+    {
+      "id": "L04",
+      "file": "L04_Mir.wav",
+      "start": 17.4874,
+      "end": 22.7638
+    },
+    {
+      "id": "L05",
+      "file": "L05_Michael.wav",
+      "start": 22.8638,
+      "end": 27.6172
+    },
+    {
+      "id": "L06",
+      "file": "L06_Mir.wav",
+      "start": 27.7072,
+      "end": 30.1545
+    },
+    {
+      "id": "L07",
+      "file": "L07_Michael.wav",
+      "start": 30.2745,
+      "end": 32.5497
+    },
+    {
+      "id": "L08",
+      "file": "L08_KC_VO.wav",
+      "start": 32.8234,
+      "end": 36.3034
+    },
+    {
+      "id": "L09",
+      "file": "L09_KC_VO.wav",
+      "start": 37.5053,
+      "end": 41.2915
+    },
+    {
+      "id": "L10",
+      "file": "L10_Maya.wav",
+      "start": 42.0196,
+      "end": 45.7052
+    },
+    {
+      "id": "L11",
+      "file": "L11_KC.wav",
+      "start": 45.7952,
+      "end": 48.1376
+    },
+    {
+      "id": "L12",
+      "file": "L12_Michael.wav",
+      "start": 48.2276,
+      "end": 50.8887
+    },
+    {
+      "id": "L13",
+      "file": "L13_Mir.wav",
+      "start": 50.9887,
+      "end": 53.9719
+    },
+    {
+      "id": "L14",
+      "file": "L14_Terry.wav",
+      "start": 54.0719,
+      "end": 56.8202
+    },
+    {
+      "id": "L15",
+      "file": "L15_KC_VO.wav",
+      "start": 59.5803,
+      "end": 65.1436
+    },
+    {
+      "id": "L16",
+      "file": "L16_Mir.wav",
+      "start": 65.2736,
+      "end": 67.6897
+    },
+    {
+      "id": "L17",
+      "file": "L17_Michael.wav",
+      "start": 67.8197,
+      "end": 70.7436
+    },
+    {
+      "id": "L18",
+      "file": "L18_Wayne.wav",
+      "start": 71.5118,
+      "end": 76.56
+    },
+    {
+      "id": "L19",
+      "file": "L19_KC.wav",
+      "start": 76.66,
+      "end": 79.2701
+    },
+    {
+      "id": "L20",
+      "file": "L20_Wayne.wav",
+      "start": 79.3701,
+      "end": 82.7069
+    },
+    {
+      "id": "L21",
+      "file": "L21_MrM.wav",
+      "start": 83.7048,
+      "end": 88.9256
+    },
+    {
+      "id": "L22",
+      "file": "L22_MrM.wav",
+      "start": 89.0456,
+      "end": 92.1406
+    },
+    {
+      "id": "L23",
+      "file": "L23_KC.wav",
+      "start": 93.0287,
+      "end": 96.5212
+    },
+    {
+      "id": "L24",
+      "file": "L24_KC_VO.wav",
+      "start": 101.2363,
+      "end": 105.7749
+    },
+    {
+      "id": "L25",
+      "file": "L25_DeanVance.wav",
+      "start": 105.9549,
+      "end": 110.4358
+    },
+    {
+      "id": "L26",
+      "file": "L26_KC_VO.wav",
+      "start": 111.9346,
+      "end": 115.2421
+    },
+    {
+      "id": "L27",
+      "file": "L27_Mir.wav",
+      "start": 115.7865,
+      "end": 119.1433
+    }
+  ],
+  "beats": {
+    "freeze": 4.438708,
+    "rewind": 5.4944,
+    "store": 6.596,
+    "reach": 19.175848000000002,
+    "grab": 20.600476,
+    "pop": 28.735066,
+    "chug": 29.346891,
+    "eyes": 32.071908,
+    "toss": 35.503,
+    "bin": 36.4934,
+    "quad": 37.3853,
+    "wave": 43.162136,
+    "terry": 54.0319,
+    "dash": 57.6202,
+    "fountain": 60.915492,
+    "tornado": 68.433719,
+    "wayne": 71.45179999999999,
+    "wayne_out": 83.0569,
+    "mrm": 83.5848,
+    "mrm_out": 92.3606,
+    "release": 96.1021,
+    "thud": 96.88119999999999,
+    "clip": 97.6412,
+    "door_cross": 98.26119999999999,
+    "interior": 98.46119999999999,
+    "landing": 99.54119999999999,
+    "calm": 101.2063,
+    "pickup": 104.504092,
+    "dean": 105.8749,
+    "lecture": 111.4646,
+    "bell": 114.944425,
+    "packet": 117.229924
+  }
+}

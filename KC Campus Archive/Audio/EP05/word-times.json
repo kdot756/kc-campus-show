@@ -1,0 +1,977 @@
+[
+ {
+  "text": "I",
+  "start": 0.16,
+  "end": 0.18
+ },
+ {
+  "text": "fight",
+  "start": 0.3,
+  "end": 0.461
+ },
+ {
+  "text": "a",
+  "start": 0.501,
+  "end": 0.521
+ },
+ {
+  "text": "vending",
+  "start": 0.561,
+  "end": 0.842
+ },
+ {
+  "text": "machine",
+  "start": 0.902,
+  "end": 1.202
+ },
+ {
+  "text": "at",
+  "start": 1.303,
+  "end": 1.363
+ },
+ {
+  "text": "three",
+  "start": 1.423,
+  "end": 1.603
+ },
+ {
+  "text": "AM",
+  "start": 1.724,
+  "end": 1.984
+ },
+ {
+  "text": "Over",
+  "start": 2.365,
+  "end": 2.505
+ },
+ {
+  "text": "a",
+  "start": 2.546,
+  "end": 2.586
+ },
+ {
+  "text": "dollar.",
+  "start": 2.626,
+  "end": 2.886
+ },
+ {
+  "text": "Night",
+  "start": 3.386,
+  "end": 3.527
+ },
+ {
+  "text": "shift.",
+  "start": 3.567,
+  "end": 3.768
+ },
+ {
+  "text": "I'm",
+  "start": 4.008,
+  "end": 4.109
+ },
+ {
+  "text": "starving.",
+  "start": 4.189,
+  "end": 4.57
+ },
+ {
+  "text": "Mir",
+  "start": 4.871,
+  "end": 5.032
+ },
+ {
+  "text": "feeds",
+  "start": 5.092,
+  "end": 5.293
+ },
+ {
+  "text": "the",
+  "start": 5.333,
+  "end": 5.393
+ },
+ {
+  "text": "machine",
+  "start": 5.433,
+  "end": 5.674
+ },
+ {
+  "text": "his",
+  "start": 5.755,
+  "end": 5.835
+ },
+ {
+  "text": "last",
+  "start": 5.875,
+  "end": 6.056
+ },
+ {
+  "text": "dollar.",
+  "start": 6.116,
+  "end": 6.357
+ },
+ {
+  "text": "It",
+  "start": 6.618,
+  "end": 6.658
+ },
+ {
+  "text": "eats",
+  "start": 6.718,
+  "end": 6.878
+ },
+ {
+  "text": "it.",
+  "start": 6.959,
+  "end": 6.999
+ },
+ {
+  "text": "Nah,",
+  "start": 7.81,
+  "end": 8.072
+ },
+ {
+  "text": "bro.",
+  "start": 8.153,
+  "end": 8.334
+ },
+ {
+  "text": "Run",
+  "start": 8.475,
+  "end": 8.596
+ },
+ {
+  "text": "me",
+  "start": 8.657,
+  "end": 8.717
+ },
+ {
+  "text": "my",
+  "start": 8.778,
+  "end": 8.879
+ },
+ {
+  "text": "dollar.",
+  "start": 8.959,
+  "end": 9.282
+ },
+ {
+  "text": "I",
+  "start": 9.564,
+  "end": 9.584
+ },
+ {
+  "text": "got",
+  "start": 9.665,
+  "end": 9.746
+ },
+ {
+  "text": "a",
+  "start": 9.786,
+  "end": 9.806
+ },
+ {
+  "text": "paperclip",
+  "start": 9.847,
+  "end": 10.23
+ },
+ {
+  "text": "right",
+  "start": 10.29,
+  "end": 10.431
+ },
+ {
+  "text": "here.",
+  "start": 10.472,
+  "end": 10.734
+ },
+ {
+  "text": "Mir,",
+  "start": 10.994,
+  "end": 11.235
+ },
+ {
+  "text": "you",
+  "start": 11.576,
+  "end": 11.656
+ },
+ {
+  "text": "mess",
+  "start": 11.737,
+  "end": 11.857
+ },
+ {
+  "text": "with",
+  "start": 11.877,
+  "end": 11.978
+ },
+ {
+  "text": "that",
+  "start": 11.998,
+  "end": 12.098
+ },
+ {
+  "text": "machine,",
+  "start": 12.158,
+  "end": 12.439
+ },
+ {
+  "text": "that's",
+  "start": 12.479,
+  "end": 12.62
+ },
+ {
+  "text": "coming",
+  "start": 12.66,
+  "end": 12.84
+ },
+ {
+  "text": "outta",
+  "start": 12.881,
+  "end": 13.001
+ },
+ {
+  "text": "your",
+  "start": 13.021,
+  "end": 13.121
+ },
+ {
+  "text": "paycheck.",
+  "start": 13.162,
+  "end": 13.563
+ },
+ {
+  "text": "Relax,",
+  "start": 14.163,
+  "end": 14.446
+ },
+ {
+  "text": "Urkel.",
+  "start": 14.548,
+  "end": 14.709
+ },
+ {
+  "text": "Watch",
+  "start": 14.79,
+  "end": 14.952
+ },
+ {
+  "text": "this.",
+  "start": 15.012,
+  "end": 15.215
+ },
+ {
+  "text": "Stop",
+  "start": 15.636,
+  "end": 15.838
+ },
+ {
+  "text": "calling",
+  "start": 15.898,
+  "end": 16.139
+ },
+ {
+  "text": "me",
+  "start": 16.179,
+  "end": 16.24
+ },
+ {
+  "text": "Urkel,",
+  "start": 16.36,
+  "end": 16.602
+ },
+ {
+  "text": "bro!",
+  "start": 16.642,
+  "end": 16.823
+ },
+ {
+  "text": "My",
+  "start": 17.245,
+  "end": 17.326
+ },
+ {
+  "text": "name",
+  "start": 17.386,
+  "end": 17.507
+ },
+ {
+  "text": "is",
+  "start": 17.547,
+  "end": 17.607
+ },
+ {
+  "text": "Michael!",
+  "start": 17.668,
+  "end": 18.01
+ },
+ {
+  "text": "The",
+  "start": 19.03,
+  "end": 19.091
+ },
+ {
+  "text": "slot",
+  "start": 19.151,
+  "end": 19.394
+ },
+ {
+  "text": "sparks.",
+  "start": 19.535,
+  "end": 19.879
+ },
+ {
+  "text": "Then",
+  "start": 20.202,
+  "end": 20.303
+ },
+ {
+  "text": "the",
+  "start": 20.364,
+  "end": 20.424
+ },
+ {
+  "text": "whole",
+  "start": 20.465,
+  "end": 20.626
+ },
+ {
+  "text": "machine",
+  "start": 20.667,
+  "end": 20.949
+ },
+ {
+  "text": "stands",
+  "start": 21.01,
+  "end": 21.273
+ },
+ {
+  "text": "up.",
+  "start": 21.353,
+  "end": 21.394
+ },
+ {
+  "text": "Mir!",
+  "start": 23.166,
+  "end": 23.408
+ },
+ {
+  "text": "Why",
+  "start": 23.712,
+  "end": 23.813
+ },
+ {
+  "text": "the",
+  "start": 23.853,
+  "end": 23.934
+ },
+ {
+  "text": "snack",
+  "start": 23.955,
+  "end": 24.137
+ },
+ {
+  "text": "machine",
+  "start": 24.177,
+  "end": 24.4
+ },
+ {
+  "text": "got",
+  "start": 24.46,
+  "end": 24.582
+ },
+ {
+  "text": "shoulders?!",
+  "start": 24.642,
+  "end": 24.966
+ },
+ {
+  "text": "Ayy,",
+  "start": 25.318,
+  "end": 25.439
+ },
+ {
+  "text": "my",
+  "start": 25.539,
+  "end": 25.6
+ },
+ {
+  "text": "bad!",
+  "start": 25.68,
+  "end": 25.861
+ },
+ {
+  "text": "I",
+  "start": 25.881,
+  "end": 25.922
+ },
+ {
+  "text": "think",
+  "start": 25.962,
+  "end": 26.063
+ },
+ {
+  "text": "I",
+  "start": 26.103,
+  "end": 26.123
+ },
+ {
+  "text": "woke",
+  "start": 26.183,
+  "end": 26.324
+ },
+ {
+  "text": "it",
+  "start": 26.364,
+  "end": 26.425
+ },
+ {
+  "text": "up.",
+  "start": 26.505,
+  "end": 26.586
+ },
+ {
+  "text": "It",
+  "start": 26.976,
+  "end": 27.016
+ },
+ {
+  "text": "loads",
+  "start": 27.077,
+  "end": 27.277
+ },
+ {
+  "text": "a",
+  "start": 27.317,
+  "end": 27.337
+ },
+ {
+  "text": "can.",
+  "start": 27.358,
+  "end": 27.578
+ },
+ {
+  "text": "Then",
+  "start": 27.879,
+  "end": 27.98
+ },
+ {
+  "text": "it",
+  "start": 28.04,
+  "end": 28.08
+ },
+ {
+  "text": "starts",
+  "start": 28.14,
+  "end": 28.361
+ },
+ {
+  "text": "shooting",
+  "start": 28.381,
+  "end": 28.602
+ },
+ {
+  "text": "root",
+  "start": 28.642,
+  "end": 28.762
+ },
+ {
+  "text": "beer",
+  "start": 28.802,
+  "end": 28.963
+ },
+ {
+  "text": "down",
+  "start": 29.023,
+  "end": 29.144
+ },
+ {
+  "text": "the",
+  "start": 29.204,
+  "end": 29.264
+ },
+ {
+  "text": "hall.",
+  "start": 29.304,
+  "end": 29.485
+ },
+ {
+  "text": "Gang,",
+  "start": 30.865,
+  "end": 31.086
+ },
+ {
+  "text": "that's",
+  "start": 31.327,
+  "end": 31.488
+ },
+ {
+  "text": "the",
+  "start": 31.508,
+  "end": 31.568
+ },
+ {
+  "text": "Hungry",
+  "start": 31.609,
+  "end": 31.79
+ },
+ {
+  "text": "Beast",
+  "start": 31.81,
+  "end": 31.97
+ },
+ {
+  "text": "of",
+  "start": 32.011,
+  "end": 32.051
+ },
+ {
+  "text": "ninety-one.",
+  "start": 32.131,
+  "end": 32.573
+ },
+ {
+  "text": "Look",
+  "start": 33.116,
+  "end": 33.216
+ },
+ {
+  "text": "at",
+  "start": 33.236,
+  "end": 33.276
+ },
+ {
+  "text": "that",
+  "start": 33.317,
+  "end": 33.417
+ },
+ {
+  "text": "honey",
+  "start": 33.457,
+  "end": 33.598
+ },
+ {
+  "text": "bun,",
+  "start": 33.638,
+  "end": 33.779
+ },
+ {
+  "text": "gang.",
+  "start": 33.859,
+  "end": 34.08
+ },
+ {
+  "text": "I",
+  "start": 34.362,
+  "end": 34.382
+ },
+ {
+  "text": "saw",
+  "start": 34.462,
+  "end": 34.562
+ },
+ {
+  "text": "it",
+  "start": 34.643,
+  "end": 34.683
+ },
+ {
+  "text": "my",
+  "start": 34.723,
+  "end": 34.763
+ },
+ {
+  "text": "freshman",
+  "start": 34.844,
+  "end": 35.125
+ },
+ {
+  "text": "year.",
+  "start": 35.185,
+  "end": 35.346
+ },
+ {
+  "text": "Wayne,",
+  "start": 35.607,
+  "end": 35.809
+ },
+ {
+  "text": "wrap",
+  "start": 35.869,
+  "end": 35.97
+ },
+ {
+  "text": "it",
+  "start": 36.051,
+  "end": 36.091
+ },
+ {
+  "text": "up!",
+  "start": 36.132,
+  "end": 36.172
+ },
+ {
+  "text": "I'm",
+  "start": 36.253,
+  "end": 36.333
+ },
+ {
+  "text": "ducking",
+  "start": 36.394,
+  "end": 36.616
+ },
+ {
+  "text": "root",
+  "start": 36.656,
+  "end": 36.777
+ },
+ {
+  "text": "beer!",
+  "start": 36.818,
+  "end": 36.999
+ },
+ {
+  "text": "Respect",
+  "start": 37.621,
+  "end": 37.886
+ },
+ {
+  "text": "the",
+  "start": 37.927,
+  "end": 37.988
+ },
+ {
+  "text": "hustle,",
+  "start": 38.028,
+  "end": 38.272
+ },
+ {
+  "text": "gang!",
+  "start": 38.313,
+  "end": 38.537
+ },
+ {
+  "text": "Dean",
+  "start": 39.519,
+  "end": 39.66
+ },
+ {
+  "text": "Vance",
+  "start": 39.74,
+  "end": 39.941
+ },
+ {
+  "text": "is",
+  "start": 39.982,
+  "end": 40.062
+ },
+ {
+  "text": "doing",
+  "start": 40.082,
+  "end": 40.264
+ },
+ {
+  "text": "rounds.",
+  "start": 40.304,
+  "end": 40.545
+ },
+ {
+  "text": "I'm",
+  "start": 40.767,
+  "end": 40.847
+ },
+ {
+  "text": "finna",
+  "start": 40.888,
+  "end": 41.049
+ },
+ {
+  "text": "lose",
+  "start": 41.069,
+  "end": 41.21
+ },
+ {
+  "text": "my",
+  "start": 41.27,
+  "end": 41.33
+ },
+ {
+  "text": "free",
+  "start": 41.411,
+  "end": 41.552
+ },
+ {
+  "text": "room",
+  "start": 41.592,
+  "end": 41.733
+ },
+ {
+  "text": "over",
+  "start": 41.793,
+  "end": 41.914
+ },
+ {
+  "text": "a",
+  "start": 41.974,
+  "end": 41.995
+ },
+ {
+  "text": "dollar.",
+  "start": 42.055,
+  "end": 42.317
+ },
+ {
+  "text": "Hold",
+  "start": 42.778,
+  "end": 42.919
+ },
+ {
+  "text": "up.",
+  "start": 43.021,
+  "end": 43.061
+ },
+ {
+  "text": "I",
+  "start": 43.365,
+  "end": 43.385
+ },
+ {
+  "text": "can",
+  "start": 43.426,
+  "end": 43.507
+ },
+ {
+  "text": "reset",
+  "start": 43.567,
+  "end": 43.851
+ },
+ {
+  "text": "it",
+  "start": 43.871,
+  "end": 43.912
+ },
+ {
+  "text": "with",
+  "start": 43.952,
+  "end": 44.033
+ },
+ {
+  "text": "my",
+  "start": 44.094,
+  "end": 44.155
+ },
+ {
+  "text": "phone!",
+  "start": 44.215,
+  "end": 44.6
+ },
+ {
+  "text": "Nah.",
+  "start": 45.502,
+  "end": 45.665
+ },
+ {
+  "text": "Hostile",
+  "start": 46.072,
+  "end": 46.377
+ },
+ {
+  "text": "takeover.",
+  "start": 46.418,
+  "end": 46.825
+ },
+ {
+  "text": "I",
+  "start": 50.246,
+  "end": 50.266
+ },
+ {
+  "text": "get",
+  "start": 50.326,
+  "end": 50.447
+ },
+ {
+  "text": "behind",
+  "start": 50.487,
+  "end": 50.728
+ },
+ {
+  "text": "it,",
+  "start": 50.808,
+  "end": 50.848
+ },
+ {
+  "text": "grab",
+  "start": 50.888,
+  "end": 51.069
+ },
+ {
+  "text": "the",
+  "start": 51.129,
+  "end": 51.189
+ },
+ {
+  "text": "cord,",
+  "start": 51.209,
+  "end": 51.41
+ },
+ {
+  "text": "and",
+  "start": 51.47,
+  "end": 51.53
+ },
+ {
+  "text": "yank",
+  "start": 51.59,
+  "end": 51.751
+ },
+ {
+  "text": "it",
+  "start": 51.791,
+  "end": 51.851
+ },
+ {
+  "text": "out",
+  "start": 51.891,
+  "end": 51.971
+ },
+ {
+  "text": "the",
+  "start": 52.032,
+  "end": 52.092
+ },
+ {
+  "text": "wall.",
+  "start": 52.112,
+  "end": 52.332
+ },
+ {
+  "text": "Why",
+  "start": 56.085,
+  "end": 56.266
+ },
+ {
+  "text": "is",
+  "start": 56.408,
+  "end": 56.468
+ },
+ {
+  "text": "there",
+  "start": 56.509,
+  "end": 56.65
+ },
+ {
+  "text": "root",
+  "start": 56.731,
+  "end": 56.913
+ },
+ {
+  "text": "beer",
+  "start": 56.973,
+  "end": 57.155
+ },
+ {
+  "text": "on",
+  "start": 57.256,
+  "end": 57.297
+ },
+ {
+  "text": "my",
+  "start": 57.378,
+  "end": 57.479
+ },
+ {
+  "text": "ceiling?!",
+  "start": 57.58,
+  "end": 57.984
+ },
+ {
+  "text": "Machine's",
+  "start": 58.485,
+  "end": 58.809
+ },
+ {
+  "text": "out",
+  "start": 58.87,
+  "end": 58.951
+ },
+ {
+  "text": "of",
+  "start": 58.991,
+  "end": 59.032
+ },
+ {
+  "text": "order,",
+  "start": 59.093,
+  "end": 59.255
+ },
+ {
+  "text": "Dean.",
+  "start": 59.275,
+  "end": 59.457
+ },
+ {
+  "text": "Ayy,",
+  "start": 60.781,
+  "end": 60.902
+ },
+ {
+  "text": "my",
+  "start": 60.983,
+  "end": 61.084
+ },
+ {
+  "text": "dollar!",
+  "start": 61.145,
+  "end": 61.468
+ },
+ {
+  "text": "He",
+  "start": 62.969,
+  "end": 63.01
+ },
+ {
+  "text": "puts",
+  "start": 63.05,
+  "end": 63.192
+ },
+ {
+  "text": "it",
+  "start": 63.232,
+  "end": 63.272
+ },
+ {
+  "text": "right",
+  "start": 63.313,
+  "end": 63.434
+ },
+ {
+  "text": "back",
+  "start": 63.475,
+  "end": 63.616
+ },
+ {
+  "text": "in.",
+  "start": 63.737,
+  "end": 63.818
+ },
+ {
+  "text": "I'm",
+  "start": 64.141,
+  "end": 64.222
+ },
+ {
+  "text": "off",
+  "start": 64.283,
+  "end": 64.384
+ },
+ {
+  "text": "the",
+  "start": 64.424,
+  "end": 64.505
+ },
+ {
+  "text": "clock.",
+  "start": 64.525,
+  "end": 64.747
+ }
+]

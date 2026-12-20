@@ -1,0 +1,998 @@
+[
+ {
+  "text": "Never",
+  "start": 0.06,
+  "end": 0.281,
+  "line": "L01"
+ },
+ {
+  "text": "play",
+  "start": 0.341,
+  "end": 0.541,
+  "line": "L01"
+ },
+ {
+  "text": "Smash",
+  "start": 0.621,
+  "end": 0.922,
+  "line": "L01"
+ },
+ {
+  "text": "Bros",
+  "start": 1.002,
+  "end": 1.263,
+  "line": "L01"
+ },
+ {
+  "text": "with",
+  "start": 1.303,
+  "end": 1.423,
+  "line": "L01"
+ },
+ {
+  "text": "Caldie",
+  "start": 1.483,
+  "end": 1.764,
+  "line": "L01"
+ },
+ {
+  "text": "after",
+  "start": 1.844,
+  "end": 2.024,
+  "line": "L01"
+ },
+ {
+  "text": "energy",
+  "start": 2.105,
+  "end": 2.365,
+  "line": "L01"
+ },
+ {
+  "text": "drinks.",
+  "start": 2.425,
+  "end": 2.706,
+  "line": "L01"
+ },
+ {
+  "text": "Unless",
+  "start": 3.147,
+  "end": 3.388,
+  "line": "L01"
+ },
+ {
+  "text": "you",
+  "start": 3.408,
+  "end": 3.488,
+  "line": "L01"
+ },
+ {
+  "text": "want",
+  "start": 3.568,
+  "end": 3.688,
+  "line": "L01"
+ },
+ {
+  "text": "her",
+  "start": 3.728,
+  "end": 3.808,
+  "line": "L01"
+ },
+ {
+  "text": "going",
+  "start": 3.849,
+  "end": 4.069,
+  "line": "L01"
+ },
+ {
+  "text": "full",
+  "start": 4.149,
+  "end": 4.37,
+  "line": "L01"
+ },
+ {
+  "text": "Burna",
+  "start": 4.47,
+  "end": 4.71,
+  "line": "L01"
+ },
+ {
+  "text": "Mode",
+  "start": 4.771,
+  "end": 4.991,
+  "line": "L01"
+ },
+ {
+  "text": "in",
+  "start": 5.031,
+  "end": 5.071,
+  "line": "L01"
+ },
+ {
+  "text": "your",
+  "start": 5.131,
+  "end": 5.252,
+  "line": "L01"
+ },
+ {
+  "text": "dorm",
+  "start": 5.292,
+  "end": 5.532,
+  "line": "L01"
+ },
+ {
+  "text": "lounge.",
+  "start": 5.612,
+  "end": 5.953,
+  "line": "L01"
+ },
+ {
+  "text": "Game",
+  "start": 7.694,
+  "end": 7.875,
+  "line": "L02"
+ },
+ {
+  "text": "night",
+  "start": 7.915,
+  "end": 8.056,
+  "line": "L02"
+ },
+ {
+  "text": "is",
+  "start": 8.076,
+  "end": 8.136,
+  "line": "L02"
+ },
+ {
+  "text": "locked",
+  "start": 8.176,
+  "end": 8.377,
+  "line": "L02"
+ },
+ {
+  "text": "in.",
+  "start": 8.438,
+  "end": 8.498,
+  "line": "L02"
+ },
+ {
+  "text": "Energy",
+  "start": 8.88,
+  "end": 9.141,
+  "line": "L02"
+ },
+ {
+  "text": "drinks",
+  "start": 9.182,
+  "end": 9.403,
+  "line": "L02"
+ },
+ {
+  "text": "on",
+  "start": 9.503,
+  "end": 9.544,
+  "line": "L02"
+ },
+ {
+  "text": "deck,",
+  "start": 9.624,
+  "end": 9.805,
+  "line": "L02"
+ },
+ {
+  "text": "Smash",
+  "start": 10.147,
+  "end": 10.469,
+  "line": "L02"
+ },
+ {
+  "text": "Bros",
+  "start": 10.549,
+  "end": 10.831,
+  "line": "L02"
+ },
+ {
+  "text": "loaded",
+  "start": 10.891,
+  "end": 11.132,
+  "line": "L02"
+ },
+ {
+  "text": "up.",
+  "start": 11.233,
+  "end": 11.273,
+  "line": "L02"
+ },
+ {
+  "text": "Yo",
+  "start": 12.673,
+  "end": 12.794,
+  "line": "L03"
+ },
+ {
+  "text": "Wayne,",
+  "start": 12.914,
+  "end": 13.215,
+  "line": "L03"
+ },
+ {
+  "text": "where's",
+  "start": 13.636,
+  "end": 13.857,
+  "line": "L03"
+ },
+ {
+  "text": "my",
+  "start": 13.917,
+  "end": 13.997,
+  "line": "L03"
+ },
+ {
+  "text": "bag",
+  "start": 14.078,
+  "end": 14.258,
+  "line": "L03"
+ },
+ {
+  "text": "of",
+  "start": 14.318,
+  "end": 14.358,
+  "line": "L03"
+ },
+ {
+  "text": "sour",
+  "start": 14.439,
+  "end": 14.719,
+  "line": "L03"
+ },
+ {
+  "text": "gummy",
+  "start": 14.8,
+  "end": 15.06,
+  "line": "L03"
+ },
+ {
+  "text": "worms?!",
+  "start": 15.1,
+  "end": 15.482,
+  "line": "L03"
+ },
+ {
+  "text": "I",
+  "start": 15.802,
+  "end": 15.823,
+  "line": "L03"
+ },
+ {
+  "text": "bought",
+  "start": 15.923,
+  "end": 16.123,
+  "line": "L03"
+ },
+ {
+  "text": "them",
+  "start": 16.164,
+  "end": 16.264,
+  "line": "L03"
+ },
+ {
+  "text": "for",
+  "start": 16.344,
+  "end": 16.444,
+  "line": "L03"
+ },
+ {
+  "text": "game",
+  "start": 16.525,
+  "end": 16.805,
+  "line": "L03"
+ },
+ {
+  "text": "night!",
+  "start": 16.886,
+  "end": 17.166,
+  "line": "L03"
+ },
+ {
+  "text": "I.D.K.",
+  "start": 17.367,
+  "end": 17.71,
+  "line": "L04"
+ },
+ {
+  "text": "gang.",
+  "start": 18.013,
+  "end": 18.275,
+  "line": "L04"
+ },
+ {
+  "text": "Pass",
+  "start": 18.456,
+  "end": 18.678,
+  "line": "L04"
+ },
+ {
+  "text": "a",
+  "start": 18.759,
+  "end": 18.779,
+  "line": "L04"
+ },
+ {
+  "text": "controller,",
+  "start": 18.819,
+  "end": 19.283,
+  "line": "L04"
+ },
+ {
+  "text": "gang.",
+  "start": 19.343,
+  "end": 19.626,
+  "line": "L04"
+ },
+ {
+  "text": "Yo",
+  "start": 20.921,
+  "end": 20.974,
+  "line": "L05"
+ },
+ {
+  "text": "KC,",
+  "start": 21.154,
+  "end": 21.387,
+  "line": "L05"
+ },
+ {
+  "text": "you",
+  "start": 21.567,
+  "end": 21.621,
+  "line": "L05"
+ },
+ {
+  "text": "got",
+  "start": 21.728,
+  "end": 21.818,
+  "line": "L05"
+ },
+ {
+  "text": "a",
+  "start": 21.854,
+  "end": 21.872,
+  "line": "L05"
+ },
+ {
+  "text": "charger",
+  "start": 21.926,
+  "end": 22.231,
+  "line": "L05"
+ },
+ {
+  "text": "I",
+  "start": 22.285,
+  "end": 22.303,
+  "line": "L05"
+ },
+ {
+  "text": "can",
+  "start": 22.356,
+  "end": 22.446,
+  "line": "L05"
+ },
+ {
+  "text": "borrow?",
+  "start": 22.5,
+  "end": 22.751,
+  "line": "L05"
+ },
+ {
+  "text": "Wait\u2014y'all",
+  "start": 23.344,
+  "end": 24.169,
+  "line": "L05"
+ },
+ {
+  "text": "playing",
+  "start": 24.205,
+  "end": 24.438,
+  "line": "L05"
+ },
+ {
+  "text": "Smash?!",
+  "start": 24.51,
+  "end": 24.905,
+  "line": "L05"
+ },
+ {
+  "text": "Grab",
+  "start": 33.373,
+  "end": 33.654,
+  "line": "L06"
+ },
+ {
+  "text": "your",
+  "start": 33.715,
+  "end": 33.815,
+  "line": "L06"
+ },
+ {
+  "text": "Switch",
+  "start": 33.875,
+  "end": 34.136,
+  "line": "L06"
+ },
+ {
+  "text": "and",
+  "start": 34.176,
+  "end": 34.256,
+  "line": "L06"
+ },
+ {
+  "text": "pull",
+  "start": 34.297,
+  "end": 34.477,
+  "line": "L06"
+ },
+ {
+  "text": "up!",
+  "start": 34.598,
+  "end": 34.658,
+  "line": "L06"
+ },
+ {
+  "text": "Grab",
+  "start": 35.099,
+  "end": 35.38,
+  "line": "L06"
+ },
+ {
+  "text": "an",
+  "start": 35.44,
+  "end": 35.481,
+  "line": "L06"
+ },
+ {
+  "text": "energy",
+  "start": 35.621,
+  "end": 35.882,
+  "line": "L06"
+ },
+ {
+  "text": "drink",
+  "start": 35.962,
+  "end": 36.163,
+  "line": "L06"
+ },
+ {
+  "text": "off",
+  "start": 36.303,
+  "end": 36.424,
+  "line": "L06"
+ },
+ {
+  "text": "the",
+  "start": 36.484,
+  "end": 36.544,
+  "line": "L06"
+ },
+ {
+  "text": "table",
+  "start": 36.584,
+  "end": 36.885,
+  "line": "L06"
+ },
+ {
+  "text": "too.",
+  "start": 36.946,
+  "end": 37.227,
+  "line": "L06"
+ },
+ {
+  "text": "Caldie's",
+  "start": 49.087,
+  "end": 49.367,
+  "line": "L07"
+ },
+ {
+  "text": "an",
+  "start": 49.407,
+  "end": 49.447,
+  "line": "L07"
+ },
+ {
+  "text": "animator,",
+  "start": 49.527,
+  "end": 49.868,
+  "line": "L07"
+ },
+ {
+  "text": "super",
+  "start": 50.028,
+  "end": 50.288,
+  "line": "L07"
+ },
+ {
+  "text": "laid-back\u2014and",
+  "start": 50.348,
+  "end": 51.189,
+  "line": "L07"
+ },
+ {
+  "text": "completely",
+  "start": 51.229,
+  "end": 51.63,
+  "line": "L07"
+ },
+ {
+  "text": "cracked",
+  "start": 51.67,
+  "end": 51.91,
+  "line": "L07"
+ },
+ {
+  "text": "at",
+  "start": 51.95,
+  "end": 52.01,
+  "line": "L07"
+ },
+ {
+  "text": "Smash.",
+  "start": 52.07,
+  "end": 52.431,
+  "line": "L07"
+ },
+ {
+  "text": "She",
+  "start": 52.912,
+  "end": 52.992,
+  "line": "L07"
+ },
+ {
+  "text": "wiped",
+  "start": 53.052,
+  "end": 53.252,
+  "line": "L07"
+ },
+ {
+  "text": "everybody",
+  "start": 53.292,
+  "end": 53.632,
+  "line": "L07"
+ },
+ {
+  "text": "in",
+  "start": 53.673,
+  "end": 53.713,
+  "line": "L07"
+ },
+ {
+  "text": "ten",
+  "start": 53.773,
+  "end": 53.933,
+  "line": "L07"
+ },
+ {
+  "text": "minutes.",
+  "start": 53.993,
+  "end": 54.253,
+  "line": "L07"
+ },
+ {
+  "text": "Easy",
+  "start": 69.08,
+  "end": 69.314,
+  "line": "L08"
+ },
+ {
+  "text": "work.",
+  "start": 69.404,
+  "end": 69.602,
+  "line": "L08"
+ },
+ {
+  "text": "Who's",
+  "start": 69.908,
+  "end": 70.07,
+  "line": "L08"
+ },
+ {
+  "text": "next\u2014KC?",
+  "start": 70.142,
+  "end": 70.609,
+  "line": "L08"
+ },
+ {
+  "text": "Lucky",
+  "start": 78.056,
+  "end": 78.289,
+  "line": "L09"
+ },
+ {
+  "text": "edge-guard.",
+  "start": 78.486,
+  "end": 78.951,
+  "line": "L09"
+ },
+ {
+  "text": "Run",
+  "start": 79.04,
+  "end": 79.148,
+  "line": "L09"
+ },
+ {
+  "text": "it",
+  "start": 79.219,
+  "end": 79.255,
+  "line": "L09"
+ },
+ {
+  "text": "back.",
+  "start": 79.309,
+  "end": 79.559,
+  "line": "L09"
+ },
+ {
+  "text": "Run.",
+  "start": 88.142,
+  "end": 88.444,
+  "line": "L10"
+ },
+ {
+  "text": "It.",
+  "start": 89.067,
+  "end": 89.156,
+  "line": "L10"
+ },
+ {
+  "text": "Back.",
+  "start": 89.618,
+  "end": 89.973,
+  "line": "L10"
+ },
+ {
+  "text": "Dude,",
+  "start": 99.413,
+  "end": 99.674,
+  "line": "L11"
+ },
+ {
+  "text": "our",
+  "start": 99.754,
+  "end": 99.834,
+  "line": "L11"
+ },
+ {
+  "text": "lives",
+  "start": 99.894,
+  "end": 100.174,
+  "line": "L11"
+ },
+ {
+  "text": "are",
+  "start": 100.214,
+  "end": 100.315,
+  "line": "L11"
+ },
+ {
+  "text": "on",
+  "start": 100.355,
+  "end": 100.415,
+  "line": "L11"
+ },
+ {
+  "text": "the",
+  "start": 100.455,
+  "end": 100.535,
+  "line": "L11"
+ },
+ {
+  "text": "line,",
+  "start": 100.575,
+  "end": 100.795,
+  "line": "L11"
+ },
+ {
+  "text": "just",
+  "start": 100.835,
+  "end": 100.975,
+  "line": "L11"
+ },
+ {
+  "text": "give",
+  "start": 101.015,
+  "end": 101.156,
+  "line": "L11"
+ },
+ {
+  "text": "up",
+  "start": 101.236,
+  "end": 101.296,
+  "line": "L11"
+ },
+ {
+  "text": "please!",
+  "start": 101.356,
+  "end": 101.736,
+  "line": "L11"
+ },
+ {
+  "text": "I'm",
+  "start": 102.497,
+  "end": 102.597,
+  "line": "L11"
+ },
+ {
+  "text": "NOT",
+  "start": 102.758,
+  "end": 102.958,
+  "line": "L11"
+ },
+ {
+  "text": "dying",
+  "start": 103.098,
+  "end": 103.479,
+  "line": "L11"
+ },
+ {
+  "text": "over",
+  "start": 103.559,
+  "end": 103.699,
+  "line": "L11"
+ },
+ {
+  "text": "Smash",
+  "start": 103.779,
+  "end": 104.099,
+  "line": "L11"
+ },
+ {
+  "text": "Bros!",
+  "start": 104.159,
+  "end": 104.5,
+  "line": "L11"
+ },
+ {
+  "text": "Honestly",
+  "start": 108.6,
+  "end": 108.981,
+  "line": "L12"
+ },
+ {
+  "text": "bro,",
+  "start": 109.041,
+  "end": 109.181,
+  "line": "L12"
+ },
+ {
+  "text": "you",
+  "start": 109.502,
+  "end": 109.582,
+  "line": "L12"
+ },
+ {
+  "text": "should",
+  "start": 109.622,
+  "end": 109.762,
+  "line": "L12"
+ },
+ {
+  "text": "destroy",
+  "start": 109.803,
+  "end": 110.083,
+  "line": "L12"
+ },
+ {
+  "text": "this",
+  "start": 110.163,
+  "end": 110.283,
+  "line": "L12"
+ },
+ {
+  "text": "room",
+  "start": 110.344,
+  "end": 110.504,
+  "line": "L12"
+ },
+ {
+  "text": "and",
+  "start": 110.684,
+  "end": 110.784,
+  "line": "L12"
+ },
+ {
+  "text": "them\u2014they",
+  "start": 110.845,
+  "end": 111.486,
+  "line": "L12"
+ },
+ {
+  "text": "suck!",
+  "start": 111.646,
+  "end": 111.907,
+  "line": "L12"
+ },
+ {
+  "text": "Shut",
+  "start": 113.073,
+  "end": 113.214,
+  "line": "L13"
+ },
+ {
+  "text": "up,",
+  "start": 113.294,
+  "end": 113.334,
+  "line": "L13"
+ },
+ {
+  "text": "Mir!",
+  "start": 113.374,
+  "end": 113.515,
+  "line": "L13"
+ },
+ {
+  "text": "Bro\u2026",
+  "start": 114.017,
+  "end": 114.197,
+  "line": "L13"
+ },
+ {
+  "text": "I",
+  "start": 114.699,
+  "end": 114.719,
+  "line": "L13"
+ },
+ {
+  "text": "have",
+  "start": 114.819,
+  "end": 114.9,
+  "line": "L13"
+ },
+ {
+  "text": "to",
+  "start": 114.94,
+  "end": 114.98,
+  "line": "L13"
+ },
+ {
+  "text": "lose",
+  "start": 115.06,
+  "end": 115.261,
+  "line": "L13"
+ },
+ {
+  "text": "on",
+  "start": 115.321,
+  "end": 115.361,
+  "line": "L13"
+ },
+ {
+  "text": "purpose.",
+  "start": 115.441,
+  "end": 115.742,
+  "line": "L13"
+ },
+ {
+  "text": "This",
+  "start": 116.164,
+  "end": 116.284,
+  "line": "L13"
+ },
+ {
+  "text": "hurts",
+  "start": 116.324,
+  "end": 116.505,
+  "line": "L13"
+ },
+ {
+  "text": "my",
+  "start": 116.545,
+  "end": 116.625,
+  "line": "L13"
+ },
+ {
+  "text": "soul.",
+  "start": 116.726,
+  "end": 117.047,
+  "line": "L13"
+ },
+ {
+  "text": "G.G.s,",
+  "start": 121.647,
+  "end": 122.131,
+  "line": "L14"
+ },
+ {
+  "text": "boys.",
+  "start": 122.212,
+  "end": 122.534,
+  "line": "L14"
+ },
+ {
+  "text": "Thanks",
+  "start": 122.776,
+  "end": 122.978,
+  "line": "L14"
+ },
+ {
+  "text": "for",
+  "start": 123.018,
+  "end": 123.079,
+  "line": "L14"
+ },
+ {
+  "text": "the",
+  "start": 123.119,
+  "end": 123.18,
+  "line": "L14"
+ },
+ {
+  "text": "charger,",
+  "start": 123.22,
+  "end": 123.542,
+  "line": "L14"
+ },
+ {
+  "text": "KC.",
+  "start": 123.603,
+  "end": 123.845,
+  "line": "L14"
+ },
+ {
+  "text": "Hey,",
+  "start": 129.014,
+  "end": 129.195,
+  "line": "L15"
+ },
+ {
+  "text": "who",
+  "start": 129.295,
+  "end": 129.416,
+  "line": "L15"
+ },
+ {
+  "text": "ate",
+  "start": 129.516,
+  "end": 129.657,
+  "line": "L15"
+ },
+ {
+  "text": "my",
+  "start": 129.717,
+  "end": 129.817,
+  "line": "L15"
+ },
+ {
+  "text": "gummy",
+  "start": 129.918,
+  "end": 130.179,
+  "line": "L15"
+ },
+ {
+  "text": "worms",
+  "start": 130.239,
+  "end": 130.601,
+  "line": "L15"
+ },
+ {
+  "text": "during",
+  "start": 130.661,
+  "end": 130.902,
+  "line": "L15"
+ },
+ {
+  "text": "Burna",
+  "start": 130.982,
+  "end": 131.243,
+  "line": "L15"
+ },
+ {
+  "text": "Mode,",
+  "start": 131.304,
+  "end": 131.545,
+  "line": "L15"
+ },
+ {
+  "text": "gang?",
+  "start": 131.625,
+  "end": 131.946,
+  "line": "L15"
+ }
+]

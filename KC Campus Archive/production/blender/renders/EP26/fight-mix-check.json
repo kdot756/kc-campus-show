@@ -1,0 +1,10 @@
+{
+  "whole_mix": {
+    "lufs": -13.8,
+    "true_peak": -1.9
+  },
+  "fight": {
+    "lufs": -19.1,
+    "true_peak": -2.2
+  }
+}

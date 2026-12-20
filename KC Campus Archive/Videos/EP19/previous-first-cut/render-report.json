@@ -1,0 +1,62 @@
+{
+  "output": "KC-Campus-Show-EP19-Shes-Going-Gang-Part-1.mp4",
+  "seconds": 73.167,
+  "frames": 2195,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.1,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.55,
+  "captionFont": "Leelawadee UI Bold",
+  "captionColor": "#C7B9FF",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "8c5db10e44f19f5425f5a644b1a82ec0d901e69ffe071f646a42118b95e0baba",
+  "sourceSize": [
+    1080,
+    1920
+  ],
+  "pictureSeconds": 72.9,
+  "upscale": false,
+  "audioMux": "One AAC stream with a silent cover tail",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  },
+  "episode": "EP19",
+  "title": "She's Going, Gang (Part 1)",
+  "runtimeCeilingSeconds": 170,
+  "dialogueLines": 15,
+  "captionGroups": 91,
+  "minimumCaptionSeconds": 0.467,
+  "shots": 43,
+  "cutsOnLineEnds": [
+    "L01",
+    "L02",
+    "L03",
+    "L04",
+    "L05",
+    "L06",
+    "L07",
+    "L08",
+    "L09",
+    "L10",
+    "L11",
+    "L13",
+    "L14",
+    "L15"
+  ],
+  "everyFrameAudit": {
+    "passed": true,
+    "frames": 2187
+  },
+  "voices": "ElevenLabs Adam (pNInz6obpgDQGcFmaJgB), one take per character with the EP12/EP13 asetrate pitch and tempo settings; Terry uses his EP16 settings",
+  "cameras": "EP12 grammar: marker-bound cuts every 45-75 frames alternating low-angle wide, over-the-shoulder, face close-up and tracking presets",
+  "pictureRender": "EEVEE 16 samples at 1080x1920. Frames 1-1360, 1827-2103 and 2184-2187 on JANCTION Render cloud GPUs (112 JPY of the existing credit); frames 1361-1826 and 2104-2183 on this PC, re-saved as 4:4:4 JPEG to match",
+  "newCharacter": "Nia: sleek black ponytail, blue denim jacket over a white top, dark jeans (silent role)"
+}

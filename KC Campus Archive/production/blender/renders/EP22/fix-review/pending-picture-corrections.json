@@ -1,0 +1,33 @@
+{
+  "picture_source_sha256": "e3935616d0e20c975ac47df2067b6b0c01a0a3cd20e723025afc909271f59646",
+  "pending_camera_holds": [
+    {
+      "frame_reference": 334,
+      "range": [
+        335,
+        338
+      ],
+      "reason": "The camera switches its tracking subject after Carol finishes speaking, three frames before the next shot. Hold the previous camera transform for these three frames."
+    },
+    {
+      "frame_reference": 1458,
+      "range": [
+        1459,
+        1462
+      ],
+      "reason": "Hold the setup camera for the last three frames before the wide handoff, avoiding a foreground lamp sweeping across the image."
+    }
+  ],
+  "apply_after_native_render": true,
+  "reason_for_deferral": "Keep the current long native render uninterrupted; reuse all unaffected native images after applying all final review corrections.",
+  "receipt_macro": {
+    "start": 1542,
+    "end": 1592,
+    "reason": "Keep the handoff and unfolding in the wide view, then show the readable receipt for 50 frames after it settles."
+  },
+  "reviewed_transition_frames": {
+    "687": "Foreground ninja recoils out of the frame during the counter; intentional fast fight movement."
+  },
+  "applied": true,
+  "result_scene_sha256": "4c93c6154feee256f107f1bbe2dc6d871def506050e94f80116f3ccdc4ad088d"
+}

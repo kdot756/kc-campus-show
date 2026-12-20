@@ -1,0 +1,184 @@
+[
+    {
+        "who":  "KC",
+        "file":  "adam/KC.mp3",
+        "model":  "eleven_multilingual_v2",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "4NNinsX84c8b1txYxxUh",
+        "generation_id":  "VWPbi2sPr8pc0mrppCAD",
+        "seconds":  38.59156462585034,
+        "sha256":  "f9ce210884b0ee7c0852e3c556920b549818de8f265a43920dc41d7e158fc71d",
+        "processing":  {
+                           "pitchTargetHz":  null,
+                           "maxFactor":  null,
+                           "effects":  {
+
+                                       },
+                           "minFactor":  null,
+                           "tempo":  1.3255,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  1.45
+                       }
+    },
+    {
+        "who":  "Mir",
+        "file":  "adam/Mir.mp3",
+        "model":  "eleven_v3",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "m5U5UDW6pqeQxjd5g4oc",
+        "generation_id":  "UO9LJoQ0lH6uvrBA9kAB",
+        "seconds":  19.2,
+        "sha256":  "dc8434b4a2df7ce15a7ff0b5e3f5ef27527e3f6858f57fdcd7e80afccd240d25",
+        "processing":  {
+                           "pitchTargetHz":  236,
+                           "maxFactor":  1.87,
+                           "effects":  {
+
+                                       },
+                           "minFactor":  null,
+                           "tempo":  1.25,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  null
+                       }
+    },
+    {
+        "who":  "Michael",
+        "file":  "adam/Michael.mp3",
+        "model":  "eleven_v3",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "WlqQHEcY73IKUtwCsxwO",
+        "generation_id":  "hUSD43MuargORsO1M0sx",
+        "seconds":  15.2,
+        "sha256":  "67be4b6097364a9b0b9af2658ba97465b368b7fb597ad8922a4de003aef0516c",
+        "processing":  {
+                           "pitchTargetHz":  205,
+                           "maxFactor":  1.82,
+                           "effects":  {
+
+                                       },
+                           "minFactor":  null,
+                           "tempo":  1.28,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  null
+                       }
+    },
+    {
+        "who":  "Wayne",
+        "file":  "adam/Wayne.mp3",
+        "model":  "eleven_multilingual_v2",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "shkm0VjOkoJIo0zazFIu",
+        "generation_id":  "rEAhHY6Nxk8KrZHdmvQh",
+        "seconds":  24.19519274376417,
+        "sha256":  "39d51c2cbbac3df03a4661e278e10a994ccbe54f52ba1e32dd34c1838599d207",
+        "processing":  {
+                           "pitchTargetHz":  158,
+                           "maxFactor":  null,
+                           "effects":  {
+
+                                       },
+                           "minFactor":  0.85,
+                           "tempo":  1.36,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  null
+                       }
+    },
+    {
+        "who":  "Terry",
+        "file":  "adam/Terry.mp3",
+        "model":  "eleven_multilingual_v2",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "xtCQU05oKMpJN8NKZKVm",
+        "generation_id":  "FGGUub2m86t3oUGnZaAO",
+        "seconds":  5.897868480725624,
+        "sha256":  "7d1a786f4faccbe12fb8815a7208ffcc7d248ced042efcb2723c604202aaa2ce",
+        "processing":  {
+                           "pitchTargetHz":  216,
+                           "maxFactor":  1.85,
+                           "effects":  {
+
+                                       },
+                           "minFactor":  null,
+                           "tempo":  1.25,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  null
+                       }
+    },
+    {
+        "who":  "Mr. M",
+        "file":  "adam/MrM.mp3",
+        "model":  "eleven_multilingual_v2",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "PtLD7VJsy9iaMGk13L2I",
+        "generation_id":  "XhVU8dA9U3vrbxf4FUvp",
+        "seconds":  8.080544217687075,
+        "sha256":  "92f8fba6eaed37dfa048658375cfb79638d249a4fcf45b13927cc43bd56d30ba",
+        "processing":  {
+                           "pitchTargetHz":  186,
+                           "maxFactor":  1.72,
+                           "effects":  {
+
+                                       },
+                           "minFactor":  null,
+                           "tempo":  1.2,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  null
+                       }
+    },
+    {
+        "who":  "Dean Vance",
+        "file":  "adam/DeanVance.mp3",
+        "model":  "eleven_v3",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "js1Vc1ocmWaTHkvfisqE",
+        "generation_id":  "OuaoK49lBlTN7Sb0ACjY",
+        "seconds":  6,
+        "sha256":  "55488414779e68007c7c40994c5e95b932df8391520f6f33a81091637b5cd33b",
+        "processing":  {
+                           "pitchTargetHz":  null,
+                           "maxFactor":  null,
+                           "effects":  {
+
+                                       },
+                           "minFactor":  null,
+                           "tempo":  1.15,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  0.78
+                       }
+    },
+    {
+        "who":  "Midterm Sentinel",
+        "file":  "adam/MidtermSentinel.mp3",
+        "model":  "eleven_v3",
+        "provider":  "ElevenLabs",
+        "voice_id":  "pNInz6obpgDQGcFmaJgB",
+        "flow_id":  "PBK7UlaKLnr3zZZUiDst",
+        "session_id":  "XTxzTedZd3U3AJGNdWRR",
+        "generation_id":  "gMZZkSG2ycFuUkMbQn0s",
+        "seconds":  5.6,
+        "sha256":  "c43e411bb05c14c11ff2f424c9296b41e75ed8f20674d983d477566f57ad6cca",
+        "processing":  {
+                           "pitchTargetHz":  null,
+                           "maxFactor":  null,
+                           "effects":  "blended megaphone bandpass + 31 ms delay",
+                           "minFactor":  null,
+                           "tempo":  1.1,
+                           "chain":  "cut-lines-ep05.py: asetrate, resample, atempo, high-pass, compression, loudness normalization",
+                           "pitchFixed":  0.83
+                       }
+    }
+]

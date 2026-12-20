@@ -1,0 +1,50 @@
+[
+  {
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "text": "Never grind for a rare Fortnite item for forty-eight hours straight. Unless you want to get trapped inside the game. Bro, it's four A M. Zero Pirate Tokens dropped all weekend. I'm going to sleep. Bro! The TV just ate Michael! Michael! Snap out of it, bro! We're leaving! Business one-oh-one—bad investment!",
+    "prompt": "Never grind for a rare Fortnite item for forty-eight hours straight. Unless you want to get trapped inside the game.\nBro, it's four A M. Zero Pirate Tokens dropped all weekend. I'm going to sleep.\nBro! The TV just ate Michael!\nMichael! Snap out of it, bro! We're leaving!\nBusiness one-oh-one—bad investment!",
+    "model": "eleven_multilingual_v2"
+  },
+  {
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "text": "Yeah, the drop rate is mathematically rigged, Erkle. Let's go grab breakfast. Yo Wayne, where's my cup of spicy ramen?! I just boiled the water! Stand back! I'm rigging a reverse-digitizer out of a toaster coil, an old D S battery, copper wire, and Reynolds Wrap! His obsession is powering the boss's shield, Erkle! Break the token! Bro, you almost died for a virtual hat, Erkle!",
+    "prompt": "[tired] Yeah, the drop rate is mathematically rigged, Erkle. Let's go grab breakfast.\n[annoyed] Yo Wayne, where's my cup of spicy ramen?! I just boiled the water!\n[urgent] Stand back! I'm rigging a reverse-digitizer out of a toaster coil, an old D S battery, copper wire, and Reynolds Wrap!\n[panicked] His obsession is powering the boss's shield, Erkle! Break the token!\n[amused] Bro, you almost died for a virtual hat, Erkle!",
+    "model": "eleven_v3"
+  },
+  {
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "text": "No sleep. No breaks. Pirate Token… all day, every day. Almost unlocked… Pirate Token… all day, every day. Wait… did we get the token? Tell me I got the token! Stop calling me Erkle, bro! My name is Michael! ...And queue up one more match, I know it's dropping this time.",
+    "prompt": "[robotically] No sleep. No breaks. Pirate Token… all day, every day.\n[robotically] Almost unlocked… Pirate Token… all day, every day.\n[dazed] Wait… did we get the token? Tell me I got the token!\n[annoyed] Stop calling me Erkle, bro! My name is Michael! [deadpan] ...And queue up one more match, I know it's dropping this time.",
+    "model": "eleven_v3"
+  },
+  {
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "text": "I.D.K. gang. Tell Michael to take a break—looking like ninety-nine arcade fever, gang.",
+    "prompt": "I.D.K. gang. Tell Michael to take a break—looking like ninety-nine arcade fever, gang.",
+    "model": "eleven_multilingual_v2"
+  },
+  {
+    "pitch": 0.73,
+    "tempo": 1.04,
+    "who": "Captain Redbeard",
+    "file": "adam/CaptainRedbeard.mp3",
+    "text": "Argh! He belongs to the grind now! Nobody leaves Pirate Cove!",
+    "prompt": "[booming] Argh! He belongs to the grind now! Nobody leaves Pirate Cove!",
+    "model": "eleven_v3"
+  }
+]

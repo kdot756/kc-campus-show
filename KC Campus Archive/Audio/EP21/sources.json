@@ -1,0 +1,79 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "Never let Mir build a study hack at midnight. Especially when Dean Vance is already on our necks from yesterday. Bro, I got eight hundred pages of Business Law by eight A.M. Keep it quiet so we don't catch another case. Mir, unplug that right now. That outlet is still wired straight to nineteen seventy-four Sub-Level Lab Four! Say less! Business one-oh-one\u2014unannounced finals after eleven P.M. violate university notice policy! You're out of jurisdiction! Never argue with a business major who actually read the syllabus. Wait\u2014where did my last two slices of pepperoni pizza go?!",
+    "prompt": "Never let Mir build a study hack at midnight. Especially when Dean Vance is already on our necks from yesterday.\nBro, I got eight hundred pages of Business Law by eight A M Keep it quiet so we don't catch another case.\nMir, unplug that right now. That outlet is still wired straight to nineteen seventy-four Sub-Level Lab Four!\nSay less! Business one-oh-one\u2014unannounced finals after eleven P M violate university notice policy! You're out of jurisdiction!\nNever argue with a business major who actually read the syllabus.\nWait\u2014where did my last two slices of pepperoni pizza go?!"
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Y'all still reading paper? Say less\u2014I built a Flash-Cram Brain-Wave Booster out of an old microwave transformer, a desk lamp, two energy-drink cans, and duct tape! Relax, Erkle\u2014one tap and my G.P.A. goes to four point zero! Bro, it's eating my notes! Trash wiring!",
+    "prompt": "[excited] Y'all still reading paper? Say less\u2014I built a Flash-Cram Brain-Wave Booster out of an old microwave transformer, a desk lamp, two energy-drink cans, and duct tape!\n[cocky] Relax, Erkle\u2014one tap and my G P A goes to four point zero!\n[frantic] Bro, it's eating my notes! Trash wiring!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Quiet hours started at eleven P.M., section four-B. Nobody's failing on my watch, bro. Stop calling me Erkle, bro! And why is my R.A. handbook floating?! Bro, you actually saved my handbook. Respect.",
+    "prompt": "Quiet hours started at eleven P M, section four-B. Nobody's failing on my watch, bro.\n[alarmed] Stop calling me Erkle, bro! And why is my R A handbook floating?!\n[relieved] Bro, you actually saved my handbook. Respect."
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "First off, my name is Wayne, gang! Second, we're cool now, so I'm locked in on this girl from chem class\u2014she's going, gang! I've seen this before, gang! Back in nineteen eighty-two, Lab Four built a cram-bot that couldn't be beat unless somebody proved the test violated syllabus law! I.D.K. gang. Hey, chem-class girl just liked my story\u2014she's going, gang.",
+    "prompt": "First off, my name is Wayne, gang! Second, we're cool now, so I'm locked in on this girl from chem class\u2014she's going, gang!\nI've seen this before, gang! Back in nineteen eighty-two, Lab Four built a cram-bot that couldn't be beat unless somebody proved the test violated syllabus law!\nI D K gang. Hey, chem-class girl just liked my story\u2014she's going, gang."
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "model": "eleven_multilingual_v2",
+    "text": "Lowkey, Warren, you good? You been staring at that chem syllabus for twenty minutes without turning a page.",
+    "prompt": "Lowkey, Warren, you good? You been staring at that chem syllabus for twenty minutes without turning a page."
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "model": "eleven_multilingual_v2",
+    "text": "Now see, I'm just walking to get ice. Back when I did my bid upstate, nobody got chased by homework. Clean it up before Vance gets here.",
+    "prompt": "Now see, I'm just walking to get ice. Back when I did my bid upstate, nobody got chased by homework. Clean it up before Vance gets here."
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/DeanVance.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why are there glowing F's floating under my hallway door?! You're fired! You're ALL fired!",
+    "prompt": "[shouting] Why are there glowing F's floating under my hallway door?! You're fired! You're ALL fired!"
+  },
+  {
+    "who": "Midterm Sentinel",
+    "file": "adam/MidtermSentinel.mp3",
+    "pitch": 0.83,
+    "tempo": 1.1,
+    "model": "eleven_v3",
+    "text": "POP QUIZ! UNSCHEDULED EXAM IN PROGRESS! FAIL AND ENTER DETENTION!",
+    "prompt": "[booming, stern] POP QUIZ! UNSCHEDULED EXAM IN PROGRESS! FAIL AND ENTER DETENTION!"
+  }
+]

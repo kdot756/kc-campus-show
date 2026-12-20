@@ -1,0 +1,139 @@
+{
+  "output": "KC-Campus-Show-EP17-The-Shadow-League-Controller.mp4",
+  "seconds": 67.433,
+  "frames": 2023,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.1,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.21,
+  "captionFont": "Calibri Bold",
+  "captionColor": "#DE92FF",
+  "captionSize": 82,
+  "sourceFps": 30,
+  "sha256": "94c614060b4cbcc40dbdb799de0fd2658fd5d3bf8c595e4fa1536a03962c0c9e",
+  "sourceSize": [
+    842,
+    1497
+  ],
+  "pictureSeconds": 67.16666666666667,
+  "upscale": true,
+  "audioMux": "One AAC stream with a silent cover tail",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  },
+  "verified": {
+    "source_resolution": [
+      842,
+      1497
+    ],
+    "source_scene_sha256": "2a5cac13592475abafed10f3eeaa2e0770dda9b7df899f9f46890d139e267f51",
+    "program_frames": 2015,
+    "program_seconds": 67.16666666666667,
+    "cover_frames": 8,
+    "container_duration": 67.433333,
+    "loudness_lufs": -14.1,
+    "true_peak_dbtp": -1.5,
+    "full_decode": true,
+    "faststart": true,
+    "video_pts_step": "1/30",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "captions": {
+      "groups": 88,
+      "words": 214,
+      "minimum_seconds": 0.466
+    },
+    "audio_sync": {
+      "dialogue_samples": 17,
+      "maximum_offset_ms": 0.0,
+      "minimum_correlation": 0.9992
+    },
+    "voice_provider": "ElevenLabs",
+    "voice_raw_takes": 6,
+    "pack": {
+      "audio_strips": 18,
+      "textures": 49
+    },
+    "inspect": {
+      "audited_frames": 2015,
+      "selected_set_barriers": 16,
+      "dialogue_cuts": 17,
+      "max_active_rigs": 5,
+      "selected_intersections": 0,
+      "contacts": {
+        "snatch": {
+          "delta": 0.0,
+          "rotation": 0.0,
+          "giver_gap": 0.11534,
+          "receiver_gap": 0.06739,
+          "owner": [
+            "KC takes the same obsidian controller"
+          ]
+        },
+        "white_controller_release": 0.0,
+        "black_controller_release": 0.0,
+        "brushback_release": 0.0,
+        "final_pitch_release": 0.0,
+        "near_mirs_head": {
+          "clearance": 0.0504,
+          "frame": 642
+        },
+        "drywall_contact": 0.0,
+        "helmet_clearance": {
+          "gap": 0.052,
+          "frame": 1308
+        },
+        "plug_to_console": 0.06899,
+        "start_button": 0.10646,
+        "button_travel": 0.012,
+        "portal": {
+          "KC": {
+            "distance": 0.07348,
+            "scale": 0.08,
+            "shown": true
+          },
+          "Michael": {
+            "distance": 0.06074,
+            "scale": 0.065,
+            "shown": true
+          },
+          "Mir": {
+            "distance": 0.02369,
+            "scale": 0.062,
+            "shown": true
+          }
+        },
+        "bat_to_ball": 0.18347,
+        "roof": 0.0,
+        "second_base_palm": 0.0121,
+        "snack_to_mouth": 0.11297,
+        "single_bonk_palm": 0.10293,
+        "double_bonk_palms": [
+          0.18303,
+          0.09906
+        ]
+      },
+      "held_frame_checks": 3645,
+      "exits": {
+        "Wayne": {
+          "frame": 509,
+          "clearance": 1.74,
+          "fully_hidden": true
+        },
+        "KC": {
+          "frame": 784,
+          "clearance": 1.639,
+          "fully_hidden": true
+        }
+      },
+      "camera_segments": 45
+    }
+  }
+}

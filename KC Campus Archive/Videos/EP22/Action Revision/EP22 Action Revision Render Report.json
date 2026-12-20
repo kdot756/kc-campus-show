@@ -1,0 +1,18 @@
+{
+  "episode": "EP22",
+  "revision": "Action Revision",
+  "length_seconds": 68.16666666666667,
+  "frames": 2045,
+  "picture": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "rendered_revised_frames": 1395,
+  "reused_unaffected_frames": 642,
+  "loudness_lufs": -13.9,
+  "true_peak_dbtp": -1.6,
+  "cover_readback_error": 2.5023636831275717,
+  "sha256": "63a1c7527ab7a6d18a7179a7ab564c04158fbccb2198cfe30f6b59f3fcaa4467",
+  "blend_sha256": "4bdb886dfd216a07de12d0a507530d0654d6fedf536a3aa9a213c174ac2a6393"
+}

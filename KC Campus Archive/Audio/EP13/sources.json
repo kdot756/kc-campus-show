@@ -1,0 +1,60 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "We opened a portal to a nineteen seventy-four basement lab. Because Mir refused to wait forty minutes for dry cycle. Sunday night. All the dryers are full. And I got an eight A M presentation tomorrow. Bro, just put the quarters in and wait like a normal person. Bro, a girl asks you one question and your brain blue-screens! Shut the washer off! Then Wayne walks past the laundry room. Eating dry cereal out a cup. Wayne, save the documentary! How do we close it before the basement floods?! Nah. Business Law. Liquidate the asset! Turns out percussive maintenance works better than an engineering degree.",
+    "model": "eleven_multilingual_v2",
+    "prompt": "We opened a portal to a nineteen seventy-four basement lab. Because Mir refused to wait forty minutes for dry cycle.\nSunday night. All the dryers are full. And I got an eight A M presentation tomorrow.\nBro, just put the quarters in and wait like a normal person.\nBro, a girl asks you one question and your brain blue-screens! Shut the washer off!\nThen Wayne walks past the laundry room. Eating dry cereal out a cup.\nWayne, save the documentary! How do we close it before the basement floods?!\nNah. Business Law. Liquidate the asset!\nTurns out percussive maintenance works better than an engineering degree."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Forty minutes is ancient history, KC. I bridged Washer Four into the building's main power pipe. Instant dry! Relax, Urkel! Watch this spin cycle hit warp speed. G-greetings fellow laundry user! The spin velocity is... very circular today! I can't! The portal fused the timer dial to Sub-Level Lab Four! Yo, my clothes actually came out dry! Should I patent that?",
+    "prompt": "[playfully] Forty minutes is ancient history, KC. I bridged Washer Four into the building's main power pipe. Instant dry!\n[cocky] Relax, Urkel! Watch this spin cycle hit warp speed.\n[robotically] G-greetings fellow laundry user! The spin velocity is... very circular today!\n[anxious] I can't! The portal fused the timer dial to Sub-Level Lab Four!\n[playfully] Yo, my clothes actually came out dry! Should I patent that?"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Mir, tapping into unlabeled nineteen-seventy-four basement conduits is literally an eviction offense.",
+    "prompt": "[concerned] Mir, tapping into unlabeled nineteen-seventy-four basement conduits is literally an eviction offense."
+  },
+  {
+    "who": "Maya",
+    "file": "adam/Maya.mp3",
+    "target_hz": 270,
+    "maximum_pitch": 2,
+    "tempo": 1.19,
+    "model": "eleven_v3",
+    "text": "Um, Mir? Why is a nineteen-seventies lab coat floating out of my wash cycle?",
+    "prompt": "[confused] Um, Mir? Why is a nineteen-seventies lab coat floating out of my wash cycle?"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "text": "Gang, that's the Sub-Level Four Spin Rift. Back in seventy-four, the physics lab used industrial washers to test zero-gravity, gang. You gotta ground the copper intake valve, gang! Last crew hit it with a pipe wrench, gang.",
+    "prompt": "Gang, that's the Sub-Level Four Spin Rift. Back in seventy-four, the physics lab used industrial washers to test zero-gravity, gang.\nYou gotta ground the copper intake valve, gang! Last crew hit it with a pipe wrench, gang.",
+    "model": "eleven_multilingual_v2"
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "Why does my basement sound like a jet engine?! You boys are fired! Well... the machines are running quietly. Keep it that way.",
+    "prompt": "[shouting] Why does my basement sound like a jet engine?! You boys are fired!\n[grudgingly] Well... the machines are running quietly. Keep it that way."
+  }
+]

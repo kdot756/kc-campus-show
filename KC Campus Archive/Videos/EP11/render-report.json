@@ -1,0 +1,24 @@
+{
+  "output": "KC-Campus-Show-EP11-Rizz-Bootcamp.mp4",
+  "seconds": 123.767,
+  "frames": 3713,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.1,
+  "truePeakDBTP": -2.0,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.48,
+  "captionFont": "Tahoma Bold",
+  "captionColor": "#81DDFF",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "620ec3c23a530024902b3aa83513be992c0317e7c69b55a2fa600af7c1b66b2f",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  }
+}

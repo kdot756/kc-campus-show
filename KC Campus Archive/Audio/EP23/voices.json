@@ -1,0 +1,48 @@
+{
+  "provider": "ElevenLabs",
+  "voice": "Adam",
+  "voice_id": "pNInz6obpgDQGcFmaJgB",
+  "sources": "sources.json",
+  "takes": {
+    "KC": {
+      "flow_id": "PxIBrDUEcx2QtIRCVnT3",
+      "session_ids": [
+        "ERcyzeECmGUaN8hlr2oG"
+      ],
+      "generation_id": "LMG6W33qSblI3QFsnog6",
+      "bytes": 374106
+    },
+    "Mir": {
+      "flow_id": "1DNm6TCS3hul09b2gPzs",
+      "session_ids": [
+        "BOu8jqT7TXOwxC8L8ETM"
+      ],
+      "generation_id": "AsJRPene9lKbDSbfBmRM",
+      "bytes": 429276
+    },
+    "Michael": {
+      "flow_id": "6kh5jCqcUWZozDMDWQG8",
+      "session_ids": [
+        "2Y0Gkzl5pncSSXJfFIqH"
+      ],
+      "generation_id": "cYqdN1d7lDS8qppFUVUH",
+      "bytes": 376613
+    },
+    "Wayne": {
+      "flow_id": "CgM0FPKTrMs7q3uKydCR",
+      "session_ids": [
+        "6rXMAJvtKPDEsg4DCxFG"
+      ],
+      "generation_id": "EK1VXwCACbVa3qhPmhsb",
+      "bytes": 98253
+    },
+    "CaptainRedbeard": {
+      "flow_id": "mrBDkvjlF0dIawat7ruo",
+      "session_ids": [
+        "E2svf60anba6YNoRKhnj"
+      ],
+      "generation_id": "EfjSUxLWD3yv54puS9Ym",
+      "bytes": 102850
+    }
+  }
+}

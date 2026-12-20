@@ -1,0 +1,26 @@
+[
+  {
+    "frame": 492,
+    "camera": "Continuity | Terry and the ninja clear the walkway",
+    "distance": 0.585,
+    "degrees": 0.0
+  },
+  {
+    "frame": 595,
+    "camera": "Continuity | Wayne finishes the slide",
+    "distance": 0.7,
+    "degrees": 0.0
+  },
+  {
+    "frame": 819,
+    "camera": "Fight | Michael slips and counters",
+    "distance": 1.022,
+    "degrees": 0.0
+  },
+  {
+    "frame": 1521,
+    "camera": "CAM_ECU_25 \u00b7 Carol 25",
+    "distance": 0.353,
+    "degrees": 163.67
+  }
+]

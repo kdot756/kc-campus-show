@@ -1,0 +1,33 @@
+{
+  "output": "KC-Campus-Show-EP21-Crunk-Mir.mp4",
+  "runtime_seconds": 76.533,
+  "picture_frames": 2288,
+  "cover_frames": 8,
+  "frames": 2296,
+  "fps": 30,
+  "source_size": [
+    1080,
+    1920
+  ],
+  "delivery_size": [
+    1080,
+    1920
+  ],
+  "upscaled": false,
+  "loudness_lufs": -14.1,
+  "true_peak_dbtp": -1.6,
+  "cover_readback_error": 2.226,
+  "caption_font": "Century Gothic Bold",
+  "highlight": "#D09BFF",
+  "caption_groups": 94,
+  "shortest_caption_seconds": 0.466,
+  "sha256": "c9de2b2ae9986aaaac186c883be20e8dae274f27c74fbe7c5ae6e5c5f36495d7",
+  "blend_sha256": "0e8625614b17b533d360c1b055c8ef00d887312fe00a25610781c7197664430d",
+  "checked_cast": 5,
+  "engine": "EEVEE",
+  "samples": 16,
+  "video_codec": "H.264",
+  "audio_codec": "48 kHz stereo AAC",
+  "episode": "EP21",
+  "title": "Crunk Mir"
+}

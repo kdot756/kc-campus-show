@@ -1,0 +1,19 @@
+{
+  "output": "KC-Campus-Show-EP05-The-3-AM-Vending-Machine-Boss.mp4",
+  "seconds": 67.1,
+  "frames": 2013,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.1,
+  "truePeakDBTP": -1.4,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.26,
+  "captionFont": "Impact",
+  "captionColor": "#FFD24F",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "66ea1d0a8244182d341b1682e9c6ac97238a5ce044c985e218f86f03ab9501cd"
+}

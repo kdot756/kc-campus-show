@@ -1,0 +1,51 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "model": "eleven_multilingual_v2",
+    "text": "Bro, you have never spoken a single word to her in your life. Stop lying. I guess she's going, huh Terry?! All week long until Friday, Wayne kept trying to sabotage Terry. And failed miserably every single time. Wayne, bro, let it go. Mir won't even walk within twenty feet of a girl and even he knows this is sad.",
+    "prompt": "Bro, you have never spoken a single word to her in your life. Stop lying.\nI guess she's going, huh Terry?!\nAll week long until Friday, Wayne kept trying to sabotage Terry. And failed miserably every single time.\nWayne, bro, let it go. Mir won't even walk within twenty feet of a girl and even he knows this is sad."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Yo Wayne, where's my basket of curly fries?! I just heated those up! Wait a minute… Wayne, is she still going, \"gang\"?!",
+    "prompt": "[annoyed] Yo Wayne, where's my basket of curly fries?! I just heated those up!\n[laughing] Wait a minute… Wayne, is she still going, \"gang\"?!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "Yeah, she's going alright—just for you, \"gang\"!",
+    "prompt": "[laughing] Yeah, she's going alright—just for you, \"gang\"!"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "model": "eleven_multilingual_v2",
+    "text": "I.D.K. gang. Hey, look at her story, gang. She liked my post from three months ago. She's definitely going, gang. Nah gang, she's just trying to make me jealous, gang! Gang, my name is Wayne! And no gang, she was always in love with me! Hey Nia, quick heads-up—Terry is a horrible boyfriend. Dude's talking to like five different girls right now, gang.",
+    "prompt": "I.D.K. gang. Hey, look at her story, gang. She liked my post from three months ago. She's definitely going, gang.\nNah gang, she's just trying to make me jealous, gang!\nGang, my name is Wayne! And no gang, she was always in love with me!\nHey Nia, quick heads-up—Terry is a horrible boyfriend. Dude's talking to like five different girls right now, gang."
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "model": "eleven_multilingual_v2",
+    "text": "Sup y'all. Man, I've been in the lab all week—finna finally take Nia out on our date later this Friday. Wallie, she's been texting and calling me for months—she asked me out actually. Do you like her or something, dude? Whatever you say, Wilt—the messages say otherwise. Catch y'all later, ion really care. Is this really how you feel, Wayne?",
+    "prompt": "Sup y'all. Man, I've been in the lab all week—finna finally take Nia out on our date later this Friday.\nWallie, she's been texting and calling me for months—she asked me out actually. Do you like her or something, dude?\nWhatever you say, Wilt—the messages say otherwise. Catch y'all later, ion really care.\nIs this really how you feel, Wayne?"
+  }
+]

@@ -1,0 +1,48 @@
+CAM_TRACK_01 · L01 action 1 mean display luma 0.600
+CAM_WIDE_02 · L01 action 2 mean display luma 0.620
+CAM_TRACK_03 · L01 action 3 mean display luma 0.595
+CAM_ECU_04 · L02 action 1 mean display luma 0.643
+CAM_OTS_05 · L02 action 2 mean display luma 0.614
+CAM_ECU_06 · L03 action 1 mean display luma 0.828
+CAM_OTS_07 · L03 action 2 mean display luma 0.708
+CAM_ECU_08 · L04a action 1 mean display luma 0.494
+CAM_OTS_09 · L04a action 2 mean display luma 0.536
+CAM_ECU_10 · L04b action 1 mean display luma 0.652
+CAM_OTS_11 · L04b action 2 mean display luma 0.711
+CAM_TRACK_12 · L05 action 1 mean display luma 0.679
+CAM_WIDE_13 · L05 action 2 mean display luma 0.682
+CAM_TRACK_14 · L05 action 3 mean display luma 0.680
+CAM_WIDE_15 · L06 action 1 mean display luma 0.591
+CAM_TRACK_16 · L06 action 2 mean display luma 0.593
+CAM_WIDE_17 · L06a action 1 mean display luma 0.672
+CAM_TRACK_18 · L06a action 2 mean display luma 0.668
+CAM_WIDE_19 · L06a action 3 mean display luma 0.668
+CAM_TRACK_20 · L06a action 4 mean display luma 0.652
+CAM_WIDE_21 · L07 action 1 mean display luma 0.682
+CAM_TRACK_22 · L07 action 2 mean display luma 0.686
+CAM_WIDE_23 · L07 action 3 mean display luma 0.686
+CAM_TRACK_24 · L07a action 1 mean display luma 0.684
+CAM_WIDE_25 · L07a action 2 mean display luma 0.680
+CAM_TRACK_26 · L07a action 3 mean display luma 0.682
+CAM_WIDE_27 · L07a action 4 mean display luma 0.689
+CAM_ECU_28 · L11 action 1 mean display luma 0.508
+CAM_OTS_29 · L11 action 2 mean display luma 0.543
+CAM_ECU_30 · L11 action 3 mean display luma 0.519
+CAM_TRACK_31 · L08a action 1 mean display luma 0.668
+CAM_WIDE_32 · L08a action 2 mean display luma 0.651
+CAM_TRACK_33 · L08a action 3 mean display luma 0.651
+CAM_WIDE_34 · L08a action 4 mean display luma 0.672
+CAM_TRACK_35 · L08b action 1 mean display luma 0.712
+CAM_WIDE_36 · L08b action 2 mean display luma 0.712
+CAM_ECU_37 · L09 action 1 mean display luma 0.853
+CAM_OTS_38 · L09 action 2 mean display luma 0.705
+CAM_ECU_39 · L09 action 3 mean display luma 0.850
+CAM_TRACK_40 · L10a action 1 mean display luma 0.682
+CAM_ECU_41 · L10b action 1 mean display luma 0.637
+CAM_OTS_42 · L10b action 2 mean display luma 0.624
+CAM_TRACK_43 · L12 action 1 mean display luma 0.679
+CAM_LOOP mean display luma 0.628
+ECU face shots 9
+Stakes states 4
+Frame 1 spectacle requires visual review.
+PASS

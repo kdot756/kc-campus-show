@@ -1,0 +1,60 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "text": "People think Miller Hall is crazy. They clearly never worked our first night as R.A.s in Haunted Blackwood Hall. Rough? Bro, you don't even know about our freshman shift in Blackwood Hall. Bro, forget the health codes—did that portrait's eyes just follow me?! Let's quit right now! Static electricity doesn't wear size-twelve gym socks, Meer! Run! She just walked through a wall! Our C.D. is a ghost! Move! Business one-oh-one—eviction notice! We transferred to Miller Hall the very next morning and never looked back.",
+    "prompt": "People think Miller Hall is crazy. They clearly never worked our first night as R.A.s in Haunted Blackwood Hall.\nRough? Bro, you don't even know about our freshman shift in Blackwood Hall.\nBro, forget the health codes—did that portrait's eyes just follow me?! Let's quit right now!\nStatic electricity doesn't wear size-twelve gym socks, Meer! Run!\nShe just walked through a wall! Our C.D. is a ghost!\nMove! Business one-oh-one—eviction notice!\nWe transferred to Miller Hall the very next morning and never looked back.",
+    "model": "eleven_multilingual_v2",
+    "pitch": 1.45,
+    "tempo": 1.3255
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "text": "Yo Wayne, where's my bag of pretzels?! Relax, Erkle! Ghosts aren't scientifically real—my E.M.F. meter, built from a clock radio, an old D.S. battery, copper wire, and Reynolds Wrap, proves it's just static electricity! Reverse the polarity! Suck the ectoplasm into the copper coil!",
+    "prompt": "[annoyed] Yo Wayne, where's my bag of pretzels?!\n[smug] Relax, Erkle! Ghosts aren't scientifically real—my E.M.F. meter, built from a clock radio, an old D.S. battery, copper wire, and Reynolds Wrap, proves it's just static electricity!\n[urgent] Reverse the polarity! Suck the ectoplasm into the copper coil!",
+    "model": "eleven_v3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "text": "Look at these rotting floorboards and zero ventilation! Working in this moldy wooden firetrap violates forty-two health codes! Stop calling me Erkle, bro! And I am NOT dying in an uninspected wooden building!",
+    "prompt": "[frustrated] Look at these rotting floorboards and zero ventilation! Working in this moldy wooden firetrap violates forty-two health codes!\n[angry] Stop calling me Erkle, bro! And I am NOT dying in an uninspected wooden building!",
+    "model": "eleven_v3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "text": "Man, duty rounds in Miller Hall are rough tonight, gang. I.D.K. gang. And my name is Wayne, gang! I've seen this before, gang! Blackwood Hall burned down in nineteen sixty-eight! You know what… I'll finish my rounds, gang. Gang, my name is Wayne!",
+    "prompt": "Man, duty rounds in Miller Hall are rough tonight, gang.\nI.D.K. gang. And my name is Wayne, gang!\nI've seen this before, gang! Blackwood Hall burned down in nineteen sixty-eight! You know what… I'll finish my rounds, gang.\nGang, my name is Wayne!",
+    "model": "eleven_multilingual_v2",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "text": "And relax, Wallie—we're just checking hallways. You got it, Wallie.",
+    "prompt": "And relax, Wallie—we're just checking hallways.\nYou got it, Wallie.",
+    "model": "eleven_multilingual_v2",
+    "pitch": 1.12,
+    "tempo": 1.06
+  },
+  {
+    "who": "Ms. Gable",
+    "file": "adam/MsGable.mp3",
+    "text": "Evening, boys! Lovely breeze in the east wing tonight, isn't it? Keep up the wonderful work!",
+    "prompt": "[cheerfully] Evening, boys! Lovely breeze in the east wing tonight, isn't it? Keep up the wonderful work!",
+    "model": "eleven_v3",
+    "target_hz": 270,
+    "maximum_pitch": 2,
+    "tempo": 1.19
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "output": "KC-Campus-Show-EP20-Shes-Going-Gang-Part-2.mp4",
+  "seconds": 133.367,
+  "frames": 4001,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.1,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.31,
+  "captionFont": "Leelawadee UI Bold",
+  "captionColor": "#C7B9FF",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "0d4814e4645da0f9562bcef964c25be1062a46a53e1f5344cc233d8d59634a40",
+  "sourceSize": [
+    1080,
+    1920
+  ],
+  "pictureSeconds": 133.1,
+  "upscale": false,
+  "audioMux": "One AAC stream with a silent cover tail",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  }
+}

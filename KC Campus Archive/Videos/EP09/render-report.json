@@ -1,0 +1,20 @@
+{
+  "output": "KC-Campus-Show-EP09-The-Off-Campus-Energy-Drink.mp4",
+  "seconds": 120.0,
+  "frames": 3600,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.8,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.59,
+  "captionFont": "Verdana Bold",
+  "captionColor": "#B6F34D",
+  "captionSize": 88,
+  "sourceFps": 30,
+  "sha256": "c67eb4fb6cfb3bf6a72217c82ceec9c91d15356556fc7ef920492cd7c0842f53",
+  "sourceCleanup": "Spatial denoising before captions"
+}

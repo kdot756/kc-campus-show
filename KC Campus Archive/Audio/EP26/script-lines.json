@@ -1,0 +1,80 @@
+[
+  {
+    "id": "L01",
+    "speaker": "KC",
+    "vo": true,
+    "text": "Never let Mir build a study shortcut during finals week. Unless you want to fight a ten-foot midterm monster in the library."
+  },
+  {
+    "id": "L02",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Bro, it is two A.M. and we have an eight A.M. final. Also, Wayne\u2014where's my box of Honey B.B.Q. wings?!"
+  },
+  {
+    "id": "L03",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I.D.K. gang. Good luck on the test though, gang."
+  },
+  {
+    "id": "L04",
+    "speaker": "Maya",
+    "vo": false,
+    "text": "Hey KC, hey Michael! You guys pulling an all-nighter too?"
+  },
+  {
+    "id": "L05",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "A-twelve-point-four-inch steel bookshelf support beam! Nice weather!"
+  },
+  {
+    "id": "L06",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Bro, talking to girls is worse than finals! Good thing I built a Neural Cramming Router out of a broken router, two double-A batteries, a copper fork, and Reynolds Wrap!"
+  },
+  {
+    "id": "L07",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Mir, turn that off before you blow up the\u2014"
+  },
+  {
+    "id": "L08",
+    "speaker": "Mir",
+    "vo": false,
+    "text": "Relax, Erkle! It's just downloading the syllabus!"
+  },
+  {
+    "id": "L09",
+    "speaker": "Michael",
+    "vo": false,
+    "text": "Stop calling me Erkle, bro! My name is Michael! And that thing just ate my study guide!"
+  },
+  {
+    "id": "L10",
+    "speaker": "Wayne",
+    "vo": false,
+    "text": "I've seen this before, gang! Back in nineteen seventy-nine, Lab Four ink dissolved the second it touched cold caffeine, gang!"
+  },
+  {
+    "id": "L11",
+    "speaker": "KC",
+    "vo": false,
+    "text": "Say less! Business one-oh-one\u2014liquidate the assets!"
+  },
+  {
+    "id": "L12",
+    "speaker": "Dean Vance",
+    "vo": false,
+    "text": "Why is there wet paper all over my library?! You're fired! You're all FIRED!"
+  },
+  {
+    "id": "L13",
+    "speaker": "KC",
+    "vo": true,
+    "text": "We survived the monster, failed the final anyway, and still owed five hundred dollars in library cleanup fees."
+  }
+]

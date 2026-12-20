@@ -1,0 +1,154 @@
+{
+  "output": "KC-Campus-Show-EP16-The-Ultrasonic-Home-Run-Bat.mp4",
+  "seconds": 83.667,
+  "frames": 2510,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.5,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.02,
+  "captionFont": "Dubai Bold",
+  "captionColor": "#FFC477",
+  "captionSize": 82,
+  "sourceFps": 30,
+  "sha256": "595391086454f1143d8dfab4a7ce14348d326f438f20a2710cbfa65253b098e0",
+  "sourceSize": [
+    842,
+    1497
+  ],
+  "pictureSeconds": 83.4,
+  "upscale": true,
+  "audioMux": "One AAC stream with a silent cover tail",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  },
+  "verified": {
+    "source_resolution": [
+      842,
+      1497
+    ],
+    "source_scene_sha256": "add90e837dd494a99d044bd329b390ebf2bc36de76a7050a8cc614e6e0005668",
+    "program_frames": 2502,
+    "program_seconds": 83.4,
+    "cover_frames": 8,
+    "container_duration": 83.666667,
+    "loudness_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "full_decode": true,
+    "faststart": true,
+    "video_pts_step": "1/30",
+    "audio_sample_rate": 48000,
+    "audio_channels": 2,
+    "captions": {
+      "groups": 115,
+      "words": 276,
+      "minimum_seconds": 0.466
+    },
+    "audio_sync": {
+      "dialogue_samples": 17,
+      "maximum_offset_ms": 0.0,
+      "minimum_correlation": 0.999
+    },
+    "voice_provider": "ElevenLabs",
+    "voice_raw_takes": 6,
+    "pack": {
+      "audio_strips": 18,
+      "textures": 73
+    },
+    "inspect": {
+      "audited_frames": 2502,
+      "selected_set_barriers": 24,
+      "dialogue_cuts": 17,
+      "max_active_rigs": 4,
+      "selected_intersections": 0,
+      "contacts": {
+        "drive_0": {
+          "contact_center_gap": 0.152,
+          "turn_degrees": 86.74,
+          "release_delta": 0.0,
+          "height_above_board": 0.9685,
+          "outside_plate": 0.63
+        },
+        "drive_1": {
+          "contact_center_gap": 0.152,
+          "turn_degrees": 86.62,
+          "release_delta": 0.0,
+          "height_above_board": 0.9899,
+          "outside_plate": 0.63
+        },
+        "drive_2": {
+          "contact_center_gap": 0.152,
+          "turn_degrees": 86.62,
+          "release_delta": 0.0,
+          "height_above_board": 0.9899,
+          "outside_plate": 0.63
+        },
+        "drive_3": {
+          "contact_center_gap": 0.152,
+          "turn_degrees": 86.62,
+          "release_delta": 0.0,
+          "height_above_board": 0.9899,
+          "outside_plate": 0.63
+        },
+        "mir_to_michael": {
+          "translation": 1e-05,
+          "angle": 0.0,
+          "palm_gap": 0.04866,
+          "sole_owner": [
+            "Michael R dorm grip"
+          ]
+        },
+        "michael_to_coach": {
+          "translation": 0.0,
+          "angle": 0.0,
+          "palm_gap": 0.05723,
+          "sole_owner": [
+            "Coach R grip after confession"
+          ]
+        },
+        "dap_palm_gap": 0.05289,
+        "whistle_to_lips": 0.0,
+        "pizza_to_mouth": 0.13557,
+        "clipboard_tap": 0.06558,
+        "break_upper_delta": 0.0,
+        "break_lower_delta": 0.0,
+        "break_thigh_gap": 0.077,
+        "nickname_eyelines": {
+          "L04": 5.35,
+          "L06": 8.756,
+          "L12": 3.989
+        }
+      },
+      "held_frame_checks": 1488,
+      "exits": {
+        "Wayne": {
+          "frame": 573,
+          "clearance": 1.227,
+          "fully_hidden": true
+        },
+        "Coach": {
+          "frame": 374,
+          "clearance": 1.003,
+          "fully_hidden": true
+        },
+        "Terry": {
+          "frame": 1635,
+          "clearance": 1.173,
+          "fully_hidden": true
+        },
+        "Michael": {
+          "frame": 2362,
+          "clearance": 2.049,
+          "fully_hidden": true
+        }
+      },
+      "camera_segments": 52
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "who": "KC",
+    "file": "adam/KC.mp3",
+    "pitch": 1.45,
+    "tempo": 1.3255,
+    "text": "Our dorm group chat started predicting the future. And mine said I was getting fired at zero. One A M. Freshmen were spamming memes in the floor chat while me, Mir, Michael, and Terry were on duty. Then glowing prediction boxes popped up over everybody's heads. Three seconds later, Terry ate carpet. Then my box turned red. Fired at zero. Bet. Can't predict my next move if even I don't know where I'm going. I closed my eyes, slipped on a pizza box, and kicked the router plug out. Chat went back to normal. Except Terry's box still says he owes me ten dollars."
+  },
+  {
+    "who": "Mir",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "text": "Relax, Urkel. My auto-mod A I just muted the whole chat. Watch. It's reading our movements through the Wi-Fi signal!",
+    "prompt": "[playful] Relax, Urkel. My auto-mod A I just muted the whole chat. Watch.\n[panicked] It's reading our movements through the Wi-Fi signal!"
+  },
+  {
+    "who": "Michael",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "maximum_pitch": 1.82,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "text": "To be fair, Terry, that airball was criminal. Also Mir, hacking dorm Wi-Fi is still illegal. Says the guy with a two-point-one G P A. And stop calling me Urkel, bro!",
+    "prompt": "[sarcastic] To be fair, Terry, that airball was criminal. Also Mir, hacking dorm Wi-Fi is still illegal.\n[angry] Says the guy with a two-point-one G P A. And stop calling me Urkel, bro!"
+  },
+  {
+    "who": "Terry",
+    "file": "adam/Terry.mp3",
+    "target_hz": 216,
+    "maximum_pitch": 1.85,
+    "tempo": 1.25,
+    "text": "Bro, they made a meme of my missed layup. I'm writing the whole floor up. Yo, why does my head say I trip in three seconds?"
+  },
+  {
+    "who": "Wayne",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "minimum_pitch": 0.85,
+    "tempo": 1.36,
+    "text": "I've seen this before, gang. Router soaked up the eighty-nine psychic static, gang. Good luck."
+  },
+  {
+    "who": "Mr. M",
+    "file": "adam/MrM.mp3",
+    "target_hz": 186,
+    "maximum_pitch": 1.72,
+    "tempo": 1.2,
+    "text": "Hey boys, how's duty? Wait, why is there text over your... never mind, I don't even want to know. Just fix it before the Dean sees."
+  },
+  {
+    "who": "Dean Vance",
+    "file": "adam/Dean.mp3",
+    "pitch": 0.78,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "text": "What is this glowing nonsense in my hallway?! You're fired! You're all FIRED! There's nothing even here! One more stunt and you're FIRED!",
+    "prompt": "[shouting] What is this glowing nonsense in my hallway?! You're fired! You're all FIRED!\n[angry] There's nothing even here! One more stunt and you're FIRED!"
+  }
+]

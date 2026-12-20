@@ -1,0 +1,2 @@
+Every-frame evaluated world-transform audit. Rotation threshold 0.5 degrees, translation 2 mm.
+PASS

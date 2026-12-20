@@ -1,0 +1,14 @@
+{
+  "range": [
+    1160,
+    1339
+  ],
+  "findings": [],
+  "reviewed_transitions": [
+    [
+      1257,
+      25.03
+    ]
+  ],
+  "passed": true
+}

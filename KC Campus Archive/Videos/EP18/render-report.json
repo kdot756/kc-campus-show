@@ -1,0 +1,159 @@
+{
+  "output": "KC-Campus-Show-EP18-No-Yelling-on-Game-Night.mp4",
+  "seconds": 135.0,
+  "frames": 4050,
+  "fps": 30,
+  "size": [
+    1080,
+    1920
+  ],
+  "loudnessLUFS": -14.0,
+  "truePeakDBTP": -1.7,
+  "finalCoverFrames": 8,
+  "coverFrameMaxMeanColorError": 2.47,
+  "captionFont": "Corbel Bold",
+  "captionColor": "#83EFEF",
+  "captionSize": 82,
+  "sourceFps": 30,
+  "sha256": "9df29a6d904599ae28bb167c69d3aabf12e338f60b88c8427681f4774e1cb913",
+  "sourceSize": [
+    842,
+    1497
+  ],
+  "pictureSeconds": 134.73333333333332,
+  "upscale": true,
+  "audioMux": "One AAC stream with a silent cover tail",
+  "audioMastering": "Measured gain and oversampled peak limiting before AAC encoding.",
+  "sourceCleanup": "Spatial denoising before captions",
+  "videoEncoding": {
+    "crf": 17,
+    "preset": "fast"
+  },
+  "fileDecode": "passed",
+  "scriptSha256": "89e71036df2da74274f69c3bdc66824cbb72a9c3d4b27600d1cf6051b4cb61fd",
+  "editableBlendSha256": "d3342378b52691d031ab99b2f0feb839b26a463928e1ed50c2475fddc92cf082",
+  "pictureCodec": "H.264",
+  "audioCodec": "AAC stereo 48 kHz",
+  "verifiedDialogueLines": 15,
+  "syncedDialogue": [
+    {
+      "line": "L01",
+      "offsetMillis": 0.0,
+      "similarity": 0.9982
+    },
+    {
+      "line": "L02",
+      "offsetMillis": 0.0,
+      "similarity": 0.9997
+    },
+    {
+      "line": "L03",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L04",
+      "offsetMillis": 0.0,
+      "similarity": 0.9991
+    },
+    {
+      "line": "L05",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L06",
+      "offsetMillis": 0.0,
+      "similarity": 0.9994
+    },
+    {
+      "line": "L07",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L08",
+      "offsetMillis": 0.0,
+      "similarity": 0.9999
+    },
+    {
+      "line": "L09",
+      "offsetMillis": 0.0,
+      "similarity": 0.9997
+    },
+    {
+      "line": "L10",
+      "offsetMillis": 0.0,
+      "similarity": 0.9965
+    },
+    {
+      "line": "L11",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L12",
+      "offsetMillis": 0.0,
+      "similarity": 1.0
+    },
+    {
+      "line": "L13",
+      "offsetMillis": 0.0,
+      "similarity": 0.9974
+    },
+    {
+      "line": "L14",
+      "offsetMillis": 0.0,
+      "similarity": 0.9982
+    },
+    {
+      "line": "L15",
+      "offsetMillis": 0.0,
+      "similarity": 0.9998
+    }
+  ],
+  "checks": "Frame-by-frame camera, strip ranges, cast hide state, selected head and torso centers versus room solids, door crossing, and grip switch world transforms. Framing sampled at cut centers.",
+  "captions": {
+    "groups": 72,
+    "words": 166,
+    "minimumHoldSeconds": 0.466,
+    "maxWords": 3
+  },
+  "reviewedExportSamples": [
+    1,
+    59,
+    459,
+    602,
+    728,
+    930,
+    1189,
+    1275,
+    2244,
+    2876,
+    3090,
+    3361,
+    3582,
+    3680,
+    3816,
+    3934,
+    4037,
+    4043
+  ],
+  "coverFiles": [
+    "Short-cover.png",
+    "Short-cover-feed200.png",
+    "alt-cover-game-night.png",
+    "alt-cover-game-night-feed200.png"
+  ],
+  "speechCheck": "Forced word alignment and decoded audio comparison on every line; independent listening was not used.",
+  "channelAttachment": {
+    "file": "KC-Campus-Show-EP18-No-Yelling-on-Game-Night.mp4",
+    "bytes": 96357108,
+    "sha256": "978d3a86749bad7b94de6a6c6dc968d25d8edc739a7d7483d27e993d013ba0ca",
+    "totalFrames": 4050,
+    "seconds": 135.0,
+    "coverFrameMaxMeanColorError": 2.46,
+    "audioMatchesMaster": true,
+    "videoEncoding": "H.264 two-pass encode at 5.5 Mbps"
+  }
+}

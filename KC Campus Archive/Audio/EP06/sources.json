@@ -1,0 +1,56 @@
+[
+  {
+    "who": "KC",
+    "text": "Nobody showed up to our dorm meeting. So we accidentally summoned ghosts. Eight P M. Mandatory floor meeting. Dean Vance said if under ten people sign in, we lose our free rooms. Bro, it's literally just us three in the lounge. Mir hit the button. Instead of freshmen, three translucent nineteen-eighties ghosts popped out the floor. Mir! Why are there dead sophomores in the lounge?! Wayne, they're phasing through the ping-pong table! Footsteps in the hall. Dean Vance was two seconds away from firing us. Nah. Hand me the attendance sheet. Check the clipboard, Dean. Twelve valid signatures. They're just studying really quietly. Best hall meeting all semester. Dave even stacked the chairs.",
+    "file": "adam/KC.mp3",
+    "pitch": 1.3,
+    "tempo": 1.3255
+  },
+  {
+    "who": "Mir",
+    "text": "Say less. I grabbed a cursed megaphone from Mr. M's closet. Everybody's gonna hear this. Cover your ears, Urkel. I'll build a ghost vacuum out of the lounge fan!",
+    "file": "adam/Mir.mp3",
+    "target_hz": 236,
+    "tempo": 1.25,
+    "model": "eleven_v3",
+    "prompt": "[playful] Say less. I grabbed a cursed megaphone from Mr. M's closet. Everybody's gonna hear this. [dismissive] Cover your ears, Urkel. [panicked] I'll build a ghost vacuum out of the lounge fan!"
+  },
+  {
+    "who": "Michael",
+    "text": "Mir, that closet has hazard tape on it for a reason. Bro, I literally told you to stop calling me Urkel!",
+    "file": "adam/Michael.mp3",
+    "target_hz": 205,
+    "tempo": 1.28,
+    "model": "eleven_v3",
+    "prompt": "Mir, that closet has hazard tape on it for a reason. [angry] Bro, I literally told you to stop calling me Urkel!"
+  },
+  {
+    "who": "Wayne",
+    "text": "Gang, that's Dave and the Class of eighty-four! They never finished their orientation, gang! They just want their hall points, gang!",
+    "file": "adam/Wayne.mp3",
+    "target_hz": 158,
+    "tempo": 1.36,
+    "line_pitch": {
+      "L11": 0.645,
+      "L13": 0.65
+    }
+  },
+  {
+    "who": "Dean Vance",
+    "text": "Only three residents? Pack your bags, boys.",
+    "file": "adam/Dean.mp3",
+    "target_hz": 168,
+    "tempo": 1.15,
+    "model": "eleven_v3",
+    "prompt": "[stern] Only three residents? Pack your bags, boys."
+  },
+  {
+    "who": "Ghost Dave",
+    "file": "adam/GhostDave.mp3",
+    "target_hz": 259,
+    "tempo": 1.2,
+    "model": "eleven_v3",
+    "text": "Ayy, is this still disco night?!",
+    "prompt": "[excited] Ayy, is this still disco night?!"
+  }
+]

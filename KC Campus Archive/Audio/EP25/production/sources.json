@@ -1,0 +1,12 @@
+[
+  {
+    "who": "Mir",
+    "file": "Mir-L02a.mp3",
+    "text": "Yo Wayne, where's my bag of pretzels?! And relax, Wallie\u2014we're just checking hallways.",
+    "prompt": "[annoyed] Yo Wayne, where's my bag of pretzels?! And relax, Wallie\u2014we're just checking hallways.",
+    "model": "eleven_v3",
+    "target_hz": 236,
+    "maximum_pitch": 1.87,
+    "tempo": 1.25
+  }
+]

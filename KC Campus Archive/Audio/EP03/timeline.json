@@ -1,0 +1,138 @@
+{
+ "duration": 69.49,
+ "lines": [
+  {
+   "id": "L01",
+   "file": "L01_KC_VO.wav",
+   "start": 0.3,
+   "end": 4.308
+  },
+  {
+   "id": "L02",
+   "file": "L02_KC_VO.wav",
+   "start": 4.858,
+   "end": 8.433
+  },
+  {
+   "id": "L03",
+   "file": "L03_KC.wav",
+   "start": 8.493,
+   "end": 11.257
+  },
+  {
+   "id": "L04",
+   "file": "L04_Mir.wav",
+   "start": 11.377,
+   "end": 14.613
+  },
+  {
+   "id": "L05",
+   "file": "L05_Mir.wav",
+   "start": 14.673,
+   "end": 18.05
+  },
+  {
+   "id": "L06",
+   "file": "L06_Michael.wav",
+   "start": 18.2,
+   "end": 21.139
+  },
+  {
+   "id": "L07",
+   "file": "L07_Mir.wav",
+   "start": 21.199,
+   "end": 23.287
+  },
+  {
+   "id": "L08",
+   "file": "L08_KC_VO.wav",
+   "start": 24.537,
+   "end": 27.496
+  },
+  {
+   "id": "L09",
+   "file": "L09_KC.wav",
+   "start": 27.556,
+   "end": 30.205
+  },
+  {
+   "id": "L10",
+   "file": "L10_Mir.wav",
+   "start": 30.325,
+   "end": 36.679
+  },
+  {
+   "id": "L11",
+   "file": "L11_KC_VO.wav",
+   "start": 36.879,
+   "end": 40.266
+  },
+  {
+   "id": "L12",
+   "file": "L12_Wayne.wav",
+   "start": 40.326,
+   "end": 45.897
+  },
+  {
+   "id": "L13",
+   "file": "L13_Wayne.wav",
+   "start": 45.957,
+   "end": 48.628
+  },
+  {
+   "id": "L14",
+   "file": "L14_KC.wav",
+   "start": 48.748,
+   "end": 51.813
+  },
+  {
+   "id": "L15",
+   "file": "L15_Wayne.wav",
+   "start": 51.873,
+   "end": 53.601
+  },
+  {
+   "id": "L16",
+   "file": "L16_Michael.wav",
+   "start": 53.661,
+   "end": 55.466
+  },
+  {
+   "id": "L17",
+   "file": "L17_KC.wav",
+   "start": 55.566,
+   "end": 56.594
+  },
+  {
+   "id": "L18",
+   "file": "L18_KC_VO.wav",
+   "start": 58.094,
+   "end": 59.831
+  },
+  {
+   "id": "L19",
+   "file": "L19_DeanVance.wav",
+   "start": 60.181,
+   "end": 63.586
+  },
+  {
+   "id": "L20",
+   "file": "L20_DeanVance.wav",
+   "start": 63.646,
+   "end": 65.744
+  },
+  {
+   "id": "L21",
+   "file": "L21_KC_VO.wav",
+   "start": 66.194,
+   "end": 68.43
+  }
+ ],
+ "beats": {
+  "sparks": 23.387,
+  "grab": 56.844,
+  "throw": 57.344,
+  "hit": 57.544,
+  "dean": 60.161
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "request": "Fix EP26 idle standing, silence, and clipping; add a golem fight",
+  "original_timestamps": [
+    "0:15-0:16",
+    "0:24-0:25",
+    "0:42-0:45",
+    "0:48-0:49",
+    "1:08-1:11"
+  ],
+  "scene_sha256": "b6f720cd39e649e9865e1a67e4f90f2b332aba96ff5b4c55b0bba246ef07dce4",
+  "picture_frames": 1973,
+  "master_frames": 1981,
+  "master_seconds": 66.033,
+  "original_master_backup": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\production\\blender\\renders\\EP26\\before-pacing-fix\\original-master.mp4",
+  "corrected_frames": "C:\\Users\\kenda\\Desktop\\Side Hussle\\Youtube\\Shorts Rebrand\\KC Campus Show\\production\\blender\\frames_ep26_b6f720cd39e6",
+  "fight_range": [
+    1160,
+    1340
+  ],
+  "stage": "Complete: revised master encoded, verified and visually reviewed",
+  "next": "No work remaining; deliver revised master and package links",
+  "fixes": [
+    "Removed runtime padding, retained all dialogue",
+    "Six-second four-shot fight: KC book block, Michael counter-block, Mir paper dodge, golem stomp",
+    "Retimed walking under dialogue; 34 motivated camera shots",
+    "Reset standing legs; stop drift after dives and arcs",
+    "Lowered seats and adjusted chair backs, chair orientation and clearance",
+    "Rerouted Wayne and girls clear of shelving, tables and doors",
+    "Moved cups/router by raised grips and baked upright holds",
+    "Moved cast apart to clear arm gestures",
+    "Book wave clears Michael head",
+    "Dean door swings away before entry"
+  ],
+  "worker_pid": 12188,
+  "proof_frames": 40,
+  "proof_review": "All 34 shots and six detailed poses visually reviewed at full source quality",
+  "fight_preview": "production/blender/renders/EP26/fight-preview.mp4",
+  "fight_motion_review": "production/blender/renders/EP26/fight-motion-review.jpg",
+  "audio_update": "Fight bed increased 6.85 dB, measured -19.1 LUFS / -2.2 dBTP; finisher will refresh packed bed and rerun full validation after picture rendering",
+  "picture_review_exception": "Frame 1257 checked in consecutive images: large luminance delta is an intended Mir pose snap, not lighting corruption",
+  "audio_pack_probe": "Passed on separate .blend copy; packed bed SHA matches eb45663489d8ef49ba710575b1cce14a16cfeded66d585c7ecad9df7d4145b50; live picture scene unchanged",
+  "video_sha256": "19c6ca254d691a2bdfd3208a095da37096fbeea20affdc8023ed51663aa3cc6d",
+  "delivery_blend_sha256": "b54cda6cdf39f8acce306907863db307257397553b65c9a713f66b51112c058b"
+}

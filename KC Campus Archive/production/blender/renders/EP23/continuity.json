@@ -1,0 +1,446 @@
+{
+  "passed": true,
+  "scene_sha256": "0a281139e9b6a5165099fb9f112343ff6acf4225d1f82cda79dee423131bdc3d",
+  "frames": 2244,
+  "shots": 43,
+  "sound_strips": 17,
+  "max_active_cast": 4,
+  "cast_center_clearance": {
+    "minimum_actor_center_separation": 0.739,
+    "closest_frame": 1164,
+    "actors": [
+      "KC",
+      "Mir"
+    ]
+  },
+  "book_token_contact_distance": 0.1537,
+  "structural_errors": [],
+  "camera_midpoints": [
+    {
+      "frame": 37,
+      "camera": "CAM_WIDE_01 \u00b7 EP23 / L01 / angle 01",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael",
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 108,
+      "camera": "CAM_TRACK_02 \u00b7 EP23 / L01 / angle 02",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael",
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 155,
+      "camera": "CAM_OTS_03 \u00b7 EP23 / L01 / angle 03",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael",
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 202,
+      "camera": "CAM_ECU_04 \u00b7 EP23 / L02 / angle 04",
+      "projected_cast": [
+        "KC"
+      ]
+    },
+    {
+      "frame": 271,
+      "camera": "CAM_WIDE_05 \u00b7 EP23 / L02 / angle 05",
+      "projected_cast": [
+        "KC"
+      ]
+    },
+    {
+      "frame": 335,
+      "camera": "CAM_TRACK_06 \u00b7 EP23 / L03 / angle 06",
+      "projected_cast": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 393,
+      "camera": "CAM_OTS_07 \u00b7 EP23 / L03 / angle 07",
+      "projected_cast": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 456,
+      "camera": "CAM_ECU_08 \u00b7 EP23 / L04 / angle 08",
+      "projected_cast": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 524,
+      "camera": "CAM_WIDE_09 \u00b7 EP23 / L04 / angle 09",
+      "projected_cast": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 583,
+      "camera": "CAM_TRACK_10 \u00b7 EP23 / L05 / angle 10",
+      "projected_cast": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 634,
+      "camera": "CAM_OTS_11 \u00b7 EP23 / L05 / angle 11",
+      "projected_cast": [
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 689,
+      "camera": "CAM_ECU_12 \u00b7 EP23 / L06 / angle 12",
+      "projected_cast": [
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 747,
+      "camera": "CAM_WIDE_13 \u00b7 EP23 / L06 / angle 13",
+      "projected_cast": [
+        "Wayne"
+      ]
+    },
+    {
+      "frame": 793,
+      "camera": "CAM_TRACK_14 \u00b7 EP23 / L06 / angle 14",
+      "projected_cast": []
+    },
+    {
+      "frame": 835,
+      "camera": "CAM_OTS_15 \u00b7 EP23 / L06 / angle 15",
+      "projected_cast": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 897,
+      "camera": "CAM_ECU_16 \u00b7 EP23 / L07 / angle 16",
+      "projected_cast": []
+    },
+    {
+      "frame": 966,
+      "camera": "CAM_WIDE_17 \u00b7 EP23 / L08 / angle 17",
+      "projected_cast": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1033,
+      "camera": "CAM_TRACK_18 \u00b7 EP23 / L08 / angle 18",
+      "projected_cast": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1099,
+      "camera": "CAM_OTS_19 \u00b7 EP23 / L08 / angle 19",
+      "projected_cast": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1138,
+      "camera": "CAM_ECU_20 \u00b7 EP23 / L08 / angle 20",
+      "projected_cast": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 1173,
+      "camera": "CAM_WIDE_21 \u00b7 EP23 / L08 / angle 21",
+      "projected_cast": [
+        "KC"
+      ]
+    },
+    {
+      "frame": 1225,
+      "camera": "CAM_TRACK_22 \u00b7 EP23 / L09 / angle 22",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael",
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1269,
+      "camera": "CAM_OTS_23 \u00b7 EP23 / L09 / angle 23",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael",
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1322,
+      "camera": "CAM_ECU_24 \u00b7 EP23 / L10 / angle 24",
+      "projected_cast": [
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1381,
+      "camera": "CAM_WIDE_25 \u00b7 EP23 / L10 / angle 25",
+      "projected_cast": [
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1437,
+      "camera": "CAM_TRACK_26 \u00b7 EP23 / L11 / angle 26",
+      "projected_cast": [
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1489,
+      "camera": "CAM_OTS_27 \u00b7 EP23 / L11 / angle 27",
+      "projected_cast": [
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1541,
+      "camera": "CAM_ECU_28 \u00b7 EP23 / L11 / angle 28",
+      "projected_cast": [
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1596,
+      "camera": "CAM_WIDE_29 \u00b7 EP23 / L12 / angle 29",
+      "projected_cast": [
+        "KC",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1655,
+      "camera": "CAM_TRACK_30 \u00b7 EP23 / L12 / angle 30",
+      "projected_cast": [
+        "KC"
+      ]
+    },
+    {
+      "frame": 1706,
+      "camera": "CAM_OTS_31 \u00b7 EP23 / L13 / angle 31",
+      "projected_cast": []
+    },
+    {
+      "frame": 1748,
+      "camera": "CAM_ECU_32 \u00b7 EP23 / L13 / angle 32",
+      "projected_cast": [
+        "KC",
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1777,
+      "camera": "CAM_WIDE_33 \u00b7 EP23 / L13 / angle 33",
+      "projected_cast": [
+        "KC",
+        "Captain Redbeard"
+      ]
+    },
+    {
+      "frame": 1805,
+      "camera": "CAM_TRACK_34 \u00b7 EP23 / L13 / angle 34",
+      "projected_cast": [
+        "KC",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1839,
+      "camera": "CAM_OTS_35 \u00b7 EP23 / L13 / angle 35",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1880,
+      "camera": "CAM_ECU_36 \u00b7 EP23 / L14 / angle 36",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1934,
+      "camera": "CAM_WIDE_37 \u00b7 EP23 / L14 / angle 37",
+      "projected_cast": [
+        "Mir",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 1982,
+      "camera": "CAM_TRACK_38 \u00b7 EP23 / L15 / angle 38",
+      "projected_cast": [
+        "KC",
+        "Mir"
+      ]
+    },
+    {
+      "frame": 2021,
+      "camera": "CAM_OTS_39 \u00b7 EP23 / L15 / angle 39",
+      "projected_cast": [
+        "Mir"
+      ]
+    },
+    {
+      "frame": 2068,
+      "camera": "CAM_ECU_40 \u00b7 EP23 / L16 / angle 40",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 2122,
+      "camera": "CAM_WIDE_41 \u00b7 EP23 / L16 / angle 41",
+      "projected_cast": [
+        "Mir",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 2177,
+      "camera": "CAM_TRACK_42 \u00b7 EP23 / L16 / angle 42",
+      "projected_cast": [
+        "KC",
+        "Mir",
+        "Michael"
+      ]
+    },
+    {
+      "frame": 2224,
+      "camera": "CAM_OTS_43 \u00b7 EP23 / L16 / angle 43",
+      "projected_cast": [
+        "Mir",
+        "Michael"
+      ]
+    }
+  ],
+  "prop_contacts": {
+    "book": [
+      {
+        "action": "held from entry",
+        "f": 1,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR",
+        "grip_error": 0.0
+      },
+      {
+        "action": "release",
+        "f": 167,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR"
+      },
+      {
+        "action": "lifts textbook from the sofa shelf",
+        "f": 1130,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR.001",
+        "grip_error": 0.14402
+      },
+      {
+        "action": "release",
+        "f": 1851,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR.001"
+      }
+    ],
+    "cutlass": [
+      {
+        "action": "held from entry",
+        "f": 1,
+        "target": "Captain Redbeard_HandR",
+        "constraint": "Captain Redbeard_HandR",
+        "grip_error": 0.0
+      }
+    ],
+    "cup": [
+      {
+        "action": "held from entry",
+        "f": 554,
+        "target": "Wayne_HandL",
+        "constraint": "Wayne_HandL",
+        "grip_error": 0.0
+      }
+    ],
+    "digitizer": [
+      {
+        "action": "lifts assembled digitizer",
+        "f": 983,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR",
+        "grip_error": 0.02926
+      },
+      {
+        "action": "release",
+        "f": 1157,
+        "target": "Mir_HandR",
+        "constraint": "Mir_HandR"
+      }
+    ],
+    "kc_pad": [
+      {
+        "action": "held from entry",
+        "f": 167,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR",
+        "grip_error": 0.0
+      },
+      {
+        "action": "release",
+        "f": 268,
+        "target": "KC_HandR",
+        "constraint": "KC_HandR"
+      }
+    ],
+    "michael_pad": [
+      {
+        "action": "held from entry",
+        "f": 167,
+        "target": "Michael_HandR",
+        "constraint": "Michael_HandR",
+        "grip_error": 0.0
+      },
+      {
+        "action": "release",
+        "f": 820,
+        "target": "Michael_HandR",
+        "constraint": "Michael_HandR"
+      },
+      {
+        "action": "picks controller up from rug",
+        "f": 2161,
+        "target": "Michael_HandR",
+        "constraint": "Michael_HandR.001",
+        "grip_error": 0.05435
+      }
+    ]
+  }
+}

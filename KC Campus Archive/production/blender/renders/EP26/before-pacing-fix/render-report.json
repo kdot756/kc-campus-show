@@ -1,0 +1,31 @@
+{
+  "episode": "EP26",
+  "title": "The Neural Cramming Router",
+  "output": "KC-Campus-Show-EP26-The-Neural-Cramming-Router.mp4",
+  "seconds": 85.0,
+  "picture_frames": 2542,
+  "cover_frames": 8,
+  "frames": 2550,
+  "fps": 30,
+  "source_size": [
+    842,
+    1497
+  ],
+  "delivered_size": [
+    1080,
+    1920
+  ],
+  "engine": "EEVEE",
+  "samples": 12,
+  "loudness_lufs": -14.1,
+  "true_peak_dbtp": -2.0,
+  "cover_readback_error": 2.21,
+  "caption_font": "Franklin Gothic Demi",
+  "caption_groups": 68,
+  "highlight": "#8FEAFF",
+  "codec": "H.264 / AAC stereo 48 kHz",
+  "video_sha256": "e719c5c9ad9ae74a56448bdd04731eafe490226abcffca6bd260e3bf091af601",
+  "blend_sha256": "2ffa37af263998a290b41bdfd785ef5e244f0c0a79ce3ecb9dd58c8e56e1e6da",
+  "encoded_frame_visual_review": "Passed: 18 sampled frames including captions, ending, and cover tail",
+  "listening_review": "Not performed; dialogue alignment and measured loudness verified"
+}

@@ -1,0 +1,47 @@
+{
+  "shots_before": 51,
+  "shots_after": 45,
+  "removed": [
+    {
+      "first": 482,
+      "end": 495,
+      "removed_camera": "Continuity | Terry and the ninja clear the walkway",
+      "replacement": "Action | Terry and the jump ropes"
+    },
+    {
+      "first": 741,
+      "end": 748,
+      "removed_camera": "CAM_ECU_14 · Michael 14",
+      "replacement": "CAM_OTS_13 · Michael 13"
+    },
+    {
+      "first": 821,
+      "end": 831,
+      "removed_camera": "CAM_WIDE_15 · Mir 15",
+      "replacement": "Action | Mir sees the charge"
+    },
+    {
+      "first": 1167,
+      "end": 1180,
+      "removed_camera": "CAM_ECU_22 · Michael 22",
+      "replacement": "CAM_TRACK_21 · Michael 21"
+    },
+    {
+      "first": 1781,
+      "end": 1793,
+      "removed_camera": "CAM_OTS_30 · Carol 30",
+      "replacement": "CAM_WIDE_29 · Carol 29"
+    },
+    {
+      "first": 1838,
+      "end": 1851,
+      "removed_camera": "Continuity | exit left, footsteps behind the hedge",
+      "replacement": "Continuity | Carol dismisses the ninja"
+    }
+  ],
+  "closing_shots_consolidated": [
+    2023,
+    2074
+  ],
+  "final_shots_after": 44
+}
