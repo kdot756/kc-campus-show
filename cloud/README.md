@@ -14,6 +14,8 @@ bash cloud/bootstrap.sh 46
 
 This fetches EP46's LFS assets, installs the official Blender 5.3.1 binary into an ignored project folder if needed, and creates an ignored Python environment for audio and image dependencies. It requires `git-lfs`, `ffmpeg`, `ffprobe`, PowerShell 7 (`pwsh`), `python3`, and `curl` if Blender is missing. It does not submit a render or spend credits. Confirm Blender can open the selected `.blend` and verify its dependencies on the actual cloud machine before calling it ready.
 
+For the New Year's episodes, start with `bash cloud/bootstrap.sh 47`. EP47's scene has not been built yet; the bootstrap also fetches EP39's lounge `.blend` as its set reference. Make EP47 from `Scripts/ep47_mir_roasted_everybodys_resolutions_KC.md`, then EP40 from `Scripts/ep40_the_midnight_countdown_betrayal_KC.md` as a separate video later the same night. Read `CODEX_QUALITY_MEMORY.md` for the newer style: clear physical action and consequences, rich colorful sets, readable whole-body shots and captions, no stakes HUD, and zero clipping. Existing scripts are story plans; new voices, timelines, scenes, stills and checks are still required.
+
 Read `AGENTS.md` and `CODEX_QUALITY_MEMORY.md` before episode work. The old `kit/setup.sh` targets `/opt/kc` and should not be run unchanged in a Codex Cloud checkout.
 
 ## Render farm candidate
