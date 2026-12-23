@@ -1,7 +1,9 @@
 # KC Campus Show EP47 download
 
-[Download the finished episode](EP47-Mir-New-Years-v3-unified-voice.mp4).
+[Download the latest finished episode](EP47-Mir-New-Years-v4-redesigned.mp4).
 
-This 64-second vertical MP4 includes the 30 fps motion revision, the revised New Year's lounge, slightly lower Terry dialogue, captions, and the corrected pause after “Less food?”. All ten Mir lines are now cut from one continuous voice take.
+This 64-second, 1080 × 1920, 30 fps MP4 has revised character gestures, smoother impact timing, a redesigned New Year's lounge, denoising, captions, and the corrected pause after “Less food?”. All ten Mir lines are cut from one continuous voice take; Terry's voice is slightly lower.
 
-SHA-256: `ac70acc5273e630751ce86aad61828ef997922fa0d96e8a6400ddf9ff3bfe631`
+[Editable Blender scene](EP47-redesigned.blend) · [Scene builder](EP47-redesigned.py) · [Five-second preview](EP47-Mir-New-Years-v4-5s-review.mp4)
+
+SHA-256: `e71557cda4e1ecc6c3bce06d7315861748160941b3746ee21350c3e93fa79dfd`
